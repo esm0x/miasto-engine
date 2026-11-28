@@ -1,8 +1,28 @@
 {
-  "generated_at": "2026-11-28T07:42:22",
+  "generated_at": "2026-11-28T19:58:18",
   "count": 100,
   "failures": [],
   "items": [
+    {
+      "id": "2cd6576bd569065ca43aede2c8f18dd3ba4a667c",
+      "title": "Utrudnienia w Żorach. Po weekendzie w dwóch miejscach zamkną ulicę Gajową. Na jak długo?",
+      "summary": "Od poniedziałku, 30 listopada, kierowcy muszą liczyć się z utrudnieniami na ulicy Gajowej w Żorach. Droga zostanie zamknięta w dwóch miejscach: między posesjami 47 i 47B oraz na wysokości numeru 34.",
+      "link": "https://www.radio90.pl/utrudnienia-w-zorach-po-weekendzie-w-dwoch-miejscach-zamkna-ulice-gajowa-na-jak-dlugo.html",
+      "published": "2026-11-28T17:40",
+      "source": "Radio 90",
+      "category": "Wiadomości",
+      "priority": "ALERT"
+    },
+    {
+      "id": "03ebb2c66626b31f460737b81c0d7d3eb145c78e",
+      "title": "Nowy sprzęt trafił do Technikum nr 1 w Żorach. Młodzież ma dzięki niemu być lepiej przygotowana do realiów rynku pracy [ZDJĘCIA]",
+      "summary": "Uczniowie Technikum nr 1 w Żorach będą uczyć się na sprzęcie wykorzystywanym w nowoczesnym przemyśle. Szkoła została doposażona w specjalistyczne urządzenia i oprogramowanie do kilkunastu pracowni zawodowych.",
+      "link": "https://www.radio90.pl/nowy-sprzet-trafil-do-technikum-nr-1-w-zorach-mlodziez-ma-dzieki-niemu-byc-lepiej-przygotowana-do-realiow-rynku-pracy-zdjecia.html",
+      "published": "2026-11-28T09:45",
+      "source": "Radio 90",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
     {
       "id": "cfb933150d24d1840b227eb2975710beb5e8b146",
       "title": "Kuchnia Radia 90: sery w pieczonych jabłkach, do tego miód i orzechy",
@@ -454,16 +474,6 @@
       "priority": "NORMAL"
     },
     {
-      "id": "c4e878202b617e7bf5f5c84d04f9283b88b7b997",
-      "title": "Smaczki w Radiu 90: kisimy kapustę, pomidory a nawet skórki z arbuza [PODCAST]",
-      "summary": "Smaczki w Radiu 90 to niedzielne spotkania z kucharzem Łukaszem Gamoniem. Wracamy do starych przepisów i robimy je na nowo, a Łukasz zdradza nam patenty i sposoby na mistrzowskie dania. Co dziś?",
-      "link": "https://www.radio90.pl/smaczki-w-radiu-90-kompot-z-bani-podcast.html",
-      "published": "2026-11-22T11:50",
-      "source": "Radio 90",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
       "id": "49c38be39781926206b1a3a7089abe563dff5f5a",
       "title": "Mieszkanie blisko gór na co dzień. Jak wygląda życie na Sarnim Osiedlu w Bielsku-Białej?",
       "summary": "Wyobraź sobie, że po zamknięciu laptopa nie wsiadasz do auta, by odstać swoje w korku na „wiślance”, ale po prostu zakładasz buty i wychodzisz na beskidzki szlak. Połączenie wielkomiejskiej wygody z dziką naturą na wyciągnięcie ręki to marzenie wielu mieszkańców aglomeracji.",
@@ -519,16 +529,6 @@
       "summary": "Kolejni cudzoziemcy zatrzymani przez pograniczników. Funkcjonariusze Śląskiego Oddziału Straży Granicznej przeprowadzili działania pod kryptonimem \"Pobyt\".",
       "link": "https://www.radio90.pl/straz-graniczna-i-akcja-pobyt-45-osob-z-nakazem-opuszczenia-polski.html",
       "published": "2026-11-20T19:00",
-      "source": "Radio 90",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "9f17349591af2b67fc0326b67d4c1d67a79e69f2",
-      "title": "Święty Mikołaj w Żorach. Będzie miał dla dzieci słodkie upominki. Najmłodsi będą też mogli przejechać się „Żorzanką”",
-      "summary": "Na żorskim rynku odbędzie się spotkanie ze świętym Mikołajem. Ulubiony święty wszystkich dzieci zawita do miasta rzecz jasna 6 grudnia. Podczas wizyty w Żorach będzie częstował słodkimi upominkami. Tego dnia zaplanowano również uroczyste rozświetlenie choinki. Atrakcji towarzyszących przyjazdowi…",
-      "link": "https://www.radio90.pl/swiety-mikolaj-w-zorach-bedzie-mial-dla-dzieci-slodkie-upominki-najmlodsi-beda-tez-mogli-przejechac-sie-zorzanka.html",
-      "published": "2026-11-20T17:40",
       "source": "Radio 90",
       "category": "Wiadomości",
       "priority": "NORMAL"
