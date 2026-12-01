@@ -1,8 +1,98 @@
 {
-  "generated_at": "2026-11-30T08:10:26",
+  "generated_at": "2026-12-01T01:55:00",
   "count": 100,
   "failures": [],
   "items": [
+    {
+      "id": "268c9c32666f0aba99436bfea41f0873145c6906",
+      "title": "Policjanci z Raciborza najlepsi w policyjnych mistrzostwach w futsalu. Na podium także ekipa z Rybnika [ZDJĘCIA]",
+      "summary": "Komenda w Raciborzu wygrała Wojewódzkie Mistrzostwa Policji w Piłce Nożnej Halowej, które odbyły się w Żorach. Decydujące mecze rozegrano w Hali Widowiskowo-Sportowej przy ulicy Folwareckiej 10.",
+      "link": "https://www.radio90.pl/policjanci-z-raciborza-najlepsi-w-policyjnych-mistrzostwach-w-futsalu-na-podium-takze-ekipa-z-rybnika-zdjecia.html",
+      "published": "2026-11-30T17:00",
+      "source": "Radio 90",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "868c1b465e22466ba28faf68beac5705269dee1b",
+      "title": "Recepta online: jak ją dostać krok po kroku i ile to kosztuje?",
+      "summary": "Lek się kończy, a do lekarza rodzinnego najbliższy termin jest za tydzień. Receptę można dziś dostać po rozmowie z lekarzem na odległość, bezpłatnie albo za opłatą. Receptę online wystawia lekarz po konsultacji na odległość. Bezpłatnie zrobi to lekarz rodzinny w przychodni NFZ, a e-receptę…",
+      "link": "https://www.radio90.pl/recepta-online-jak-ja-dostac-krok-po-kroku-i-ile-to-kosztuje.html",
+      "published": "2026-11-30T09:36",
+      "source": "Radio 90",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "50a8c437afd36607f58968c356d7db860044126e",
+      "title": "Generał Roman Polko z naszymi samorządowcami o bezpieczeństwie [WIDEO]",
+      "summary": "Bez poprawności politycznej, za to szczerze i bez ogródek. Generał Roman Polko spotkał się w piątek (27.11.) ze śląskimi samorządowcami, by porozmawiać z nimi o bezpieczeństwie.",
+      "link": "https://www.radio90.pl/general-roman-polko-z-naszymi-samorzadowcami-o-bezpieczenstwie.html",
+      "published": "2026-11-30T09:29",
+      "source": "Radio 90",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "b652c57253f1063501f8dc1cebf78a3c8ada3f6a",
+      "title": "Praktyczny poradnik, jak bezpiecznie spakować paczkę i nie przepłacić za materiały",
+      "summary": "Przed świętami wiele osób wysyła więcej przesyłek niż zwykle: prezenty dla bliskich, rzeczy sprzedane w internecie czy zwroty zakupów. Każda taka paczka musi dotrzeć do adresata w całości, a jednocześnie nikt nie chce wydawać na karton i taśmę więcej, niż to konieczne. Dobra wiadomość jest taka, że…",
+      "link": "https://www.radio90.pl/praktyczny-poradnik-jak-bezpiecznie-spakowac-paczke-i-nie-przeplacic-za-materialy.html",
+      "published": "2026-11-30T09:28",
+      "source": "Radio 90",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "2383e01389e46dae49b3ae30e727693a5a1a17e8",
+      "title": "Grudzień z Muzeum Miejskim w Żorach",
+      "summary": "Muzeum Miejskie w Żorach zaprasza mieszkańców do udziału w grudniowych wydarzeniach kulturalnych. W najnowszym informatorze MUZEOinfo znalazły się m.in. bezpłatny pokaz filmowy, premiera Kalendarza Żorskiego 2027, spotkania poświęcone lokalnej historii i dawnym tradycjom świątecznym, a także…",
+      "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/grudzien-z-muzeum-miejskim-w-zorach",
+      "published": "2026-11-30T00:00",
+      "source": "zory.pl",
+      "category": "Dla mieszkańca",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "f23a78e8e145fb24bc27692144a1480f3b85bb2c",
+      "title": "Oświadczenie w sprawie zdarzenia przy fontannie na żorskim Rynku",
+      "summary": "W związku ze zdarzeniem, do którego doszło 27 listopada 2026 r. podczas prac związanych z zimowym utrzymaniem dróg, informujemy, że firma realizująca usługę otrzymała zlecenie wyłącznie na odśnieżanie ulic w obrębie Śródmieścia. Zlecenie nie obejmowało odśnieżania płyty Rynku ani fontanny.",
+      "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/oswiadczenie-w-sprawie-zdarzenia-przy-fontannie-na-zorskim-rynku",
+      "published": "2026-11-30T00:00",
+      "source": "zory.pl",
+      "category": "Dla mieszkańca",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "2b03fd58e2041fc62638ce5c754ac818fac9e870",
+      "title": "Podaruj komuś szansę na życie! Jubileuszowa akcja DKMS w Technikum nr 1 w Żorach",
+      "summary": "Jeden niewielki gest może uratować czyjeś życie! Już po raz dziesiąty Technikum nr 1 im. Mikołaja Kopernika w Żorach organizuje akcję rejestracji potencjalnych dawców szpiku kostnego w bazie Fundacji DKMS. Do udziału w tej wyjątkowej inicjatywie organizatorzy zapraszają w poniedziałek, 7 grudnia.",
+      "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/podaruj-komus-szanse-na-zycie-jubileuszowa-akcja-dkms-w-technikum-nr-1-w-zorach",
+      "published": "2026-11-30T00:00",
+      "source": "zory.pl",
+      "category": "Dla mieszkańca",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "587281b998fb7feea3c9cf7a6a0f5d5b5f42bc28",
+      "title": "Zanim pożyczysz - sprawdzaj, czytaj, pytaj! Startuje kampania UOKiK. Włącz się!",
+      "summary": "Reklamy zachęcają „Weź pożyczkę i ciesz się życiem! Szybko, łatwo, bez formalności! Dwa kliknięcia i pieniądze masz na koncie!”. Uważaj! Szybko i łatwo to zwykle drogo lub bardzo drogo. Nieprzemyślana pożyczka może wpędzić Cię w długi.",
+      "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/zanim-pozyczysz-sprawdzaj-czytaj-pytaj-startuje-kampania-uokik-wlacz-sie",
+      "published": "2026-11-30T00:00",
+      "source": "zory.pl",
+      "category": "Dla mieszkańca",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "a365181b47b0a4633d1b5632a66e81ef481dc6e9",
+      "title": "Grudzień pełen atrakcji w żorskiej bibliotece – warsztaty, wystawa i spotkanie literackie",
+      "summary": "Miejska Biblioteka Publiczna w Żorach zaprasza mieszkańców do wspólnego spędzania czasu w przedświątecznej atmosferze. Wśród grudniowych propozycji znalazły się kreatywne warsztaty dla dzieci i dorosłych, wystawa malarstwa, spotkanie literackie, rodzinny seans filmowy oraz gra terenowa.",
+      "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/grudzien-pelen-atrakcji-w-zorskiej-bibliotece-warsztaty-wystawa-i-spotkanie-literackie",
+      "published": "2026-11-30T00:00",
+      "source": "zory.pl",
+      "category": "Dla mieszkańca",
+      "priority": "NORMAL"
+    },
     {
       "id": "852bc9857aba68a66d10777611267d454557d7d4",
       "title": "Będą kary za niesegregowanie śmieci w Żorach? Urzędnicy dopuszczają możliwość odpowiedzialności zbiorowej",
@@ -136,7 +226,7 @@
     {
       "id": "f500a8460b1d6d860605372678c34b6023754f4d",
       "title": "Twinpigs Arena już działa! Za nami oficjalne otwarcie",
-      "summary": "27 listopada br. nastąpiło oficjalne otwarcie TwinPigs Areny - nowego obiektu sportowo-rekreacyjnego, który łączy lodowisko ze ściankami wspinaczkowymi. Nowoczesna przestrzeń przy ul. Katowickiej 24 będzie miejscem aktywnego wypoczynku, sportowych emocji i dobrej zabawy.",
+      "summary": "27 listopada br. nastąpiło oficjalne otwarcie TwinPigs Areny - nowego obiektu sportowo-rekreacyjnego, który łączy lodowisko ze ściankami wspinaczkowymi. Nowoczesna przestrzeń przy ul. Katowickiej 24 to miejsce aktywnego wypoczynku, sportowych emocji i dobrej zabawy.",
       "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/twinpigs-arena-juz-dziala-za-nami-oficjalne-otwarcie",
       "published": "2026-11-27T00:00",
       "source": "zory.pl",
@@ -414,26 +504,6 @@
       "priority": "NORMAL"
     },
     {
-      "id": "c86ea738e35a832283ada9a4bd09aa36a827ea98",
-      "title": "Śląska policja z ważnym apelem do kierowców: odśnieżajcie auta",
-      "summary": "195 zdarzeń na drogach i poszkodowanych 7 osób. To bilans za weekend na drogach województwa śląskiego.",
-      "link": "https://www.radio90.pl/slaska-policja-z-waznym-apelem-do-kierowcow-odsniezajcie-auta.html",
-      "published": "2026-11-23T09:30",
-      "source": "Radio 90",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "ebaadad9993da5816cf37a589572798fc43245bc",
-      "title": "Żory: mężczyzna utknął w śmietniku",
-      "summary": "Utknął w śmietniku i nie potrafił z niego samodzielnie wyjść. Przypadkowy przechodzień widząc wystające z pojemnika nogi wezwał do pomocy straż pożarną.",
-      "link": "https://www.radio90.pl/zory-mezczyzna-utknal-w-smietniku.html",
-      "published": "2026-11-23T08:16",
-      "source": "Radio 90",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
       "id": "cc19472367184773aef4b18222cb9e0005d8b34f",
       "title": "Ogłoszenie PWiK o braku wody - 25.11.2026 r.",
       "summary": "Przedsiębiorstwo Wodociągów i Kanalizacji Żory Sp. z o.o. zawiadamia, że z powodu prac na sieci wodociągowej, w dniu 25.11.2026 r. (środa) w godz. 8.00-14.00 nastąpi przerwa w dostawie wody.",
@@ -511,26 +581,6 @@
       "published": "2026-11-23T00:00",
       "source": "zory.pl",
       "category": "Dla mieszkańca",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "49c38be39781926206b1a3a7089abe563dff5f5a",
-      "title": "Mieszkanie blisko gór na co dzień. Jak wygląda życie na Sarnim Osiedlu w Bielsku-Białej?",
-      "summary": "Wyobraź sobie, że po zamknięciu laptopa nie wsiadasz do auta, by odstać swoje w korku na „wiślance”, ale po prostu zakładasz buty i wychodzisz na beskidzki szlak. Połączenie wielkomiejskiej wygody z dziką naturą na wyciągnięcie ręki to marzenie wielu mieszkańców aglomeracji.",
-      "link": "https://www.radio90.pl/mieszkanie-blisko-gor-na-co-dzien-jak-wyglada-zycie-na-sarnim-osiedlu-w-bielsku-bialej.html",
-      "published": "2026-11-21T23:01",
-      "source": "Radio 90",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "c0dd411270680abfdd569832854feac86617cba9",
-      "title": "Historia, w której warto zamieszkać. Przyszłość, na którą warto postawić",
-      "summary": "Kilka minut spacerem od Rynku, rzut beretem od Odry. Przy ulicy Drewnianej 9 i 11 w Raciborzu historyczne kamienice dostają drugie życie: w odnowionych murach powstają 24 mieszkania z klasyczną elewacją na zewnątrz i technologią, której nie powstydziłby się nowe budownictwo. Pompy ciepła…",
-      "link": "https://www.radio90.pl/historia-w-ktorej-warto-zamieszkac-przyszlosc-na-ktora-warto-postawic.html",
-      "published": "2026-11-21T23:01",
-      "source": "Radio 90",
-      "category": "Wiadomości",
       "priority": "NORMAL"
     },
     {
@@ -941,56 +991,6 @@
       "published": "2026-11-09T00:00",
       "source": "zory.pl",
       "category": "Dla mieszkańca",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "92d17a0a8798aa0c22019d87e0f90de2b90e68c0",
-      "title": "II przetarg na sprzedaż nieruchomości położonych przy ul. Morelowej oraz ul. Ogrodniczej",
-      "summary": "Prezydent Miasta Żory ogłasza drugi nieograniczony przetarg ustny na sprzedaż nieruchomości położonej w Żorach przy ul. Morelowej oraz drugi nieograniczony przetarg ustny na sprzedaż nieruchomości położonej przy ul. Ogrodniczej.",
-      "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/ii-przetarg-na-sprzedaz-nieruchomosci-polozonych-przy-ul-morelowej-oraz-ul-ogrodniczej",
-      "published": "2026-11-09T00:00",
-      "source": "zory.pl",
-      "category": "Dla biznesu",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "53da4de2fb2270083d86ee7e5069a63a387d7f62",
-      "title": "Posiedzenie Komisji Skarg, Wniosków i Petycji - 17 listopada 2026 r.",
-      "summary": "We wtorek, 17 listopada o godz. 16:00 w sali narad Urzędu Miasta przy Rynku 9 w Żorach odbędzie się posiedzenie Komisji Skarg, Wniosków i Petycji Rady Miasta Żory.",
-      "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/posiedzenie-komisji-skarg-wnioskow-i-petycji-17-listopada-2026-r",
-      "published": "2026-11-09T00:00",
-      "source": "zory.pl",
-      "category": "Dla mieszkańca",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "5f99d51e6a4e0897eb4a3ed0d0aae5b02b4c493d",
-      "title": "Żałoba narodowa w Polsce",
-      "summary": "W dniach 8 i 9 listopada 2026 r. na terenie całej Polski obowiązuje żałoba narodowa, ogłoszona przez Prezydenta RP w związku z tragicznymi wydarzeniami, do których doszło 7 listopada w Krakowie.",
-      "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/zaloba-narodowa-w-polsce",
-      "published": "2026-11-09T00:00",
-      "source": "zory.pl",
-      "category": "Ważne komunikaty",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "f7164ba7d047b5b17e6b3c63b7b219d22f5e2e4b",
-      "title": "Żorskie małżeństwa obchodziły wyjątkowe jubileusze",
-      "summary": "27 października 2026 roku Prezydent Miasta Żory Waldemar Socha spotkał się z małżeństwami świętującymi jubileusze wieloletniego pożycia małżeńskiego. Na uroczystość zaproszono 42 pary uhonorowane Medalami za Długoletnie Pożycie Małżeńskie, 10 par obchodzących Diamentowe Gody, czyli 60. rocznicę…",
-      "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/zorskie-malzenstwa-obchodzily-wyjatkowe-jubileusze-2",
-      "published": "2026-11-09T00:00",
-      "source": "zory.pl",
-      "category": "Dla mieszkańca",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "4edbc8aa5890fade4564075cb2e5e3b88975ded5",
-      "title": "Informacja o wyborach członków Rad Dzielnic nowej kadencji",
-      "summary": "Informujemy, że w okresie od 18 listopada 2026 r. do 26 stycznia 2027 r. odbywać się będą w naszym mieście, zgodnie z poniższym harmonogramem, wybory członków Rad Dzielnic nowej kadencji.",
-      "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/informacja-o-wyborach-czlonkow-rad-dzielnic-nowej-kadencji-1",
-      "published": "2026-11-09T00:00",
-      "source": "zory.pl",
-      "category": "Ważne komunikaty",
       "priority": "NORMAL"
     },
     {
