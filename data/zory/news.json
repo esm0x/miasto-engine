@@ -1,14 +1,64 @@
 {
-  "generated_at": "2026-12-01T01:55:00",
+  "generated_at": "2026-12-02T02:13:12",
   "count": 100,
   "failures": [],
   "items": [
+    {
+      "id": "ca879a8d2552cdf373f5a06dff17202580d106ee",
+      "title": "Raport z dróg: blisko 200 zdarzeń na start tygodnia",
+      "summary": "Blisko 200 zdarzeń na start tygodnia. Wczoraj (30.11) na śląskich drogach doszło do 198 zdarzeń, w wyniku których trzy osoby zostały ranne.",
+      "link": "https://www.radio90.pl/raport-z-drog-blisko-200-zdarzen-na-start-tygodnia.html",
+      "published": "2026-12-01T09:30",
+      "source": "Radio 90",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "d94fc2661457d6bff22d2a5f1790ccd42efbe743",
+      "title": "Pług podczas odśnieżania wpadł do fontanny na rynku. Urząd Miasta w Żorach wydał oświadczenie w tej sprawie",
+      "summary": "Miała odśnieżać drogi w rejonie żorskiego Śródmieścia. Tymczasem operator firmy wysłał kierowcę na rynek. To wtedy kierowany przez niego traktor wpadł do znajdującej się tam fontanny. Urzędnicy z Żor wydali komunikat w sprawie zdarzenia z minionego piątku (27.11). W jego wyniku zniszczeniu uległa…",
+      "link": "https://www.radio90.pl/plug-podczas-odsniezania-wpadl-do-fontanny-na-rynku-urzad-miasta-w-zorach-wydal-oswiadczenie-w-tej-sprawie.html",
+      "published": "2026-12-01T07:50",
+      "source": "Radio 90",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "eb23b0afe858cb21c5192f6e617115c400214f5b",
+      "title": "Bezpłatne wsparcie psychiczne dla kobiet z doświadczeniem choroby nowotworowej",
+      "summary": "Choroba nowotworowa to wyzwanie nie tylko dla zdrowia fizycznego, ale także psychicznego. Z myślą o kobietach, które są w trakcie leczenia onkologicznego lub mają już chorobę za sobą, powstał bezpłatny program wsparcia psychicznego, pomagający zadbać o dobre samopoczucie i odnaleźć wewnętrzną…",
+      "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/bezplatne-wsparcie-psychiczne-dla-kobiet-z-doswiadczeniem-choroby-nowotworowej",
+      "published": "2026-12-01T00:00",
+      "source": "zory.pl",
+      "category": "Dla mieszkańca",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "2bb1a0c8db78a901069099b6d9e99b97e7062fc7",
+      "title": "Jarmark Świąteczny w Żorach – ZAPRASZAMY WYSTAWCÓW!",
+      "summary": "Prezydent Miasta Żory zaprasza do składania ofert na zajęcie miejsca handlowego na Rynku w Żorach w dniach od 18-20 grudnia 2026 r.",
+      "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/jarmark-swiateczny-w-zorach-zapraszamy-wystawcow-1",
+      "published": "2026-12-01T00:00",
+      "source": "zory.pl",
+      "category": "Dla biznesu",
+      "priority": "NORMAL"
+    },
     {
       "id": "268c9c32666f0aba99436bfea41f0873145c6906",
       "title": "Policjanci z Raciborza najlepsi w policyjnych mistrzostwach w futsalu. Na podium także ekipa z Rybnika [ZDJĘCIA]",
       "summary": "Komenda w Raciborzu wygrała Wojewódzkie Mistrzostwa Policji w Piłce Nożnej Halowej, które odbyły się w Żorach. Decydujące mecze rozegrano w Hali Widowiskowo-Sportowej przy ulicy Folwareckiej 10.",
       "link": "https://www.radio90.pl/policjanci-z-raciborza-najlepsi-w-policyjnych-mistrzostwach-w-futsalu-na-podium-takze-ekipa-z-rybnika-zdjecia.html",
       "published": "2026-11-30T17:00",
+      "source": "Radio 90",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "b641cb0bde0d25e91817c8ffd28e72b2b5f30f2e",
+      "title": "Koleje Śląskie: bezpłatne przejazdy dla osób z niepełnosprawnościami",
+      "summary": "W najbliższy czwartek osoby z niepełnosprawnościami będą mogły skorzystać z darmowych przejazdów pociągami Kolei Śląskich.",
+      "link": "https://www.radio90.pl/koleje-slaskie-bezplatne-przejazdy-dla-osob-z-niepelnosprawnosciami-2.html",
+      "published": "2026-11-30T14:45",
       "source": "Radio 90",
       "category": "Wiadomości",
       "priority": "NORMAL"
@@ -474,36 +524,6 @@
       "priority": "NORMAL"
     },
     {
-      "id": "d3e1eb43adc03b2e181a9cb06a244103f195f931",
-      "title": "VII Giełda Rękodzieła i Biżuterii w Pałacu Baranowice [PATRONAT]",
-      "summary": "Giełda Rękodzieła i Biżuterii znów w Pałacu Baranowice. To impreza, która na stałe wpisała się w plan wydarzeń tego ośrodka kultury w Żorach.",
-      "link": "https://www.radio90.pl/vii-gielda-rekodziela-i-bizuterii-w-palacu-baranowice-patronat.html",
-      "published": "2026-11-23T18:00",
-      "source": "Radio 90",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "04c7b3347476d01a0c2b746c7b02d83ff67a15ee",
-      "title": "Nowe autobusy w Żorach już w przyszłym roku. To będzie siedem elektryków",
-      "summary": "Żory będą miały nowe autobusy komunikacji miejskiej. Obecny tabor Żorskiej Bezpłatnej Komunikacji Miejskiej liczący 17 elektrycznych pojazdów powiększy się o kolejnych 7 pojazdów.",
-      "link": "https://www.radio90.pl/nowe-autobusy-w-zorach-juz-w-przyszlym-roku-to-bedzie-siedem-elektrykow.html",
-      "published": "2026-11-23T14:15",
-      "source": "Radio 90",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "bf4d86ac2ff693dc7cb41657234934930cc3edd0",
-      "title": "Lider z Żor! MTS Trendy Top Żory z kolejną wygraną na koncie",
-      "summary": "Piłkarki ręczne z Żor lepsze w meczu na szczycie. MTS Trendy Top Żory, lider tabeli Ligi Centralnej Kobiet, pokonał na wyjeździe wicelidera, Koronę Handball Kielce 27:21.",
-      "link": "https://www.radio90.pl/mts-trendy-top-zory.html",
-      "published": "2026-11-23T13:15",
-      "source": "Radio 90",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
       "id": "cc19472367184773aef4b18222cb9e0005d8b34f",
       "title": "Ogłoszenie PWiK o braku wody - 25.11.2026 r.",
       "summary": "Przedsiębiorstwo Wodociągów i Kanalizacji Żory Sp. z o.o. zawiadamia, że z powodu prac na sieci wodociągowej, w dniu 25.11.2026 r. (środa) w godz. 8.00-14.00 nastąpi przerwa w dostawie wody.",
@@ -581,16 +601,6 @@
       "published": "2026-11-23T00:00",
       "source": "zory.pl",
       "category": "Dla mieszkańca",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "32245b12cff6db5fa3402dda587a0d513743a95a",
-      "title": "Jarmark Świąteczny w Żorach – ZAPRASZAMY WYSTAWCÓW!",
-      "summary": "Prezydent Miasta Żory zaprasza do składania ofert na zajęcie miejsca handlowego na Rynku w Żorach w dniach od 18-20 grudnia 2026 r.",
-      "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/jarmark-swiateczny-w-zorach-zapraszamy-wystawcow",
-      "published": "2026-11-20T00:00",
-      "source": "zory.pl",
-      "category": "Dla biznesu",
       "priority": "NORMAL"
     },
     {
@@ -981,16 +991,6 @@
       "published": "2026-11-09T00:00",
       "source": "zory.pl",
       "category": "Gospodarka odpadami",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "6fe6519e92469b6de9b21d646464a59612a789f8",
-      "title": "Odsłonięto wyjątkowy mural „Serce Roju”",
-      "summary": "Dzielnica Rój zyskała nową wizytówkę! Na elewacji budynku Ochotniczej Straży Pożarnej odsłonięto wyjątkowy mural „Serce Roju”.",
-      "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/odslonieto-wyjatkowy-mural-serce-roju",
-      "published": "2026-11-09T00:00",
-      "source": "zory.pl",
-      "category": "Dla mieszkańca",
       "priority": "NORMAL"
     },
     {

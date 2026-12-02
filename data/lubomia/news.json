@@ -1,8 +1,48 @@
 {
-  "generated_at": "2026-12-01T01:55:26",
-  "count": 70,
+  "generated_at": "2026-12-02T02:13:50",
+  "count": 69,
   "failures": [],
   "items": [
+    {
+      "id": "fc1dfe708650fdb69e1c2a7314f6a1ffcc1d9603",
+      "title": "Mikołajkowa ZUMBA",
+      "summary": "",
+      "link": "https://goksirlubomia.pl/aktualnosci-szczegoly/1965,mikolajkowa-zumba.html",
+      "published": "2026-12-02T00:00",
+      "source": "GOKSiR Lubomia",
+      "category": "Kultura",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "1fe72c36276bdf7b9c1d1ae05fcdb2c5db48f83f",
+      "title": "Bon senioralny – diagnoza społeczna",
+      "summary": "Bon senioralny – diagnoza społeczna prowadzona przez Ośrodek Pomocy Społecznej w Lubomi - informacja znajduje się w załączniku.",
+      "link": "https://lubomia.pl/wiadomosci/154678/bon-senioralny--diagnoza-spoleczna",
+      "published": "2026-12-01T15:53",
+      "source": "lubomia.pl",
+      "category": "Ogłoszenia",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "dc905aa2d87b2acc02b2603b2e87433cdf9df5ac",
+      "title": "Bezpłatne spotkania informacyjne i szkolenia z KSeF dla przedsiębiorców",
+      "summary": "Z dniem 1 stycznia 2027 roku Krajowy System e-Faktur (KSeF) wchodzi w ostatni etap wdrożenia i stanie się obligatoryjny dla podatników, którzy do tej pory korzystali ze zwolnienia ze względu na war...",
+      "link": "https://lubomia.pl/wiadomosci/154655/bezplatne-spotkania-informacyjne-i-szkolenia-z-ksef-dla-przedsie",
+      "published": "2026-12-01T13:40",
+      "source": "lubomia.pl",
+      "category": "Aktualności",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "90b926fda2c5f77159507d6a70a272c0662be07d",
+      "title": "Barbórkowa ceremonia saunowa",
+      "summary": "",
+      "link": "https://goksirlubomia.pl/aktualnosci-szczegoly/1966,barborkowa-ceremonia-saunowa.html",
+      "published": "2026-12-01T00:00",
+      "source": "GOKSiR Lubomia",
+      "category": "Kultura",
+      "priority": "NORMAL"
+    },
     {
       "id": "81ba39b639d9db16f96f8a5f6142f40a5676aae8",
       "title": "Sesja Rady Gminy Lubomia - na żywo",
@@ -254,16 +294,6 @@
       "priority": "NORMAL"
     },
     {
-      "id": "0ac9a4c15d55c07c1b9b1d8daf90c07b5fd2f81c",
-      "title": "Dzień Golonka – Oktoberfest w Bukowie",
-      "summary": "Dzień Golonka – Oktoberfest w Bukowie",
-      "link": "https://goksirlubomia.pl/aktualnosci-szczegoly/1948,dzien-golonka-oktoberfest-w-bukowie.html",
-      "published": "2026-11-05T00:00",
-      "source": "GOKSiR Lubomia",
-      "category": "Kultura",
-      "priority": "NORMAL"
-    },
-    {
       "id": "b21734e21a12cb6fe1b4698cf6f59984df00f088",
       "title": "Bezpłatne szkolenia organizowane przez Lokalną Grupę Działania „Morawskie Wrota”",
       "summary": "Lokalna Grupa Działania „Morawskie Wrota” zaprasza na&nbsp;bezpłatne szkolenia, dotyczące możliwości uzyskania wsparcia na podejmowanie oraz rozwój działalności gospodarczej w zakresie OZE i innyc...",
@@ -271,26 +301,6 @@
       "published": "2026-11-04T07:41",
       "source": "lubomia.pl",
       "category": "Aktualności",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "a992453b7cd04da4e2290bd704e1002a6d48de09",
-      "title": "Ceremonia czekoladowo-truskawkowa",
-      "summary": "",
-      "link": "https://goksirlubomia.pl/aktualnosci-szczegoly/1945,ceremonia-czekoladowo-truskawkowa.html",
-      "published": "2026-11-03T00:00",
-      "source": "GOKSiR Lubomia",
-      "category": "Kultura",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "09195147cd2c4a0950d61dfaa7da36794ac704b6",
-      "title": "Pilates z Moniką Mrozek",
-      "summary": "",
-      "link": "https://goksirlubomia.pl/aktualnosci-szczegoly/1944,pilates-z-monika-mrozek.html",
-      "published": "2026-11-03T00:00",
-      "source": "GOKSiR Lubomia",
-      "category": "Kultura",
       "priority": "NORMAL"
     },
     {
@@ -401,16 +411,6 @@
       "published": "2026-10-13T14:08",
       "source": "lubomia.pl",
       "category": "Ogłoszenia",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "d6b93f0b742a88b76e47cde2067853289384454b",
-      "title": "Kampania \"Bezpieczne Gazociągi\" - działania informacyjne dot. bezpiecznego prowadzenia prac ziemnych",
-      "summary": "Polska Spółka Gazownictwa sp. z o.o., jako operator systemu dystrybucyjnego gazowego, prowadzi kampanię informacyjno-prewencyjną „Bezpieczne Gazociągi”. Jej celem jest ograniczenie liczby uszkodze...",
-      "link": "https://lubomia.pl/wiadomosci/150183/kampania-bezpieczne-gazociagi---dzialania-informacyjne-dot-bezpi",
-      "published": "2026-10-07T10:30",
-      "source": "lubomia.pl",
-      "category": "Aktualności",
       "priority": "NORMAL"
     },
     {
@@ -532,16 +532,6 @@
       "source": "lubomia.pl",
       "category": "Ogłoszenia",
       "priority": "ALERT"
-    },
-    {
-      "id": "be11318c4e708809ee612c5471f24fbde7e05548",
-      "title": "Nagroda „Semper Fidelis”",
-      "summary": "Instytut Pamięci Narodowej przyznaje Nagrodę „Semper Fidelis”. Nagroda adresowana jest do osób, instytucji oraz organizacji społecznych prowadzących działalność w zakresie upamiętniania dziedzictwa...",
-      "link": "https://lubomia.pl/wiadomosci/143279/nagroda-semper-fidelis",
-      "published": "2026-07-06T14:11",
-      "source": "lubomia.pl",
-      "category": "Ogłoszenia",
-      "priority": "NORMAL"
     },
     {
       "id": "9474297ccf10a4c86d88ba05f4e6266be712ba39",
