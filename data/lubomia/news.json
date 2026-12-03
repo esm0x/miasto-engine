@@ -1,8 +1,18 @@
 {
-  "generated_at": "2026-12-02T02:13:50",
-  "count": 69,
+  "generated_at": "2026-12-03T07:06:45",
+  "count": 70,
   "failures": [],
   "items": [
+    {
+      "id": "imgw-Sk20261202105403528",
+      "title": "IMGW: Opady marznące",
+      "summary": "Stopień 1. Obowiązuje do 2026-12-03 17:00. Prognozowane są okresami słabe opady marznącego deszczu powodujące gołoledź.",
+      "link": "https://danepubliczne.imgw.pl/api/data/warningsmeteo",
+      "published": "2026-12-02T11:54",
+      "source": "IMGW",
+      "category": "Ostrzeżenia",
+      "priority": "ALERT"
+    },
     {
       "id": "fc1dfe708650fdb69e1c2a7314f6a1ffcc1d9603",
       "title": "Mikołajkowa ZUMBA",

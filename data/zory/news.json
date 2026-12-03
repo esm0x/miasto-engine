@@ -1,8 +1,58 @@
 {
-  "generated_at": "2026-12-02T02:13:12",
+  "generated_at": "2026-12-03T07:06:16",
   "count": 100,
   "failures": [],
   "items": [
+    {
+      "id": "ca3821538444e673f71b62229a995b0427140abd",
+      "title": "Jakie leki i choroby zgłosić dentyście przed rozpoczęciem leczenia",
+      "summary": "Na wizytę stomatologiczną warto zabrać listę przyjmowanych leków, nawet jeśli chodzi tylko o naprawę plomby. Preparat na serce, leczenie osteoporozy czy zmiana dawki insuliny mogą mieć znaczenie przy planowaniu zabiegu. Choroba przewlekła nie oznacza jednak, że trzeba zrezygnować z leczenia zębów.",
+      "link": "https://www.radio90.pl/jakie-leki-i-choroby-zglosic-dentyscie-przed-rozpoczeciem-leczenia.html",
+      "published": "2026-12-02T14:04",
+      "source": "Radio 90",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "imgw-Sk20261202105359263",
+      "title": "IMGW: Opady marznące",
+      "summary": "Stopień 1. Obowiązuje do 2026-12-03 22:00. Prognozowane są okresami słabe opady marznącego deszczu powodujące gołoledź.",
+      "link": "https://danepubliczne.imgw.pl/api/data/warningsmeteo",
+      "published": "2026-12-02T11:53",
+      "source": "IMGW",
+      "category": "Ostrzeżenia",
+      "priority": "ALERT"
+    },
+    {
+      "id": "5493fdc9fe71c89eea73b1b97891a7c2d0271eed",
+      "title": "Koleje Śląskie: na mikołajki z biletami za złotówkę",
+      "summary": "Mikołajkowy prezent dla dzieci i młodzieży od Kolei Śląskich. W niedzielę 6 grudnia najmłodsi pasażerowie będą mogli podróżować za symboliczną złotówkę dzięki ofercie specjalnej “Koleją do Mikołaja”. To dobra okazja, żeby wybrać się pociągiem na mikołajkową imprezę czy któryś z jarmarków…",
+      "link": "https://www.radio90.pl/koleje-slaskie-na-mikolajki-z-biletami-za-zlotowke.html",
+      "published": "2026-12-02T08:00",
+      "source": "Radio 90",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "8d051b9d9cfaa48888428c6bc2068800d4f4d149",
+      "title": "Barbórka na liście UNESCO. Kopalnia Ignacy zaprasza na obchody [AKTUALIZACJA]",
+      "summary": "Barbórka na liście UNESCO. Tradycje górnicze i obchody Barbórki znalazły się na Reprezentatywnej Liście Niematerialnego Dziedzictwa Kulturowego Ludzkości na wniosek Polski, Austrii i Luksemburga. W piątek 4 grudnia obchody Dnia Świętej Barbary, ważnego święta w naszym regionie.",
+      "link": "https://www.radio90.pl/barborka-na-liscie-unesco-kopalnia-ignacy-zaprasza-na-obchody.html",
+      "published": "2026-12-02T06:15",
+      "source": "Radio 90",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "a3d2cd0fe6c1b893dcbcdca0cd6c6bff980425a1",
+      "title": "Ostrzeżenie przed opadami marznącego deszczu - 3 grudnia 2026 r.",
+      "summary": "Biuro Prognoz Meteorologicznych Instytutu Meteorologii i Gospodarki Wodnej ostrzega, że w dniu jutrzejszym mogą wystąpić słabe opady marznącego deszczu powodujące gołoledź.",
+      "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/ostrzezenie-przed-opadami-marznacego-deszczu-3-grudnia-2026-r",
+      "published": "2026-12-02T00:00",
+      "source": "zory.pl",
+      "category": "Ważne komunikaty",
+      "priority": "ALERT"
+    },
     {
       "id": "ca879a8d2552cdf373f5a06dff17202580d106ee",
       "title": "Raport z dróg: blisko 200 zdarzeń na start tygodnia",
@@ -474,16 +524,6 @@
       "priority": "NORMAL"
     },
     {
-      "id": "3a37a532dab316e209acfb5cebee1b958c90b884",
-      "title": "Wojewódzkie Mistrzostwa Policji w futsalu w Żorach. Dziś jeszcze faza grupowa, w piątek wielki finał [ZDJĘCIA]",
-      "summary": "W Żorach rozpoczęły się Wojewódzkie Mistrzostwa Policji w piłce nożnej halowej. Jeszcze dziś, we wtorek (24.11) w hali widowiskowo-sportowej przy ulicy Folwareckiej rywalizują drużyny reprezentujące jednostki policji z całego garnizonu śląskiego.",
-      "link": "https://www.radio90.pl/wojewodzkie-mistrzostwa-policji-w-futsalu-w-zorach-dzis-jeszcze-faza-grupowa-w-piatek-wielki-final-zdjecia.html",
-      "published": "2026-11-24T09:10",
-      "source": "Radio 90",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
       "id": "1806a058d44f8adbd77e7216e4a1dae5c52890bc",
       "title": "Utrudnienia w ruchu na ul. Gajowej – zmiany w dojeździe do posesji",
       "summary": "Od poniedziałku, 30 listopada 2026 r., na ul. Gajowej w Żorach prowadzone będą prace drogowe, w związku z którymi droga zostanie zamknięta dla ruchu w dwóch miejscach. Zmieni się również sposób dojazdu do posesji. Prosimy mieszkańców i kierowców o zapoznanie się z nową organizacją ruchu.",
@@ -501,26 +541,6 @@
       "published": "2026-11-24T00:00",
       "source": "zory.pl",
       "category": "Dla mieszkańca",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "3b3e1323671a8403f32426f54190c069d4824b4b",
-      "title": "Policjanci z Żor zatrzymali dwóch mężczyzn z narkotykami. Jeden miał przy sobie „zombie”, drugi „trawkę”",
-      "summary": "Problem narkotyków dotyczy osób w różnym wieku. Przykład podają żorscy policjanci, którzy w ciągu jednego weekendu zatrzymali dwóch mężczyzn 41- i 19-latka.",
-      "link": "https://www.radio90.pl/policjanci-z-zor-zatrzymali-dwoch-mezczyzn-z-narkotykami-jeden-mial-przy-sobie-zombie-drugi-trawke.html",
-      "published": "2026-11-23T20:35",
-      "source": "Radio 90",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "11357ffe5329f049fa53316629d7cb2150ae5da3",
-      "title": "Trzy ofiary czadu na Śląsku. Strażacy podsumowali początek sezonu grzewczego",
-      "summary": "Trzy osoby zmarły w województwie śląskim w wyniku zatrucia tlenkiem węgla. Od początku października strażacy odnotowali ponad sto zdarzeń związanych z emisją czadu w budynkach mieszkalnych. Poszkodowane zostały 24 osoby, w tym troje dzieci.",
-      "link": "https://www.radio90.pl/trzy-ofiary-czadu-na-slasku-strazacy-podsumowali-poczatek-sezonu-grzewczego.html",
-      "published": "2026-11-23T20:00",
-      "source": "Radio 90",
-      "category": "Wiadomości",
       "priority": "NORMAL"
     },
     {
@@ -971,26 +991,6 @@
       "published": "2026-11-12T00:00",
       "source": "zory.pl",
       "category": "Sport",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "d3368e8d9f17327e9d50534acbfb8066208ce2ca",
-      "title": "Żory uczciły 108. rocznicę odzyskania przez Polskę niepodległości",
-      "summary": "W środę, 11 listopada, mieszkańcy Żor wspólnie świętowali 108. rocznicę odzyskania przez Polskę niepodległości. Był to dzień szczególnej pamięci o tych, którzy walczyli o wolność Ojczyzny, a także okazja do wyrażenia szacunku dla historii i narodowych tradycji.",
-      "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/zory-uczcily-108-rocznice-odzyskania-przez-polske-niepodleglosci",
-      "published": "2026-11-11T00:00",
-      "source": "zory.pl",
-      "category": "Dla mieszkańca",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "9b4d0e8c5e13daf3ef43174efdf071e49fa41b68",
-      "title": "Segregujmy więcej, wyrzucajmy mniej! Razem poprawmy poziom recyklingu w Żorach",
-      "summary": "Każda gmina w Polsce jest zobowiązana do osiągania określonych przepisami prawa poziomów przygotowania do ponownego użycia i recyklingu odpadów komunalnych. Wymagania te z roku na rok rosną, co oznacza, że coraz większa część wytwarzanych przez nas odpadów powinna trafiać do ponownego wykorzystania…",
-      "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/segregujmy-wiecej-wyrzucajmy-mniej-razem-poprawmy-poziom-recyklingu-w-zorach",
-      "published": "2026-11-09T00:00",
-      "source": "zory.pl",
-      "category": "Gospodarka odpadami",
       "priority": "NORMAL"
     },
     {

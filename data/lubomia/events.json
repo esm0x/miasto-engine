@@ -1,15 +1,10 @@
 {
-  "generated_at": "2026-12-02T02:12:40",
+  "generated_at": "2026-12-03T07:05:38",
   "sources": [
     "lubomia.pl"
   ],
   "count": 16,
-  "failures": [
-    {
-      "source": "biletyna.pl",
-      "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://biletyna.pl/Lubomia"
-    }
-  ],
+  "failures": [],
   "events": [
     {
       "id": "lub-8628-barborka-w-syryni",
