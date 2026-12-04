@@ -1,8 +1,68 @@
 {
-  "generated_at": "2026-12-03T07:06:16",
+  "generated_at": "2026-12-04T07:52:41",
   "count": 100,
   "failures": [],
   "items": [
+    {
+      "id": "2d0adb357aa4677454604d22036a85e6f40a13dd",
+      "title": "Przyśpiewki, górnicze orkiestry, golonko… Barbórka to zawsze było ważne święto na Śląsku [ARCHIWALNE FOTO]",
+      "summary": "Barbórka na Śląsku zawsze była hucznie obchodzona. Rano obowiązkowa msza, za górników, ich rodziny, szczęśliwe powroty do domów. W domach uroczyste obiady, spotkania z seniorami rodów, braćmi, akademia w pobliskiej szkole czy przedszkolu, a także karczmy piwne. Też tradycyjne. Bez udziału kobiet…",
+      "link": "https://www.radio90.pl/przyspiewki-gornicze-orkiestry-golonko-barborka-to-zawsze-bylo-wazne-swieto-na-slasku-archiwalne-foto.html",
+      "published": "2026-12-04T07:30",
+      "source": "Radio 90",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "d64e81c01ce3b846fb2f923d68e23292b97b5f0e",
+      "title": "Gołoledź na Śląsku. Meteorolodzy ostrzegają przed marznącymi opadami",
+      "summary": "Przed marznącymi opadami deszczu ostrzegają meteorolodzy. Sygnały o tym zjawisku płyną dziś ze środkowej i wschodniej części Polski. Ostrzeżenie obowiązuje również w naszym regionie.",
+      "link": "https://www.radio90.pl/gololedz-na-slasku-meteorolodzy-ostrzegaja-przed-marznacymi-opadami.html",
+      "published": "2026-12-03T14:30",
+      "source": "Radio 90",
+      "category": "Wiadomości",
+      "priority": "ALERT"
+    },
+    {
+      "id": "83542ae6b12d874958718f36c3b1025167e52fcb",
+      "title": "Alert synoptyków: dziś możliwe marznące opady deszczu",
+      "summary": "Uwaga na marznące opady deszczu, to już jutro (3.12) od godzin porannych.",
+      "link": "https://www.radio90.pl/alert-synoptykow-dzis-mozliwe-marznace-opady-deszczu.html",
+      "published": "2026-12-03T07:30",
+      "source": "Radio 90",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "9b078a8e4e8c71b91170771ac8ba459c0b82798e",
+      "title": "Ostrzeżenie przed opadami marznącego deszczu - 3-4 grudnia 2026 r.",
+      "summary": "Biuro Prognoz Meteorologicznych Instytutu Meteorologii i Gospodarki Wodnej ostrzega, że w dniu dzisiejszym i jutrzejszym mogą wystąpić słabe opady marznącego deszczu powodujące gołoledź.",
+      "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/ostrzezenie-przed-opadami-marznacego-deszczu-3-4-grudnia-2026-r",
+      "published": "2026-12-03T00:00",
+      "source": "zory.pl",
+      "category": "Ważne komunikaty",
+      "priority": "ALERT"
+    },
+    {
+      "id": "2ef4e1dc4a182a2433f769100783a6f149e5d640",
+      "title": "Zebranie mieszkańców Dzielnicy Śródmieście",
+      "summary": "W dniu 10.12.2026 r. na godzinę 17.00 w Szkole Podstawowej Nr 3 (budynek nr 2) odbędzie się odroczone zebranie mieszkańców Dzielnicy Śródmieście.",
+      "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/zebranie-mieszkancow-dzielnicy-srodmiescie",
+      "published": "2026-12-03T00:00",
+      "source": "zory.pl",
+      "category": "Dla mieszkańca",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "b0341dac6d6fcfd53cb6a7d97cfdd8ddcee6fc5a",
+      "title": "Mikołajki z piłką ręczną!",
+      "summary": "Sportowe emocje i wyjątkowe atrakcje dla najmłodszych – tak zapowiada się najbliższe spotkanie MTS Trendy Top Żory. Już w niedzielę, 6 grudnia, żorskie szczypiornistki zmierzą się przed własną publicznością z KPR Koszalin. Z okazji mikołajek na najmłodszych kibiców będzie czekała wyjątkowa…",
+      "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/mikolajki-z-pilka-reczna",
+      "published": "2026-12-03T00:00",
+      "source": "zory.pl",
+      "category": "Dla mieszkańca",
+      "priority": "NORMAL"
+    },
     {
       "id": "ca3821538444e673f71b62229a995b0427140abd",
       "title": "Jakie leki i choroby zgłosić dentyście przed rozpoczęciem leczenia",
@@ -12,16 +72,6 @@
       "source": "Radio 90",
       "category": "Wiadomości",
       "priority": "NORMAL"
-    },
-    {
-      "id": "imgw-Sk20261202105359263",
-      "title": "IMGW: Opady marznące",
-      "summary": "Stopień 1. Obowiązuje do 2026-12-03 22:00. Prognozowane są okresami słabe opady marznącego deszczu powodujące gołoledź.",
-      "link": "https://danepubliczne.imgw.pl/api/data/warningsmeteo",
-      "published": "2026-12-02T11:53",
-      "source": "IMGW",
-      "category": "Ostrzeżenia",
-      "priority": "ALERT"
     },
     {
       "id": "5493fdc9fe71c89eea73b1b97891a7c2d0271eed",
@@ -494,36 +544,6 @@
       "priority": "NORMAL"
     },
     {
-      "id": "b60610df08647896aaaa5de74ca53d79d2a79ba7",
-      "title": "Wolontariusz Roku 2026: wiemy, kto otrzymał ten zaszczytny tytuł",
-      "summary": "Wolontariusz Roku 2026 Subregionu Zachodniego już oficjalnie wybrany! Kapituła zdecydowała, że tytuł należy do Elżbiety Golec, prezes Stowarzyszenia Radlińska Przystań. Kogo jeszcze nagrodzono w czasie gali? Sprawdźcie!",
-      "link": "https://www.radio90.pl/wolontariusz-roku-2026-wiemy-kto-otrzymal-ten-zaszczytny-tytul.html",
-      "published": "2026-11-24T19:19",
-      "source": "Radio 90",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "aa70e97267f96ae1077ff3e0bfd85d74aa124f1c",
-      "title": "PWiK w Żorach zapowiada przerwę w dostawie wody. Kiedy jej nie będzie i przy jakich ulicach?",
-      "summary": "Przy trzech ulicach w Żorach - przy ul. Wodzisławskiej, Warszawskiej, a także Paryskiej - jak przekazują w miejscowym Urzędzie Miasta, nie będzie jutro, w środę (25.11) wody. - Z powodu prac na sieci wodociągowej - słyszymy w żorskim magistracie, w którym - za żorskim Przedsiębiorstwem Wodociągów i…",
-      "link": "https://www.radio90.pl/pwik-w-zorach-zapowiada-przerwe-w-dostawie-wody-kiedy-jej-nie-bedzie-i-przy-jakich-ulicach.html",
-      "published": "2026-11-24T17:25",
-      "source": "Radio 90",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "75fd5255517042fd9d002e53d4e29980e9491ed0",
-      "title": "Karma dla szczeniaka – jak czytać skład i kiedy przejść na karmę dla dorosłego psa?",
-      "summary": "Szczeniak, który trafia do nowego domu, zwykle otrzymuje od hodowcy niewielki zapas dotychczasowej karmy. Opiekun musi więc dość szybko zdecydować, czym będzie karmił go w kolejnych miesiącach. Przy wyborze warto sprawdzić cztery kwestie: czy karma jest pełnoporcjowa i przeznaczona dla szczeniąt…",
-      "link": "https://www.radio90.pl/karma-dla-szczeniaka-jak-czytac-sklad-i-kiedy-przejsc-na-karme-dla-doroslego-psa.html",
-      "published": "2026-11-24T14:30",
-      "source": "Radio 90",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
       "id": "1806a058d44f8adbd77e7216e4a1dae5c52890bc",
       "title": "Utrudnienia w ruchu na ul. Gajowej – zmiany w dojeździe do posesji",
       "summary": "Od poniedziałku, 30 listopada 2026 r., na ul. Gajowej w Żorach prowadzone będą prace drogowe, w związku z którymi droga zostanie zamknięta dla ruchu w dwóch miejscach. Zmieni się również sposób dojazdu do posesji. Prosimy mieszkańców i kierowców o zapoznanie się z nową organizacją ruchu.",
@@ -971,26 +991,6 @@
       "published": "2026-11-12T00:00",
       "source": "zory.pl",
       "category": "Dla mieszkańca",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "72f5dcd281f4da1470146f150354ab26f343ada7",
-      "title": "Żorzanie z sukcesami na Mistrzostwach Śląska w Rummikub!",
-      "summary": "Reprezentanci Żor z powodzeniem rywalizowali podczas Mistrzostw Śląska w Rummikub, które odbyły się w sobotę, 7 listopada w Mysłowicach. W turnieju wzięło udział 100 zawodników, którzy przez cały rok wywalczyli kwalifikacje podczas turniejów i rozgrywek ligowych. Wśród uczestników nie zabrakło…",
-      "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/zorzanie-z-sukcesami-na-mistrzostwach-slaska-w-rummikub",
-      "published": "2026-11-12T00:00",
-      "source": "zory.pl",
-      "category": "Sport",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "24b35c0f2f6d8c468f43d08aef510f5630ebffbb",
-      "title": "Bezpłatne treningi piłki ręcznej dla dzieci w Żorach!",
-      "summary": "Twoje dziecko lubi sport, ruch i rywalizację? A może dopiero chce rozpocząć swoją przygodę z piłką ręczną? Akademia Piłki Ręcznej MTS Żory zaprasza na bezpłatne treningi dla chłopców. Zajęcia odbywają się we wtorki i czwartki w Zespole Szkół nr 3 w Żorach.",
-      "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/bezplatne-treningi-pilki-recznej-dla-dzieci-w-zorach",
-      "published": "2026-11-12T00:00",
-      "source": "zory.pl",
-      "category": "Sport",
       "priority": "NORMAL"
     },
     {

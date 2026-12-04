@@ -1,17 +1,47 @@
 {
-  "generated_at": "2026-12-03T07:06:45",
-  "count": 70,
+  "generated_at": "2026-12-04T07:53:23",
+  "count": 69,
   "failures": [],
   "items": [
     {
-      "id": "imgw-Sk20261202105403528",
-      "title": "IMGW: Opady marznące",
-      "summary": "Stopień 1. Obowiązuje do 2026-12-03 17:00. Prognozowane są okresami słabe opady marznącego deszczu powodujące gołoledź.",
-      "link": "https://danepubliczne.imgw.pl/api/data/warningsmeteo",
-      "published": "2026-12-02T11:54",
-      "source": "IMGW",
-      "category": "Ostrzeżenia",
-      "priority": "ALERT"
+      "id": "e66d701ef7f00b8889bdb639f1a24165c92cc786",
+      "title": "Biesiada Barbórkowa",
+      "summary": "Zapraszamy wszystkich mieszkańców na Biesiadę Barbórkową. Szczegóły na plakacie",
+      "link": "https://lubomia.pl/wiadomosci/154848/biesiada-barborkowa",
+      "published": "2026-12-03T10:00",
+      "source": "lubomia.pl",
+      "category": "Aktualności",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "7c063a4ab7d7c7f259e885b24bfdd8ef62e77b4e",
+      "title": "Mikołajkowa ceremonia",
+      "summary": "",
+      "link": "https://goksirlubomia.pl/aktualnosci-szczegoly/2021,mikolajkowa-ceremonia.html",
+      "published": "2026-12-03T00:00",
+      "source": "GOKSiR Lubomia",
+      "category": "Kultura",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "9fbadced082a2514f432218a5fceb05e25c9e3af",
+      "title": "ROZWIĄZANIE KONKURSU „TAJEMNICA BORDYNOWSKIEJ PANI”",
+      "summary": "ROZWIĄZANIE KONKURSU „TAJEMNICA BORDYNOWSKIEJ PANI” Z radością ogłaszamy rozwiązanie konkursu „Tajemnica Bordynowskiej Pani”! Serdecznie zapraszamy wszystkich uczestników konkursu na uroczyste spotkanie, które od",
+      "link": "https://goksirlubomia.pl/aktualnosci-szczegoly/2020,rozwiazanie-konkursu-tajemnica-bordynowskiej-pani.html",
+      "published": "2026-12-03T00:00",
+      "source": "GOKSiR Lubomia",
+      "category": "Kultura",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "10ea00db3eca2300eefe5cfeac3792fb9b6ca5c5",
+      "title": "Święto Świętej Cecylii z Chórem LUTNIA",
+      "summary": "Święta Cecylia, patronka muzyki kościelnej i śpiewu, to szczególny dzień dla wszystkich miłośników muzyki, a zwłaszcza dla chórzystów. Z tej wyjątkowej okazji Chór LUTNIA uroczyście obchodził swoje święto. W",
+      "link": "https://goksirlubomia.pl/aktualnosci-szczegoly/2019,swieto-swietej-cecylii-z-chorem-lutnia.html",
+      "published": "2026-12-03T00:00",
+      "source": "GOKSiR Lubomia",
+      "category": "Kultura",
+      "priority": "NORMAL"
     },
     {
       "id": "fc1dfe708650fdb69e1c2a7314f6a1ffcc1d9603",
@@ -234,16 +264,6 @@
       "priority": "NORMAL"
     },
     {
-      "id": "8651932c6f86cff8e76af1cb9d80fb65de48bd46",
-      "title": "Biesiada Barbórkowa",
-      "summary": "",
-      "link": "https://goksirlubomia.pl/aktualnosci-szczegoly/1955,biesiada-barborkowa.html",
-      "published": "2026-11-15T00:00",
-      "source": "GOKSiR Lubomia",
-      "category": "Kultura",
-      "priority": "NORMAL"
-    },
-    {
       "id": "5645180b2bf22d494fb2e29d6d74fae188f592f2",
       "title": "Obchody Święta Niepodległości",
       "summary": "Obchody Narodowego Święta Niepodległości w Gminie Lubomia Dziś w Gminie Lubomia wspólnie świętowaliśmy Narodowe Święto Niepodległości – wyjątkowy dzień, który przypomina nam o historii, poświęceniu i miłości do Ojczyz",
@@ -274,16 +294,6 @@
       "priority": "NORMAL"
     },
     {
-      "id": "284e2f287730add87e66fbba334cb1beae4247c2",
-      "title": "Warsztaty z ceramiki - „LEGENDA BORDYNOWSKIEJ PANI”",
-      "summary": "Warsztaty z ceramiki - „LEGENDA BORDYNOWSKIEJ PANI” Dzisiaj w Gminnym Ośrodku Kultury, Sportu i Rekreacji w Lubomi odbyły się kolejne warsztaty realizowane w ramach projektu „LEGENDA BORDYNOWSKIEJ PANI” – tym razem poświ�",
-      "link": "https://goksirlubomia.pl/aktualnosci-szczegoly/1951,warsztaty-z-ceramiki-legenda-bordynowskiej-pani.html",
-      "published": "2026-11-10T00:00",
-      "source": "GOKSiR Lubomia",
-      "category": "Kultura",
-      "priority": "NORMAL"
-    },
-    {
       "id": "0d3c2fc479cee1283e711131708b20cecbcf39b0",
       "title": "Żałoba Narodowa w dniach 8 i 9 listopada 2026 r.",
       "summary": "W związku z tragicznymi wydarzeniami, do których doszło 7 listopada 2026 r. w Krakowie&nbsp;Prezydent RP Karol Nawrocki podpisał rozporządzenie z dnia 7 listopada 2026 r. w sprawie wprowadzenia ża...",
@@ -291,16 +301,6 @@
       "published": "2026-11-09T09:40",
       "source": "lubomia.pl",
       "category": "Aktualności",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "8b91686468c45df295d8dde5478e53aae62f070b",
-      "title": "Ceremonia saunowa z Adamem i Kasią",
-      "summary": "",
-      "link": "https://goksirlubomia.pl/aktualnosci-szczegoly/1950,ceremonia-saunowa-z-adamem-i-kasia.html",
-      "published": "2026-11-09T00:00",
-      "source": "GOKSiR Lubomia",
-      "category": "Kultura",
       "priority": "NORMAL"
     },
     {
@@ -381,16 +381,6 @@
       "published": "2026-10-19T07:50",
       "source": "Radio 90",
       "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "8121f014b78971d7e8534e7bd3a17dea472fbfa2",
-      "title": "Infrastruktura sportowa w sołectwie Lubomia",
-      "summary": "Stadion LKS „Silesia” Lubomia! &nbsp; Wójt Gminy Lubomia informuje, iż Gmina Lubomia zakończyła prace budowlane związane z przebudową &nbsp;budynku zaplecza szatniowo-sanitarnego LKS-u „Silesia” L...",
-      "link": "https://lubomia.pl/wiadomosci/150932/infrastruktura-sportowa-w-solectwie-lubomia",
-      "published": "2026-10-15T12:59",
-      "source": "lubomia.pl",
-      "category": "Aktualności",
       "priority": "NORMAL"
     },
     {
