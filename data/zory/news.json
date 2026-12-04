@@ -1,8 +1,38 @@
 {
-  "generated_at": "2026-12-04T07:52:41",
+  "generated_at": "2026-12-04T20:46:01",
   "count": 100,
   "failures": [],
   "items": [
+    {
+      "id": "82a32219a8a66c2677e254c17725f4ad7c040a1b",
+      "title": "Żory: zaatakował dziadka kluczem nasadowym",
+      "summary": "Pijany 18-latek rzucił się na swojego dziadka z kluczem nasadowym w dłoni. Wczoraj po 1.30 w nocy policjanci interweniowali w jednym z mieszkań w dzielnicy Żor, Zachód.",
+      "link": "https://www.radio90.pl/zory-zaatakowal-dziadka-kluczem-nasadowym.html",
+      "published": "2026-12-04T17:45",
+      "source": "Radio 90",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "42964e8bbe276a6fb48836995a4b6438d211badc",
+      "title": "Kolejny alert synoptyków przed marznącym deszczem",
+      "summary": "Meteorolodzy znów ostrzegają przed marznącymi opadami. Regionalne Biuro Prognoz Meteorologicznych w Krakowie przedłużyło ostrzeżenie pierwszego stopnia dla środkowej i północnej części województwa.",
+      "link": "https://www.radio90.pl/kolejny-alert-synoptykow-przed-marznacym-deszczem.html",
+      "published": "2026-12-04T13:05",
+      "source": "Radio 90",
+      "category": "Wiadomości",
+      "priority": "ALERT"
+    },
+    {
+      "id": "imgw-Sk20261204083424357",
+      "title": "IMGW: Opady marznące",
+      "summary": "Stopień 1. Obowiązuje do 2026-12-05 11:00. Miejscami występują i nadal prognozowane są okresami słabe opady marznącej mżawki powodujące gołoledź.",
+      "link": "https://danepubliczne.imgw.pl/api/data/warningsmeteo",
+      "published": "2026-12-04T09:34",
+      "source": "IMGW",
+      "category": "Ostrzeżenia",
+      "priority": "ALERT"
+    },
     {
       "id": "2d0adb357aa4677454604d22036a85e6f40a13dd",
       "title": "Przyśpiewki, górnicze orkiestry, golonko… Barbórka to zawsze było ważne święto na Śląsku [ARCHIWALNE FOTO]",
@@ -11,6 +41,36 @@
       "published": "2026-12-04T07:30",
       "source": "Radio 90",
       "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "b4389160a239839765e67e03d821575300717df5",
+      "title": "Ostrzeżenie przed marznącymi opadami - 4-5 grudnia 2026 r.",
+      "summary": "Biuro Prognoz Meteorologicznych Instytutu Meteorologii i Gospodarki Wodnej ostrzega, że dziś i jutro w Żorach mogą wystąpić marznące opady deszczu.",
+      "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/ostrzezenie-przed-marznacymi-opadami-4-5-grudnia-2026-r",
+      "published": "2026-12-04T00:00",
+      "source": "zory.pl",
+      "category": "Ważne komunikaty",
+      "priority": "ALERT"
+    },
+    {
+      "id": "e805a92b8819394aa70282377279f1170f444b1c",
+      "title": "Praca w Urzędzie Miasta Żory – nabór na stanowisko inspektora w Wydziale Zarządzania Kryzysowego",
+      "summary": "Prezydent Miasta Żory ogłasza nabór na wolne stanowisko urzędnicze inspektora w Wydziale Zarządzania Kryzysowego i Spraw Gospodarczych – Referacie Zarządzania Kryzysowego. Osoby zainteresowane pracą w Urzędzie Miasta Żory mogą składać dokumenty aplikacyjne do 14 grudnia 2026 r.",
+      "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/praca-w-urzedzie-miasta-zory-nabor-na-stanowisko-inspektora-ds-zarzadzania-kryzysowego",
+      "published": "2026-12-04T00:00",
+      "source": "zory.pl",
+      "category": "Ważne komunikaty",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "d33388e85f501df59a6246cd9ec87f0b01a1990e",
+      "title": "Ogłoszenie o Konkursie ofert Nr 2/2027",
+      "summary": "Prezydent Miasta Żory ogłasza otwarty konkurs ofert nr 2/2027 na realizację w roku 2027, zadania publicznego miasta w zakresie działań na rzecz osób z niepełnosprawnościami, którego adresatami są mieszkańcy Żor.",
+      "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/ogloszenie-o-konkursie-ofert-nr-2-2027",
+      "published": "2026-12-04T00:00",
+      "source": "zory.pl",
+      "category": "Dla biznesu",
       "priority": "NORMAL"
     },
     {
@@ -484,26 +544,6 @@
       "priority": "NORMAL"
     },
     {
-      "id": "373835be43aea7fcf04d1af11bb5bf769e2af6dd",
-      "title": "Czekoladowy brąz podbija modę – z czym łączyć brązowe kozaki?",
-      "summary": "Sezon jesienno-zimowy wprowadza na ulice miast odcień, który zastąpił dominującą od lat czerń. Czekoladowy brąz stał się barwą numer jeden wśród obuwia, a kozaki w tym kolorze pojawiają się w kolekcjach niemal każdej marki. Ten uniwersalny ton pasuje do wielu stylizacji i sprawdza się zarówno w…",
-      "link": "https://www.radio90.pl/czekoladowy-braz-podbija-mode-z-czym-laczyc-brazowe-kozaki.html",
-      "published": "2026-11-25T08:18",
-      "source": "Radio 90",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "32e53aba1fa59df1b816f381f9f19fb2bf5fae9b",
-      "title": "Elektronika na prezent pod choinkę – szukamy pomysły dla ucznia, seniora i gracza",
-      "summary": "Elektronika na prezent łączy przyjemność z praktycznością i służy latami, o ile dopasujesz ją do potrzeb obdarowanej osoby. Podpowiadamy, co wybrać dla ucznia, seniora, gracza, żony i męża oraz jakie drobiazgi sprawdzą się u każdego.",
-      "link": "https://www.radio90.pl/elektronika-na-prezent-pod-choinke-szukamy-pomysly-dla-ucznia-seniora-i-gracza.html",
-      "published": "2026-11-25T08:11",
-      "source": "Radio 90",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
       "id": "413bae1d976edefd44f7b2bdb4913edb50a1cfbd",
       "title": "Ulgi w MZK",
       "summary": "W związku ze zmianami organizacyjnymi, które od 24 listopada 2026 r. zaszły w MZK Jastrzębie-Zdrój, prosimy o zapoznanie się z nowymi zasadami w zakresie ulg w płatnościach za przejazdy, które obowiązywać będą od 1 grudnia 2026 roku.",
@@ -948,46 +988,6 @@
       "title": "Informacja Koła Łowieckiego HUBERTUS o polowaniu",
       "summary": "Zgodnie z art. 42ab ust. 1 ustawy z dnia 13 października 1995 r. Prawo łowieckie (tekst jednolity Dz.U. 2025 poz. 539), Zarząd Koła Łowieckiego HUBERTUS z siedzibą w Orzeszu informuje o planowanym terminie polowania zbiorowego organizowanego przez ww. Koło.",
       "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/informacja-kola-lowieckiego-hubertus-o-polowaniu",
-      "published": "2026-11-12T00:00",
-      "source": "zory.pl",
-      "category": "Dla mieszkańca",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "451ffaf7bfba6fa6110b995bffd2cead0132fc6a",
-      "title": "Bezpłatne badania wzroku dla mieszkańców Żor",
-      "summary": "Mieszkańcy Żor mogą skorzystać z bezpłatnych badań w kierunku wykrywania zwyrodnienia siatkówki związanego z wiekiem (AMD) oraz ocznych powikłań cukrzycy. Badania odbędą się 19 i 20 listopada 2026 roku w Szpitalu Miejskim w Żorach.",
-      "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/bezplatne-badania-wzroku-dla-mieszkancow-zor",
-      "published": "2026-11-12T00:00",
-      "source": "zory.pl",
-      "category": "Dla mieszkańca",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "4c111791899b4af76eb8f72f8c524b261693d8c0",
-      "title": "Żorzanin z nominacją do Nagrody Gabrieli Zapolskiej 2026",
-      "summary": "Dziewięcioro autorów i autorek walczyło o Nagrodę im. Gabrieli Zapolskiej w pierwszej edycji Ogólnopolskiego Konkursu Dramaturgicznego. O miano najlepszego współczesnego dramatu rywalizował także żorski pisarz, Przemysław Karbowski.",
-      "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/zorzanin-z-nominacja-do-nagrody-gabrieli-zapolskiej-2026",
-      "published": "2026-11-12T00:00",
-      "source": "zory.pl",
-      "category": "Dla mieszkańca",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "108f08d41737a68fb762586d3bcf3d2419cc5ba7",
-      "title": "Ważna informacja dotycząca aktywacji mKarty dla dziecka",
-      "summary": "Informujemy, że samo zaakceptowanie wniosku o wydanie mKarty (Żorskiej Karty Mieszkańca) dla dziecka przez Wydział Polityki Społecznej Urzędu Miasta Żory nie oznacza jeszcze aktywacji karty.",
-      "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/wazna-informacja-dotyczaca-aktywacji-mkarty-dla-dziecka",
-      "published": "2026-11-12T00:00",
-      "source": "zory.pl",
-      "category": "Dla mieszkańca",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "15cee1551e10aab500f7ab7fc330ede9d5a40c1c",
-      "title": "Żorski Festiwal Voicingers po raz dziewiąty w Chinach!",
-      "summary": "W dniach 17–27 listopada 2026 roku odbędzie się dziewiąta chińska odsłona Żorskiego Festiwalu Voicingers.",
-      "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/zorski-festiwal-voicingers-po-raz-dziewiaty-w-chinach",
       "published": "2026-11-12T00:00",
       "source": "zory.pl",
       "category": "Dla mieszkańca",

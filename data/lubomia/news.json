@@ -1,8 +1,28 @@
 {
-  "generated_at": "2026-12-04T07:53:23",
-  "count": 69,
+  "generated_at": "2026-12-04T20:46:27",
+  "count": 70,
   "failures": [],
   "items": [
+    {
+      "id": "4d96804dc4ab14295b776f23f1888ff823a82e80",
+      "title": "Już wkrótce rusza nabór do projektu \"RAZEM BEZ BARIER\"",
+      "summary": "Już 11.12.2026 r. rusza nabór do projektu \"RAZEM BEZ BARIER\". Szczegóły znajdują się w regulaminie dostępnym w załączniku.",
+      "link": "https://lubomia.pl/wiadomosci/155007/juz-wkrotce-rusza-nabor-do-projektu-razem-bez-barier",
+      "published": "2026-12-04T15:00",
+      "source": "lubomia.pl",
+      "category": "Aktualności",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "imgw-Sk20261204083424357",
+      "title": "IMGW: Opady marznące",
+      "summary": "Stopień 1. Obowiązuje do 2026-12-05 11:00. Miejscami występują i nadal prognozowane są okresami słabe opady marznącej mżawki powodujące gołoledź.",
+      "link": "https://danepubliczne.imgw.pl/api/data/warningsmeteo",
+      "published": "2026-12-04T09:34",
+      "source": "IMGW",
+      "category": "Ostrzeżenia",
+      "priority": "ALERT"
+    },
     {
       "id": "e66d701ef7f00b8889bdb639f1a24165c92cc786",
       "title": "Biesiada Barbórkowa",
@@ -361,16 +381,6 @@
       "published": "2026-10-23T12:07",
       "source": "lubomia.pl",
       "category": "Ogłoszenia",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "26e29eeed8dccc2eb60c1b1c19536bb453e34285",
-      "title": "Ponowna interwencja w sprawie \"Buglowca\" w Syryni",
-      "summary": "Skrzyżowanie na Buglowcu w Syryni!&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Wójt Gminy Lubomia informuje, że...",
-      "link": "https://lubomia.pl/wiadomosci/151481/ponowna-interwencja-w-sprawie-buglowca-w-syryni",
-      "published": "2026-10-22T11:56",
-      "source": "lubomia.pl",
-      "category": "Aktualności",
       "priority": "NORMAL"
     },
     {
