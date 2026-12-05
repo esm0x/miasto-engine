@@ -1,8 +1,18 @@
 {
-  "generated_at": "2026-12-04T20:46:27",
-  "count": 70,
+  "generated_at": "2026-12-05T07:40:34",
+  "count": 71,
   "failures": [],
   "items": [
+    {
+      "id": "3ea95add05317913d9ecec4d850dc4d68a00e850",
+      "title": "Kiermasz Świąteczny i spotkanie z Mikołajem",
+      "summary": "",
+      "link": "https://goksirlubomia.pl/aktualnosci-szczegoly/1968,kiermasz-swiateczny-i-spotkanie-z-mikolajem.html",
+      "published": "2026-12-06T00:00",
+      "source": "GOKSiR Lubomia",
+      "category": "Kultura",
+      "priority": "NORMAL"
+    },
     {
       "id": "4d96804dc4ab14295b776f23f1888ff823a82e80",
       "title": "Już wkrótce rusza nabór do projektu \"RAZEM BEZ BARIER\"",
