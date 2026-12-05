@@ -1,8 +1,18 @@
 {
-  "generated_at": "2026-12-05T07:39:24",
+  "generated_at": "2026-12-05T20:25:47",
   "count": 100,
   "failures": [],
   "items": [
+    {
+      "id": "imgw-Sk20261205103906998",
+      "title": "IMGW: Opady marznące",
+      "summary": "Stopień 1. Obowiązuje do 2026-12-06 12:00. Prognozowane są słabe opady marznącej mżawki powodujące gołoledź.",
+      "link": "https://danepubliczne.imgw.pl/api/data/warningsmeteo",
+      "published": "2026-12-05T11:39",
+      "source": "IMGW",
+      "category": "Ostrzeżenia",
+      "priority": "ALERT"
+    },
     {
       "id": "f336c1a85934d336a9ef69a0586eb0b8290a5e8a",
       "title": "Kuchnia Radia 90: korzenne ciasto marchewkowe z rodzynkami i orzechami",
@@ -12,6 +22,16 @@
       "source": "Radio 90",
       "category": "Wiadomości",
       "priority": "NORMAL"
+    },
+    {
+      "id": "2647752742b354a541f6e522d6d94eb214633163",
+      "title": "Ostrzeżenie przed marznącymi opadami - 5-6 grudnia 2026 r. )",
+      "summary": "Biuro Prognoz Meteorologicznych Instytutu Meteorologii i Gospodarki Wodnej ostrzega, że dziś i jutro w Żorach mogą wystąpić marznące opady deszczu.",
+      "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/ostrzezenie-przed-marznacymi-opadami-5-6-grudnia-2026-r",
+      "published": "2026-12-05T00:00",
+      "source": "zory.pl",
+      "category": "Ważne komunikaty",
+      "priority": "ALERT"
     },
     {
       "id": "62bf825b85c98d11566b8f14848a05dbcd4018cf",
@@ -41,16 +61,6 @@
       "published": "2026-12-04T13:05",
       "source": "Radio 90",
       "category": "Wiadomości",
-      "priority": "ALERT"
-    },
-    {
-      "id": "imgw-Sk20261204083424357",
-      "title": "IMGW: Opady marznące",
-      "summary": "Stopień 1. Obowiązuje do 2026-12-05 11:00. Miejscami występują i nadal prognozowane są okresami słabe opady marznącej mżawki powodujące gołoledź.",
-      "link": "https://danepubliczne.imgw.pl/api/data/warningsmeteo",
-      "published": "2026-12-04T09:34",
-      "source": "IMGW",
-      "category": "Ostrzeżenia",
       "priority": "ALERT"
     },
     {
@@ -334,16 +344,6 @@
       "priority": "NORMAL"
     },
     {
-      "id": "c4e878202b617e7bf5f5c84d04f9283b88b7b997",
-      "title": "Smaczki w Radiu 90: jabłka i gruszki nie tylko do deseru [PODCAST]",
-      "summary": "Smaczki w Radiu 90 to niedzielne spotkania z kucharzem Łukaszem Gamoniem. Wracamy do starych przepisów i robimy je na nowo, a Łukasz zdradza nam patenty i sposoby na mistrzowskie dania. Co dziś?",
-      "link": "https://www.radio90.pl/smaczki-w-radiu-90-kompot-z-bani-podcast.html",
-      "published": "2026-11-29T11:50",
-      "source": "Radio 90",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
       "id": "e79fef8c8bcc047b94f22107ff43fd94fa27d210",
       "title": "Takich skarbów nie dostaniecie nigdzie indziej. Trwa VII Giełda Rękodzieła i Biżuterii w Pałacu Baranowice [ZDJĘCIA]",
       "summary": "Trwa VII Giełda Rękodzieła i Biżuterii w Pałacu Baranowice. Znajdziecie tu prawdziwe cuda, wszystkie wykonane ręcznie.",
@@ -511,6 +511,16 @@
       "published": "2026-11-27T00:00",
       "source": "zory.pl",
       "category": "Dla mieszkańca",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "bfa6bcd3845ffc2bdbfa9bd3b5e17d1f979ef2b4",
+      "title": "Suszec opuszcza szeregi MZK w Jastrzębiu. Gmina podpisała porozumienie na organizację transportu z Żorami",
+      "summary": "To już pewne - gmina Suszec opuszcza szeregi MZK. Dziś (26.11) w Urzędzie Gminy podpisano porozumienie z Żorami, które przejmą organizację części transportu w gminie. Kiedy na trasę wyruszą pierwsze autobusy Bezpłatnej Komunikacji Miejskiej z Żor?",
+      "link": "https://www.radio90.pl/suszec-opuszcza-szeregi-mzk-w-jastrzebiu-gmina-podpisala-porozumienie-na-organizacje-transportu-z-zorami.html",
+      "published": "2026-11-26T17:55",
+      "source": "Radio 90",
+      "category": "Wiadomości",
       "priority": "NORMAL"
     },
     {
@@ -978,16 +988,6 @@
       "title": "Ważna informacja dotycząca aktywacji mKarty dla dziecka w aplikacji mMieszkaniec",
       "summary": "Informujemy, że samo zaakceptowanie wniosku o wydanie mKarty (Żorskiej Karty Mieszkańca) dla dziecka przez Wydział Polityki Społecznej Urzędu Miasta Żory nie oznacza jeszcze aktywacji karty.",
       "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/wazna-informacja-dotyczaca-aktywacji-mkarty-dla-dziecka-w-aplikacji-mmieszkaniec",
-      "published": "2026-11-12T00:00",
-      "source": "zory.pl",
-      "category": "Dla mieszkańca",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "180ba8caf3f6509f25b6f19e221ba9ce81188680",
-      "title": "Informacja Koła Łowieckiego HUBERTUS o polowaniu",
-      "summary": "Zgodnie z art. 42ab ust. 1 ustawy z dnia 13 października 1995 r. Prawo łowieckie (tekst jednolity Dz.U. 2025 poz. 539), Zarząd Koła Łowieckiego HUBERTUS z siedzibą w Orzeszu informuje o planowanym terminie polowania zbiorowego organizowanego przez ww. Koło.",
-      "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/informacja-kola-lowieckiego-hubertus-o-polowaniu",
       "published": "2026-11-12T00:00",
       "source": "zory.pl",
       "category": "Dla mieszkańca",

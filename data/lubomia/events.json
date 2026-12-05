@@ -1,22 +1,11 @@
 {
-  "generated_at": "2026-12-05T07:39:12",
+  "generated_at": "2026-12-05T20:25:08",
   "sources": [
     "lubomia.pl"
   ],
-  "count": 11,
+  "count": 10,
   "failures": [],
   "events": [
-    {
-      "id": "lub-8632-turniej-mikolajkowy-w-szkole-podstawowej-w-syryni",
-      "title": "Turniej Mikołajkowy w Szkole Podstawowej w Syryni",
-      "category": "Sport",
-      "start": "2026-12-05T09:00",
-      "end": "2026-12-05T15:00",
-      "venue": "Hala Widowiskowo-Sportowa w Syryni - Szkoła Podstawowa im. Romana Dworczaka i dr Anny Wróbel, 44-360 Syrynia, ul. Powstańców",
-      "description": null,
-      "sourceName": "lubomia.pl",
-      "sourceUrl": "https://lubomia.pl/wydarzenia/8632/turniej-mikolajkowy-w-szkole-podstawowej-w-syryni"
-    },
     {
       "id": "lub-10099-biesiada-barborkowa",
       "title": "Biesiada Barbórkowa",

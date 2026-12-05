@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T07:40:34",
+  "generated_at": "2026-12-05T20:26:20",
   "count": 71,
   "failures": [],
   "items": [
@@ -14,6 +14,16 @@
       "priority": "NORMAL"
     },
     {
+      "id": "imgw-Sk20261205103906998",
+      "title": "IMGW: Opady marznące",
+      "summary": "Stopień 1. Obowiązuje do 2026-12-06 12:00. Prognozowane są słabe opady marznącej mżawki powodujące gołoledź.",
+      "link": "https://danepubliczne.imgw.pl/api/data/warningsmeteo",
+      "published": "2026-12-05T11:39",
+      "source": "IMGW",
+      "category": "Ostrzeżenia",
+      "priority": "ALERT"
+    },
+    {
       "id": "4d96804dc4ab14295b776f23f1888ff823a82e80",
       "title": "Już wkrótce rusza nabór do projektu \"RAZEM BEZ BARIER\"",
       "summary": "Już 11.12.2026 r. rusza nabór do projektu \"RAZEM BEZ BARIER\". Szczegóły znajdują się w regulaminie dostępnym w załączniku.",
@@ -22,16 +32,6 @@
       "source": "lubomia.pl",
       "category": "Aktualności",
       "priority": "NORMAL"
-    },
-    {
-      "id": "imgw-Sk20261204083424357",
-      "title": "IMGW: Opady marznące",
-      "summary": "Stopień 1. Obowiązuje do 2026-12-05 11:00. Miejscami występują i nadal prognozowane są okresami słabe opady marznącej mżawki powodujące gołoledź.",
-      "link": "https://danepubliczne.imgw.pl/api/data/warningsmeteo",
-      "published": "2026-12-04T09:34",
-      "source": "IMGW",
-      "category": "Ostrzeżenia",
-      "priority": "ALERT"
     },
     {
       "id": "e66d701ef7f00b8889bdb639f1a24165c92cc786",
