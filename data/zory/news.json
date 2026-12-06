@@ -1,16 +1,36 @@
 {
-  "generated_at": "2026-12-06T07:26:13",
+  "generated_at": "2026-12-06T20:26:47",
   "count": 100,
   "failures": [],
   "items": [
     {
-      "id": "imgw-Sk20261205103906998",
+      "id": "c4e878202b617e7bf5f5c84d04f9283b88b7b997",
+      "title": "Smaczki w Radiu 90: jabłka i gruszki nie tylko do deseru- część II [PODCAST]",
+      "summary": "Smaczki w Radiu 90 to niedzielne spotkania z kucharzem Łukaszem Gamoniem. Wracamy do starych przepisów i robimy je na nowo, a Łukasz zdradza nam patenty i sposoby na mistrzowskie dania. Co dziś?",
+      "link": "https://www.radio90.pl/smaczki-w-radiu-90-kompot-z-bani-podcast.html",
+      "published": "2026-12-06T11:50",
+      "source": "Radio 90",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "imgw-Sk20261206085237091",
       "title": "IMGW: Opady marznące",
-      "summary": "Stopień 1. Obowiązuje do 2026-12-06 12:00. Prognozowane są słabe opady marznącej mżawki powodujące gołoledź.",
+      "summary": "Stopień 1. Obowiązuje do 2026-12-07 15:00. Okresami prognozowane są słabe opady marznącego deszczu lub mżawki powodujące gołoledź.",
       "link": "https://danepubliczne.imgw.pl/api/data/warningsmeteo",
-      "published": "2026-12-05T11:39",
+      "published": "2026-12-06T09:52",
       "source": "IMGW",
       "category": "Ostrzeżenia",
+      "priority": "ALERT"
+    },
+    {
+      "id": "f1dd6e0d78bca427f64d3e03381d5154f21a3361",
+      "title": "Ostrzeżenie przed marznącymi opadami - 6-7 grudnia 2026 r.",
+      "summary": "Biuro Prognoz Meteorologicznych Instytutu Meteorologii i Gospodarki Wodnej ostrzega, że dziś i jutro w Żorach mogą wystąpić marznące opady deszczu.",
+      "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/ostrzezenie-przed-marznacymi-opadami-6-7-grudnia-2026-r",
+      "published": "2026-12-06T00:00",
+      "source": "zory.pl",
+      "category": "Ważne komunikaty",
       "priority": "ALERT"
     },
     {
@@ -514,16 +534,6 @@
       "priority": "NORMAL"
     },
     {
-      "id": "bfa6bcd3845ffc2bdbfa9bd3b5e17d1f979ef2b4",
-      "title": "Suszec opuszcza szeregi MZK w Jastrzębiu. Gmina podpisała porozumienie na organizację transportu z Żorami",
-      "summary": "To już pewne - gmina Suszec opuszcza szeregi MZK. Dziś (26.11) w Urzędzie Gminy podpisano porozumienie z Żorami, które przejmą organizację części transportu w gminie. Kiedy na trasę wyruszą pierwsze autobusy Bezpłatnej Komunikacji Miejskiej z Żor?",
-      "link": "https://www.radio90.pl/suszec-opuszcza-szeregi-mzk-w-jastrzebiu-gmina-podpisala-porozumienie-na-organizacje-transportu-z-zorami.html",
-      "published": "2026-11-26T17:55",
-      "source": "Radio 90",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
       "id": "266f3524de8a8e6a597b351fbd509896c4847383",
       "title": "Ostrzeżenie przed intensywnymi opadami śniegu - 26-27 listopada 2026 r.",
       "summary": "Biuro Prognoz Meteorologicznych Instytutu Meteorologii i Gospodarki Wodnej ostrzega, że dziś i jutro mogą wystąpić intensywne opady śniegu.",
@@ -978,16 +988,6 @@
       "title": "Wielkie otwarcie Twinpigs Arena! Nowa przestrzeń sportowo-rekreacyjna w Żorach",
       "summary": "Już 27 listopada 2026 roku w Żorach odbędzie się oficjalne otwarcie Twinpigs Arena – nowego obiektu sportowo-rekreacyjnego, który połączy lodowisko ze ściankami wspinaczkowymi. Nowoczesna przestrzeń przy ul. Katowickiej 24 będzie miejscem aktywnego wypoczynku, sportowych emocji i dobrej zabawy.",
       "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/wielkie-otwarcie-twinpigs-arena-nowa-przestrzen-sportowo-rekreacyjna-w-zorach",
-      "published": "2026-11-12T00:00",
-      "source": "zory.pl",
-      "category": "Dla mieszkańca",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "e8ead2dac3a345e0819a908e3ca0acb538456b5b",
-      "title": "Ważna informacja dotycząca aktywacji mKarty dla dziecka w aplikacji mMieszkaniec",
-      "summary": "Informujemy, że samo zaakceptowanie wniosku o wydanie mKarty (Żorskiej Karty Mieszkańca) dla dziecka przez Wydział Polityki Społecznej Urzędu Miasta Żory nie oznacza jeszcze aktywacji karty.",
-      "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/wazna-informacja-dotyczaca-aktywacji-mkarty-dla-dziecka-w-aplikacji-mmieszkaniec",
       "published": "2026-11-12T00:00",
       "source": "zory.pl",
       "category": "Dla mieszkańca",
