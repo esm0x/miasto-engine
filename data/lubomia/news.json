@@ -1,8 +1,18 @@
 {
-  "generated_at": "2026-12-05T20:26:20",
-  "count": 71,
+  "generated_at": "2026-12-06T07:26:53",
+  "count": 72,
   "failures": [],
   "items": [
+    {
+      "id": "27edb0c4b9251d35c12195a8b6ef7f3d805e51cf",
+      "title": "Spotkanie z Mikołajem",
+      "summary": "",
+      "link": "https://goksirlubomia.pl/aktualnosci-szczegoly/1870,spotkanie-z-mikolajem.html",
+      "published": "2026-12-07T00:00",
+      "source": "GOKSiR Lubomia",
+      "category": "Kultura",
+      "priority": "NORMAL"
+    },
     {
       "id": "3ea95add05317913d9ecec4d850dc4d68a00e850",
       "title": "Kiermasz Świąteczny i spotkanie z Mikołajem",
