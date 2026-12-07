@@ -1,8 +1,28 @@
 {
-  "generated_at": "2026-12-06T20:26:47",
+  "generated_at": "2026-12-07T08:00:27",
   "count": 100,
   "failures": [],
   "items": [
+    {
+      "id": "86d048eed2c4a2c4fda853ddca182e0041b1f208",
+      "title": "Gołoledź na Śląsku. Synoptycy ponownie ostrzegają przed marznącymi opadami",
+      "summary": "Przed marznącymi opadami ostrzegają kolejny raz synoptycy. Wydali ostrzeżenie pierwszego stopnia dotyczące całego województwa śląskiego. Obowiązuje ono już od wczoraj, a niebezpieczne zjawisko może utrzymywać się do godziny 15:00 dzisiaj.",
+      "link": "https://www.radio90.pl/gololedz-na-slasku-synoptycy-ponownie-ostrzegaja-przed-marznacymi-opadami.html",
+      "published": "2026-12-07T06:12",
+      "source": "Radio 90",
+      "category": "Wiadomości",
+      "priority": "ALERT"
+    },
+    {
+      "id": "2b67148c770bd9d8a09e02791d1fca2b24088496",
+      "title": "Aktywna społeczność Żor – kolejne środki dla Żor na transformację!",
+      "summary": "W imieniu Prezydenta Miasta Żory Waldemara Sochy, przedstawiciele Żorskiego Centrum Organizacji Pozarządowych odebrali list gratulacyjny z okazji przyznania ponad 818 tysięcy złotych dofinansowania na projekt pt. „Aktywna społeczność Żor - wzmocnienie odporności lokalnej w procesie transformacji”.",
+      "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/aktywna-spolecznosc-zor-kolejne-srodki-dla-zor-na-transformacje",
+      "published": "2026-12-07T00:00",
+      "source": "zory.pl",
+      "category": "Dla mieszkańca",
+      "priority": "NORMAL"
+    },
     {
       "id": "c4e878202b617e7bf5f5c84d04f9283b88b7b997",
       "title": "Smaczki w Radiu 90: jabłka i gruszki nie tylko do deseru- część II [PODCAST]",
@@ -464,16 +484,6 @@
       "priority": "NORMAL"
     },
     {
-      "id": "8098b086cfdbfb9fc535386049eab8a09cb7bab7",
-      "title": "Jak wygląda sytuacja na drogach o poranku? Kierowcy alarmują o utrudnieniach [WIDEO, ZDJĘCIA]",
-      "summary": "To jest bardzo trudny poranek na drogach regionu. Jak zapowiadali synoptycy wczoraj popołudniu zaczął padać śnieg i w regionie leży go już miejscami 20 i więcej centymetrów.",
-      "link": "https://www.radio90.pl/jak-wyglada-sytuacja-na-drogach-o-poranku-kierowcy-alarmuja-o-utrudnieniach.html",
-      "published": "2026-11-27T06:11",
-      "source": "Radio 90",
-      "category": "Wiadomości",
-      "priority": "ALERT"
-    },
-    {
       "id": "f500a8460b1d6d860605372678c34b6023754f4d",
       "title": "Twinpigs Arena już działa! Za nami oficjalne otwarcie",
       "summary": "27 listopada br. nastąpiło oficjalne otwarcie TwinPigs Areny - nowego obiektu sportowo-rekreacyjnego, który łączy lodowisko ze ściankami wspinaczkowymi. Nowoczesna przestrzeń przy ul. Katowickiej 24 to miejsce aktywnego wypoczynku, sportowych emocji i dobrej zabawy.",
@@ -622,16 +632,6 @@
       "source": "zory.pl",
       "category": "Dla mieszkańca",
       "priority": "NORMAL"
-    },
-    {
-      "id": "cc19472367184773aef4b18222cb9e0005d8b34f",
-      "title": "Ogłoszenie PWiK o braku wody - 25.11.2026 r.",
-      "summary": "Przedsiębiorstwo Wodociągów i Kanalizacji Żory Sp. z o.o. zawiadamia, że z powodu prac na sieci wodociągowej, w dniu 25.11.2026 r. (środa) w godz. 8.00-14.00 nastąpi przerwa w dostawie wody.",
-      "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/ogloszenie-pwik-o-braku-wody-25112026-r",
-      "published": "2026-11-23T00:00",
-      "source": "zory.pl",
-      "category": "Dla mieszkańca",
-      "priority": "ALERT"
     },
     {
       "id": "8e1737e6d3526dc7045c7cd31453e3be459e395f",

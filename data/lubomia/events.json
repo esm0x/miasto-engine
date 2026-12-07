@@ -1,33 +1,11 @@
 {
-  "generated_at": "2026-12-06T20:26:32",
+  "generated_at": "2026-12-07T07:59:50",
   "sources": [
     "lubomia.pl"
   ],
-  "count": 9,
+  "count": 7,
   "failures": [],
   "events": [
-    {
-      "id": "lub-8638-kiermasz-swiateczny-przy-goksir-w-lubomi",
-      "title": "Kiermasz Świąteczny przy GOKSiR w Lubomi",
-      "category": "Festiwal",
-      "start": "2026-12-06T16:00",
-      "end": "2026-12-06T18:00",
-      "venue": "Gminny Ośrodek Kultury, Sportu i Rekreacji w Lubomi ul. A. Mickiewicza 4",
-      "description": null,
-      "sourceName": "lubomia.pl",
-      "sourceUrl": "https://lubomia.pl/wydarzenia/8638/kiermasz-swiateczny-przy-goksir-w-lubomi"
-    },
-    {
-      "id": "lub-8634-mikolajki-w-lubomi",
-      "title": "Mikołajki w Lubomi",
-      "category": "DlaDzieci",
-      "start": "2026-12-06T16:00",
-      "end": "2026-12-06T18:00",
-      "venue": "Gminny Ośrodek Kultury, Sportu i Rekreacji w Lubomi ul. A. Mickiewicza 4",
-      "description": null,
-      "sourceName": "lubomia.pl",
-      "sourceUrl": "https://lubomia.pl/wydarzenia/8634/mikolajki-w-lubomi"
-    },
     {
       "id": "lub-8633-mikolajki-w-syryni",
       "title": "Mikołajki w Syryni",

@@ -1,15 +1,11 @@
 {
-  "generated_at": "2026-12-06T20:26:09",
+  "generated_at": "2026-12-07T07:59:27",
   "sources": [
+    "biletyna.pl",
     "zory.pl"
   ],
-  "count": 1,
-  "failures": [
-    {
-      "source": "biletyna.pl",
-      "error": "HTTPError: 403 Client Error: Forbidden for url: https://biletyna.pl/Zory"
-    }
-  ],
+  "count": 5,
+  "failures": [],
   "events": [
     {
       "id": "zory-grudzien-pelen-kulturalnych-i-swiatecznych-atrakcj",
@@ -21,6 +17,50 @@
       "description": "Koncerty, spektakle, warsztaty rodzinne, wystawy, spotkania oraz seanse filmowe – tak zapowiada się grudzień w Miejskim Ośrodku Kultury w Żorach. W bogatym programie wydarzeń nie zabraknie propozycji dla najmłodszych, miłośników muzyki, kina i teatru, a także okazji do wspólnego spędzania czasu w świątecznej atmosferze.",
       "sourceName": "zory.pl",
       "sourceUrl": "https://www.zory.pl/czas-wolny/kalendarz-wydarzen/wydarzenie/grudzien-pelen-kulturalnych-i-swiatecznych-atrakcji-w-zorach-1"
+    },
+    {
+      "id": "bilnya-sylwester-2026-pojebajka-202612311800",
+      "title": "Sylwester 2026 - Pojebajka",
+      "category": "Impreza",
+      "start": "2026-12-31T18:00",
+      "end": "2026-12-31T19:30",
+      "venue": "Miejski Ośrodek Kultury, ul. Dolne Przedmieście 1",
+      "description": null,
+      "sourceName": "biletyna.pl",
+      "sourceUrl": "https://biletyna.pl/spektakl/Teatr-Zelazny/Pojebajka/Sylwester?eid=723618#opis"
+    },
+    {
+      "id": "bilnya-pan-li-seans-spirytustyczny-202709251900",
+      "title": "Pan Li - Seans Spirytustyczny",
+      "category": "Kabaret",
+      "start": "2027-09-25T19:00",
+      "end": "2027-09-25T21:00",
+      "venue": "Miejski Ośrodek Kultury, ul. Dolne Przedmieście 1",
+      "description": "🔮 Magia, śmiech i totalna improwizacja! Pan Li prezentuje nowy program jako kultowy Iżulionista – czytasz w myślach czy on czyta Twoje? 😏 Karty, riposty i zwroty akcji gwarantowane! 🎭 Nie przegap – bądź częścią show! 🎟🔥.",
+      "sourceName": "biletyna.pl",
+      "sourceUrl": "https://biletyna.pl/stand-up/Pan-Li/Seans-Spirytustyczny?eid=706565#opis"
+    },
+    {
+      "id": "bilnya-michal-wisniewski-akustycznie-ii-202711041900",
+      "title": "Michał Wiśniewski Akustycznie II",
+      "category": "Koncert",
+      "start": "2027-11-04T19:00",
+      "end": "2027-11-04T20:30",
+      "venue": "Kino Na Starówce, ul. Kościuszki 3",
+      "description": "🎤 Michał Wiśniewski wraca akustycznie! Usłysz największe hity Ich Troje w wyjątkowych aranżacjach i odkryj utwory, które nigdy wcześniej nie były grane na koncertach. 🎶✨ Zarezerwuj bilet i przeżyj muzyczne emocje na żywo! 🎟️.",
+      "sourceName": "biletyna.pl",
+      "sourceUrl": "https://biletyna.pl/koncert/Ich-Troje/Michal-Wisniewski-Akustycznie-Czesc-2-Zawsze-naprzod-nigdy-wstecz?eid=723083#opis"
+    },
+    {
+      "id": "bilnya-zdolni-i-skromni-gramy-na-ostro-202711291730",
+      "title": "Zdolni i Skromni - \"Gramy na ostro\"",
+      "category": "Kabaret",
+      "start": "2027-11-29T17:30",
+      "end": "2027-11-29T19:00",
+      "venue": "Kino Na Starówce, ul. Kościuszki 3",
+      "description": "Humor, który trafia w punkt 🎯. Błyskotliwe teksty i brawurowa gra aktorska. Szukasz wieczoru pełnego śmiechu, energii i dobrej zabawy od pierwszej do ostatniej minuty? Nie można trafić lepiej..",
+      "sourceName": "biletyna.pl",
+      "sourceUrl": "https://biletyna.pl/kabaret/Zdolni-i-skromni/Gramy-na-ostro?eid=702538#opis"
     }
   ]
 }
