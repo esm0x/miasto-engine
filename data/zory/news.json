@@ -1,8 +1,48 @@
 {
-  "generated_at": "2026-12-07T08:00:27",
+  "generated_at": "2026-12-08T01:56:34",
   "count": 100,
   "failures": [],
   "items": [
+    {
+      "id": "70a4c60865238a54f22afa0e975c833c689fdf88",
+      "title": "Oranżeria, weranda, zadaszony taras – stylowe przedłużenie domu i ogrodu. Jak stworzyć wymarzoną przestrzeń? Poradnik ShadowXL",
+      "summary": "Poranna kawa w otoczeniu zieleni, rodzinne spotkania z widokiem na ogród czy relaks przy dźwiękach deszczu uderzającego o szklany dach… Współczesna architektura coraz śmielej zaciera granicę między domem a ogrodem, otwierając przed nami nowe możliwości aranżacji przydomowej przestrzeni.",
+      "link": "https://www.radio90.pl/oranzeria-weranda-zadaszony-taras-stylowe-przedluzenie-domu-i-ogrodu-jak-stworzyc-wymarzona-przestrzen-poradnik-shadowxl.html",
+      "published": "2026-12-07T23:01",
+      "source": "Radio 90",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "3deb09db9f8c491131b210d4580aeed38f014d7d",
+      "title": "Zaatakował sąsiada z widłami w ręce! Grozi mu odsiadka",
+      "summary": "73-latek zaatakował swojego sąsiada widłami. Wszystko działo się w miniony piątek (04.12) około godziny 17:30 na osiedlu Wojska Polskiego w Żorach.",
+      "link": "https://www.radio90.pl/zaatakowal-sasiada-z-widlami-w-rece-grozi-mu-odsiadka.html",
+      "published": "2026-12-07T17:35",
+      "source": "Radio 90",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "imgw-Sk20261207115245782",
+      "title": "IMGW: Opady marznące",
+      "summary": "Stopień 1. Obowiązuje do 2026-12-08 06:00. Okresami prognozowane są słabe opady marznącej mżawki powodujące gołoledź.",
+      "link": "https://danepubliczne.imgw.pl/api/data/warningsmeteo",
+      "published": "2026-12-07T12:52",
+      "source": "IMGW",
+      "category": "Ostrzeżenia",
+      "priority": "ALERT"
+    },
+    {
+      "id": "5cbe3f072efd121a603c04a8ed4fdece476ffcc1",
+      "title": "MTS Trendy Top Żory pokonał Koszalin. Żorzanki nadal niepokonane",
+      "summary": "11 spotkań i 11 zwycięstw – to bilans tego sezonu piłkarek ręcznych MTS-u Top Trendy Żory. W minioną niedzielę (06.12) żorzanki we własnej hali wygrały 34:22 z drużyną Piłka Ręczna Koszalin.",
+      "link": "https://www.radio90.pl/mts-trendy-top-zory-pokonal-koszalin-zorzanki-nadal-niepokonane.html",
+      "published": "2026-12-07T12:00",
+      "source": "Radio 90",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
     {
       "id": "86d048eed2c4a2c4fda853ddca182e0041b1f208",
       "title": "Gołoledź na Śląsku. Synoptycy ponownie ostrzegają przed marznącymi opadami",
@@ -12,6 +52,66 @@
       "source": "Radio 90",
       "category": "Wiadomości",
       "priority": "ALERT"
+    },
+    {
+      "id": "c05ca5a5df5ff264e17a6f389fb8235107d9ea49",
+      "title": "Ostrzeżenie przed marznącymi opadami - 7-8 grudnia 2026 r.",
+      "summary": "Biuro Prognoz Meteorologicznych Instytutu Meteorologii i Gospodarki Wodnej ostrzega, że dziś i jutro w Żorach mogą wystąpić marznące opady deszczu lub mżawki.",
+      "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/ostrzezenie-przed-marznacymi-opadami-7-8-grudnia-2026-r",
+      "published": "2026-12-07T00:00",
+      "source": "zory.pl",
+      "category": "Ważne komunikaty",
+      "priority": "ALERT"
+    },
+    {
+      "id": "dbc492323a9c8e6c61e37bd277821c392e093525",
+      "title": "Rozpoczynają się prace związane z rewitalizacją rynku",
+      "summary": "Na rynku prowadzone są prace, które stanowią element przygotowań do planowanej rewitalizacji tej przestrzeni zgodnie z decyzją Wojewódzkiego Konserwatora Zabytków.",
+      "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/rozpoczynaja-sie-prace-zwiazane-z-rewitalizacja-rynku",
+      "published": "2026-12-07T00:00",
+      "source": "zory.pl",
+      "category": "Dla mieszkańca",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "c854c62341945230aa6014ea111cbd4ad2ad0ee5",
+      "title": "Przed nami Jarmark Świąteczny. Będzie się działo!",
+      "summary": "Mnóstwo atrakcji czeka na nas w weekend poprzedzający Boże Narodzenie. Jak co roku zaprosimy mieszkańców do wspólnego kolędowania na żorskim Rynku, gdzie odbywać się będą występy artystyczne i zorganizowany zostanie świąteczny poczęstunek.",
+      "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/przed-nami-jarmark-swiateczny-bedzie-sie-dzialo",
+      "published": "2026-12-07T00:00",
+      "source": "zory.pl",
+      "category": "Dla mieszkańca",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "17598298e8529f325b95e5669a6d63328a29ec29",
+      "title": "Sesja Żorskiej Rady Seniorów - grudzień 2026 r.",
+      "summary": "XII sesja Żorskiej Rady Seniorów odbędzie się w poniedziałek, 14 grudnia 2026 r. o godz. 9.30 w sali posiedzeń Urzędu Miasta przy Rynku 9.",
+      "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/sesja-zorskiej-rady-seniorow-grudzien-2026-r",
+      "published": "2026-12-07T00:00",
+      "source": "zory.pl",
+      "category": "Dla mieszkańca",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "997ff2513c9edd78c3a1d0ab1b198f1ad282e0fd",
+      "title": "Aktywna społeczność Żor – kolejne środki dla miasta na transformację!",
+      "summary": "W imieniu Prezydenta Miasta Żory Waldemara Sochy, przedstawiciele Żorskiego Centrum Organizacji Pozarządowych odebrali list gratulacyjny z okazji przyznania ponad 818 tysięcy złotych dofinansowania na projekt pt. „Aktywna społeczność Żor - wzmocnienie odporności lokalnej w procesie transformacji”.",
+      "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/aktywna-spolecznosc-zor-kolejne-srodki-dla-miasta-na-transformacje",
+      "published": "2026-12-07T00:00",
+      "source": "zory.pl",
+      "category": "Dla mieszkańca",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "d0bb7273def8452fbd4aaf61710afa89f605072c",
+      "title": "Mikołaj zawitał na żorski Rynek",
+      "summary": "Za nami spotkanie z Mikołajem, który w dniu wczorajszym odwiedził nasze miasto. Do centrum miasta przybyły tłumy najmłodszych Żorzan, dla których przygotowano ciekawe animacje połączone z warsztatami.",
+      "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/mikolaj-zawital-na-zorski-rynek",
+      "published": "2026-12-07T00:00",
+      "source": "zory.pl",
+      "category": "Dla mieszkańca",
+      "priority": "NORMAL"
     },
     {
       "id": "2b67148c770bd9d8a09e02791d1fca2b24088496",
@@ -32,16 +132,6 @@
       "source": "Radio 90",
       "category": "Wiadomości",
       "priority": "NORMAL"
-    },
-    {
-      "id": "imgw-Sk20261206085237091",
-      "title": "IMGW: Opady marznące",
-      "summary": "Stopień 1. Obowiązuje do 2026-12-07 15:00. Okresami prognozowane są słabe opady marznącego deszczu lub mżawki powodujące gołoledź.",
-      "link": "https://danepubliczne.imgw.pl/api/data/warningsmeteo",
-      "published": "2026-12-06T09:52",
-      "source": "IMGW",
-      "category": "Ostrzeżenia",
-      "priority": "ALERT"
     },
     {
       "id": "f1dd6e0d78bca427f64d3e03381d5154f21a3361",
@@ -65,7 +155,7 @@
     },
     {
       "id": "2647752742b354a541f6e522d6d94eb214633163",
-      "title": "Ostrzeżenie przed marznącymi opadami - 5-6 grudnia 2026 r. )",
+      "title": "Ostrzeżenie przed marznącymi opadami - 5-6 grudnia 2026 r.",
       "summary": "Biuro Prognoz Meteorologicznych Instytutu Meteorologii i Gospodarki Wodnej ostrzega, że dziś i jutro w Żorach mogą wystąpić marznące opady deszczu.",
       "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/ostrzezenie-przed-marznacymi-opadami-5-6-grudnia-2026-r",
       "published": "2026-12-05T00:00",
@@ -454,36 +544,6 @@
       "priority": "NORMAL"
     },
     {
-      "id": "2028cb9ac176c83b776acce42f49c6c1ecce1486",
-      "title": "Pług wpadł do fontanny w Żorach. Kierowca traktora odśnieżał rynek i prawdopodobnie jej nie zauważył [ZDJĘCIA]",
-      "summary": "Do niecodziennego zdarzenia doszło na żorskim rynku. Podczas odśnieżania, pług w pewnym momencie się zapadł. Kierowca traktora prawdopodobnie nie zauważył że wjechał do fontanny, która zbudowana jest z podziemnej betonowej niecki.",
-      "link": "https://www.radio90.pl/plug-wpadl-do-fontanny-w-zorach-kierowca-traktora-odsniezal-rynek-i-prawdopodobnie-jej-nie-zauwazyl.html",
-      "published": "2026-11-27T09:35",
-      "source": "Radio 90",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "88c825d93568280b5c70806b6fcda6e8713770b3",
-      "title": "Czym się różni łóżko kontynentalne od tapicerowanego? Poradnik",
-      "summary": "Łóżka kontynentalne i tapicerowane to dwa popularne rozwiązania do sypialni. Kontynentalne wyróżnia warstwowa budowa z bazą boxspring, a łóżko tapicerowane ma zwykle ramę obitą tkaniną i osobny stelaż. Poniżej opisujemy najważniejsze różnice, które pomogą wybrać mebel do Twojej sypialni.",
-      "link": "https://www.radio90.pl/czym-sie-rozni-lozko-kontynentalne-od-tapicerowanego-poradnik.html",
-      "published": "2026-11-27T09:17",
-      "source": "Radio 90",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "3d3248a01a1a1381d1c2312b69cb7e4d60b28ad1",
-      "title": "Trójmiejska tradycja kolekcjonerska: jak Trójmiasto stało się stolicą polskich aukcji sztuki?",
-      "summary": "Trójmiasto od lat zajmuje ważne miejsce na polskim rynku sztuki. Gdańsk z jego kupiecką historią, Sopot przyciągający miłośników kultury i nowoczesna Gdynia stworzyły warunki sprzyjające rozwojowi kolekcjonerstwa. Galerie, muzea, uczelnie artystyczne i prywatne inicjatywy stopniowo budowały…",
-      "link": "https://www.radio90.pl/trojmiejska-tradycja-kolekcjonerska-jak-trojmiasto-stalo-sie-stolica-polskich-aukcji-sztuki.html",
-      "published": "2026-11-27T09:11",
-      "source": "Radio 90",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
       "id": "f500a8460b1d6d860605372678c34b6023754f4d",
       "title": "Twinpigs Arena już działa! Za nami oficjalne otwarcie",
       "summary": "27 listopada br. nastąpiło oficjalne otwarcie TwinPigs Areny - nowego obiektu sportowo-rekreacyjnego, który łączy lodowisko ze ściankami wspinaczkowymi. Nowoczesna przestrzeń przy ul. Katowickiej 24 to miejsce aktywnego wypoczynku, sportowych emocji i dobrej zabawy.",
@@ -612,16 +672,6 @@
       "source": "zory.pl",
       "category": "Dla mieszkańca",
       "priority": "NORMAL"
-    },
-    {
-      "id": "1806a058d44f8adbd77e7216e4a1dae5c52890bc",
-      "title": "Utrudnienia w ruchu na ul. Gajowej – zmiany w dojeździe do posesji",
-      "summary": "Od poniedziałku, 30 listopada 2026 r., na ul. Gajowej w Żorach prowadzone będą prace drogowe, w związku z którymi droga zostanie zamknięta dla ruchu w dwóch miejscach. Zmieni się również sposób dojazdu do posesji. Prosimy mieszkańców i kierowców o zapoznanie się z nową organizacją ruchu.",
-      "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/utrudnienia-w-ruchu-na-ul-gajowej-zmiany-w-dojezdzie-do-posesji",
-      "published": "2026-11-24T00:00",
-      "source": "zory.pl",
-      "category": "Ważne komunikaty",
-      "priority": "ALERT"
     },
     {
       "id": "ef4a5fbfc4792fbd88824baaf80557696619a111",
@@ -939,56 +989,6 @@
       "summary": "Kolejne zaszczytne wyróżnienie dla naszego miasta! Niezależne podmioty – Fundacja Rozwoju Demokracji Lokalnej im. Jerzego Regulskiego oraz Główny Urząd Statystyczny ulokowały Żory w ścisłej czołówce miast nie będących stolicami województw, w tworzonym przez ekspertów, corocznym rankingu.",
       "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/zory-na-iii-miejscu-w-rankingu-miast-na-prawach-powiatu-2026-wedlug-fundacji-rozwoju-demokracji-lokalnej-i-gus",
       "published": "2026-11-16T00:00",
-      "source": "zory.pl",
-      "category": "Dla mieszkańca",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "1dc0d079d9035bd52dd121d62293f8c8022108c6",
-      "title": "W Parku Cegielnia odsłonięto nową figurkę Żorka Seniorka",
-      "summary": "Szlak Żorka wzbogacił się o kolejną wyjątkową figurkę! W Parku Cegielnia, tuż przy tężni solankowej, uroczyście odsłonięto Żorka Seniorka, którego wymarzyli sobie członkowie Dziennego Domu „Senior+” w Żorach. Nowy mieszkaniec parku przypomina, że radość życia, aktywność i spełnianie marzeń nie mają…",
-      "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/w-parku-cegielnia-odslonieto-nowa-figurke-zorka-seniorka",
-      "published": "2026-11-13T00:00",
-      "source": "zory.pl",
-      "category": "Dla mieszkańca",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "2c16ee2d046007b272b4871c060a14b611f051cc",
-      "title": "Zabudowa Gminnej Spółdzielni odzyska swój dawny blask! Blisko 50 milionów dofinansowania dla naszego miasta",
-      "summary": "W Sali Kolumnowej Urzędu Marszałkowskiego Województwa Śląskiego przekazano symboliczne czeki na rewitalizację obszarów miejskich. Wśród nich znalazł się realizowany przez Gminę Miejską Żory projekt „Gminna Spółdzielnia”. W jego ramach planowane jest przystosowanie zabudowania dawnego „GS” przy ul…",
-      "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/zabudowa-gminnej-spoldzielni-odzyska-swoj-dawny-blask-blisko-50-milionow-dofinansowania-dla-naszego-miasta",
-      "published": "2026-11-13T00:00",
-      "source": "zory.pl",
-      "category": "Dla mieszkańca",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "ed64fb18ff4ab2d4fb57cf13c7b05a0fb4206856",
-      "title": "Sportowe emocje i profilaktyka zdrowotna. Wyjątkowa sobota z MTS Trendy Top Żory!",
-      "summary": "W sobotę, 14 listopada, o godz. 17:00 w hali MOSiR przy ul. Folwareckiej 10 szczypiornistki MTS Trendy Top Żory zmierzą się z drużyną SMS ZPRP Płock. Spotkaniu towarzyszyć będą wyjątkowe inicjatywy z okazji Dnia Seniora oraz Światowego Dnia Cukrzycy.",
-      "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/sportowe-emocje-i-profilaktyka-zdrowotna-wyjatkowa-sobota-z-mts-trendy-top-zory",
-      "published": "2026-11-13T00:00",
-      "source": "zory.pl",
-      "category": "Sport",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "bda7666cbf75d578c7b58b441c9ec0e0389488ce",
-      "title": "MOPS w Żorach ogłasza nabór osób zainteresowanych udziałem w programie „Asystent osobisty osoby z niepełnosprawnością”",
-      "summary": "Miejski Ośrodek Pomocy Społecznej w Żorach ogłasza nabór osób zainteresowanych udziałem w Programie Ministra Rodziny, Pracy i Polityki Społecznej „Asystent osobisty osoby z niepełnosprawnością” dla Jednostek Samorządu Terytorialnego - edycja 2027, finansowanego ze środków Funduszu Solidarnościowego.",
-      "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/mops-w-zorach-oglasza-nabor-osob-zainteresowanych-udzialem-w-programie-asystent-osobisty-osoby-z-niepelnosprawnoscia-dla-jednostek-samorzadu-terytorialnego-edycja-2027",
-      "published": "2026-11-12T00:00",
-      "source": "zory.pl",
-      "category": "Ważne komunikaty",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "59076dd0ebb3a0695201d0530cd0c9e8d030e253",
-      "title": "Wielkie otwarcie Twinpigs Arena! Nowa przestrzeń sportowo-rekreacyjna w Żorach",
-      "summary": "Już 27 listopada 2026 roku w Żorach odbędzie się oficjalne otwarcie Twinpigs Arena – nowego obiektu sportowo-rekreacyjnego, który połączy lodowisko ze ściankami wspinaczkowymi. Nowoczesna przestrzeń przy ul. Katowickiej 24 będzie miejscem aktywnego wypoczynku, sportowych emocji i dobrej zabawy.",
-      "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/wielkie-otwarcie-twinpigs-arena-nowa-przestrzen-sportowo-rekreacyjna-w-zorach",
-      "published": "2026-11-12T00:00",
       "source": "zory.pl",
       "category": "Dla mieszkańca",
       "priority": "NORMAL"

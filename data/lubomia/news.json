@@ -1,8 +1,28 @@
 {
-  "generated_at": "2026-12-07T08:01:16",
+  "generated_at": "2026-12-08T01:57:06",
   "count": 72,
   "failures": [],
   "items": [
+    {
+      "id": "1a74565e966fb9da5fa3e954b100d22d14d3b763",
+      "title": "Spotkanie dla mieszkańców w ramach programu Mikroretencja",
+      "summary": "",
+      "link": "https://lubomia.pl/wiadomosci/155150/spotkanie-dla-mieszkancow-w-ramach-programu-mikroretencja-",
+      "published": "2026-12-07T13:36",
+      "source": "lubomia.pl",
+      "category": "Aktualności",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "imgw-Sk20261207115245782",
+      "title": "IMGW: Opady marznące",
+      "summary": "Stopień 1. Obowiązuje do 2026-12-08 06:00. Okresami prognozowane są słabe opady marznącej mżawki powodujące gołoledź.",
+      "link": "https://danepubliczne.imgw.pl/api/data/warningsmeteo",
+      "published": "2026-12-07T12:52",
+      "source": "IMGW",
+      "category": "Ostrzeżenia",
+      "priority": "ALERT"
+    },
     {
       "id": "27edb0c4b9251d35c12195a8b6ef7f3d805e51cf",
       "title": "Spotkanie z Mikołajem",
@@ -12,16 +32,6 @@
       "source": "GOKSiR Lubomia",
       "category": "Kultura",
       "priority": "NORMAL"
-    },
-    {
-      "id": "imgw-Sk20261206085237091",
-      "title": "IMGW: Opady marznące",
-      "summary": "Stopień 1. Obowiązuje do 2026-12-07 15:00. Okresami prognozowane są słabe opady marznącego deszczu lub mżawki powodujące gołoledź.",
-      "link": "https://danepubliczne.imgw.pl/api/data/warningsmeteo",
-      "published": "2026-12-06T09:52",
-      "source": "IMGW",
-      "category": "Ostrzeżenia",
-      "priority": "ALERT"
     },
     {
       "id": "3ea95add05317913d9ecec4d850dc4d68a00e850",
@@ -369,16 +379,6 @@
       "summary": "Zakończono budowę &nbsp;odnawialnych źródeł energii na budynkach użyteczności publicznej w Gminie Lubomia! &nbsp; Wójt Gminy Lubomia informuje, iż zakończono realizację projektu pn. „Montaż OZE w...",
       "link": "https://lubomia.pl/wiadomosci/152000/zakonczono-budowe--odnawialnych-zrodel-energii-na-budynkach-uzyt",
       "published": "2026-10-29T12:33",
-      "source": "lubomia.pl",
-      "category": "Aktualności",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "e4a35d3185aa2ecb70f540fa3671555fc900d052",
-      "title": "Gala wręczenia nagród, wyróżnień i stypendiów Gminy Lubomia za rok 2025 - fotorelacja",
-      "summary": "23 października 2026 roku odbyła się uroczysta Gala Gminy Lubomia, podczas której wręczono nagrody, wyróżnienia i stypendia. Był to wyjątkowy czas podsumowań, pełen wzruszeń, dumy i radości. To ró...",
-      "link": "https://lubomia.pl/wiadomosci/151896/-gala-wreczenia-nagrod-wyroznien-i-stypendiow-gminy-lubomia-za-r",
-      "published": "2026-10-28T14:25",
       "source": "lubomia.pl",
       "category": "Aktualności",
       "priority": "NORMAL"
