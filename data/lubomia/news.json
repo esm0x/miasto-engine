@@ -1,8 +1,48 @@
 {
-  "generated_at": "2026-12-08T01:57:06",
-  "count": 72,
+  "generated_at": "2026-12-08T18:15:19",
+  "count": 74,
   "failures": [],
   "items": [
+    {
+      "id": "imgw-Sk20261208114116578",
+      "title": "IMGW: Oblodzenie",
+      "summary": "Stopień 1. Obowiązuje do 2026-12-09 06:00. Prognozuje się zamarzanie mokrej nawierzchni dróg i chodników po opadach deszczu ze śniegiem i mokrego śniegu powodujące ich oblodzenie. Temperatura minimalna od -5°C do -1°C, a przy gruncie od -8°C do -3°C.",
+      "link": "https://danepubliczne.imgw.pl/api/data/warningsmeteo",
+      "published": "2026-12-08T12:41",
+      "source": "IMGW",
+      "category": "Ostrzeżenia",
+      "priority": "ALERT"
+    },
+    {
+      "id": "61d0702b64dadf7466259597f558c5feb6e98a57",
+      "title": "Zaproszenie na Seminarium oraz spotkania \"Bordynowska Pani. Między legendą, a historią\"",
+      "summary": "Szanowni Mieszkańcy Gminy Lubomiaw imieniu dyrektora Muzeum w Wodzisławiu Śląskim Sławomira Kulpy serdecznie zapraszamy na wydarzenia zapowiadające wydanie książki \"Tam skarb gdzie serce Twoje. Bad...",
+      "link": "https://lubomia.pl/wiadomosci/155217/zaproszenie-na-seminarium-oraz-spotkania-bordynowska-pani-miedzy",
+      "published": "2026-12-08T10:01",
+      "source": "lubomia.pl",
+      "category": "Aktualności",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "33c386e464f601758bedc52c412d243d2cf1d268",
+      "title": "Ważne dla kierowców, utrudnienia w Syryni potrwają dłużej",
+      "summary": "Kierowcy i pasażerowie autobusów muszą liczyć się z dłuższymi utrudnieniami w Syryni. Zamknięcie ulicy Krzyżowej potrwa do 12 grudnia.",
+      "link": "https://www.radio90.pl/wazne-dla-kierowcow-utrudnienia-w-syryni-potrwaja-dluzej.html",
+      "published": "2026-12-08T05:52",
+      "source": "Radio 90",
+      "category": "Wiadomości",
+      "priority": "ALERT"
+    },
+    {
+      "id": "06d1b7992ea4ebbf1b12b9c642fe7d4a2f90436a",
+      "title": "MĘSKIE GRZANIE",
+      "summary": "Zapraszamy na grudniowe MĘSKIE GRZANIE w Nieboczowskim SPA – dwie godziny relaksu w wyłącznie męskim gronie, w atmosferze swobody, dobrego humoru i pozytywnej energii. 5 i 19 grudnia Sobota | 15:00–17:00",
+      "link": "https://goksirlubomia.pl/aktualnosci-szczegoly/2028,meskie-grzanie.html",
+      "published": "2026-12-08T00:00",
+      "source": "GOKSiR Lubomia",
+      "category": "Kultura",
+      "priority": "NORMAL"
+    },
     {
       "id": "1a74565e966fb9da5fa3e954b100d22d14d3b763",
       "title": "Spotkanie dla mieszkańców w ramach programu Mikroretencja",
@@ -14,14 +54,14 @@
       "priority": "NORMAL"
     },
     {
-      "id": "imgw-Sk20261207115245782",
-      "title": "IMGW: Opady marznące",
-      "summary": "Stopień 1. Obowiązuje do 2026-12-08 06:00. Okresami prognozowane są słabe opady marznącej mżawki powodujące gołoledź.",
-      "link": "https://danepubliczne.imgw.pl/api/data/warningsmeteo",
-      "published": "2026-12-07T12:52",
-      "source": "IMGW",
-      "category": "Ostrzeżenia",
-      "priority": "ALERT"
+      "id": "3db7faa834cd86702a20f9c3cbe477cd060659eb",
+      "title": "Mikołaj w WDK Grabówka, Buków, Nieboczowy i Syrynia",
+      "summary": "",
+      "link": "https://goksirlubomia.pl/aktualnosci-szczegoly/2029,mikolaj-w-wdk-grabowka-bukow-nieboczowy-i-syrynia.html",
+      "published": "2026-12-07T00:00",
+      "source": "GOKSiR Lubomia",
+      "category": "Kultura",
+      "priority": "NORMAL"
     },
     {
       "id": "27edb0c4b9251d35c12195a8b6ef7f3d805e51cf",
@@ -29,6 +69,16 @@
       "summary": "",
       "link": "https://goksirlubomia.pl/aktualnosci-szczegoly/1870,spotkanie-z-mikolajem.html",
       "published": "2026-12-07T00:00",
+      "source": "GOKSiR Lubomia",
+      "category": "Kultura",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "da1b16a9629775adc95df8e35852af4bb43e3b6c",
+      "title": "Kiermasz Świąteczny i spotkanie z Mikołajem w Lubomi",
+      "summary": "Świąteczna magia zawitała do Lubomi! Dzisiejszy dzień w Lubomi upłynął pod znakiem świątecznej atmosfery, radości i wyjątkowych emocji! Pod ogromną halą namiotową przy GOKSiR Lubomia odbył się Świąteczny Kiermasz, który zgromadzi�",
+      "link": "https://goksirlubomia.pl/aktualnosci-szczegoly/2026,kiermasz-swiateczny-i-spotkanie-z-mikolajem-w-lubomi.html",
+      "published": "2026-12-06T00:00",
       "source": "GOKSiR Lubomia",
       "category": "Kultura",
       "priority": "NORMAL"
@@ -44,6 +94,16 @@
       "priority": "NORMAL"
     },
     {
+      "id": "56b595d0442fc806faa1ecc8ddc1140462a9ba6d",
+      "title": "BIESIADA BARBÓRKOWA W LUBOMI – TRADYCJA, MUZYKA I WSPÓLNE ŚWIĘTOWANIE!",
+      "summary": "5 grudnia 2026 roku w hali namiotowej przy GOKSiR w Lubomi odbyła się Biesiada Barbórkowa, która była okazją do wspólnego spotkania, pielęgnowania pięknych tradycji górniczych oraz integracji mieszkańców polsko-cz",
+      "link": "https://goksirlubomia.pl/aktualnosci-szczegoly/2027,biesiada-barborkowa-w-lubomi-tradycja-muzyka-i-wspolne-swietowanie.html",
+      "published": "2026-12-05T00:00",
+      "source": "GOKSiR Lubomia",
+      "category": "Kultura",
+      "priority": "NORMAL"
+    },
+    {
       "id": "4d96804dc4ab14295b776f23f1888ff823a82e80",
       "title": "Już wkrótce rusza nabór do projektu \"RAZEM BEZ BARIER\"",
       "summary": "Już 11.12.2026 r. rusza nabór do projektu \"RAZEM BEZ BARIER\". Szczegóły znajdują się w regulaminie dostępnym w załączniku.",
@@ -54,13 +114,13 @@
       "priority": "NORMAL"
     },
     {
-      "id": "e66d701ef7f00b8889bdb639f1a24165c92cc786",
+      "id": "b01fedbc0db37e88c3dcb72e5cc64add5cf5444e",
       "title": "Biesiada Barbórkowa",
-      "summary": "Zapraszamy wszystkich mieszkańców na Biesiadę Barbórkową. Szczegóły na plakacie",
-      "link": "https://lubomia.pl/wiadomosci/154848/biesiada-barborkowa",
-      "published": "2026-12-03T10:00",
-      "source": "lubomia.pl",
-      "category": "Aktualności",
+      "summary": "",
+      "link": "https://goksirlubomia.pl/aktualnosci-szczegoly/2024,biesiada-barborkowa.html",
+      "published": "2026-12-04T00:00",
+      "source": "GOKSiR Lubomia",
+      "category": "Kultura",
       "priority": "NORMAL"
     },
     {
@@ -314,36 +374,6 @@
       "priority": "NORMAL"
     },
     {
-      "id": "5645180b2bf22d494fb2e29d6d74fae188f592f2",
-      "title": "Obchody Święta Niepodległości",
-      "summary": "Obchody Narodowego Święta Niepodległości w Gminie Lubomia Dziś w Gminie Lubomia wspólnie świętowaliśmy Narodowe Święto Niepodległości – wyjątkowy dzień, który przypomina nam o historii, poświęceniu i miłości do Ojczyz",
-      "link": "https://goksirlubomia.pl/aktualnosci-szczegoly/1954,obchody-swieta-niepodleglosci.html",
-      "published": "2026-11-11T00:00",
-      "source": "GOKSiR Lubomia",
-      "category": "Kultura",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "b66bcd93cf113ccd67cf7b042b0fdd20d8fc0704",
-      "title": "Święto Niepodległości",
-      "summary": "",
-      "link": "https://goksirlubomia.pl/aktualnosci-szczegoly/1953,swieto-niepodleglosci.html",
-      "published": "2026-11-10T00:00",
-      "source": "GOKSiR Lubomia",
-      "category": "Kultura",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "21fecf1313902f70ef8ecba9e4f3adfbec187f4b",
-      "title": "11 listopada SPA",
-      "summary": "",
-      "link": "https://goksirlubomia.pl/aktualnosci-szczegoly/1952,11-listopada-spa.html",
-      "published": "2026-11-10T00:00",
-      "source": "GOKSiR Lubomia",
-      "category": "Kultura",
-      "priority": "NORMAL"
-    },
-    {
       "id": "0d3c2fc479cee1283e711131708b20cecbcf39b0",
       "title": "Żałoba Narodowa w dniach 8 i 9 listopada 2026 r.",
       "summary": "W związku z tragicznymi wydarzeniami, do których doszło 7 listopada 2026 r. w Krakowie&nbsp;Prezydent RP Karol Nawrocki podpisał rozporządzenie z dnia 7 listopada 2026 r. w sprawie wprowadzenia ża...",
@@ -371,16 +401,6 @@
       "published": "2026-10-29T17:30",
       "source": "Radio 90",
       "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "f95f711abe3fe003da0020d808a945717e0e516a",
-      "title": "Zakończono budowę odnawialnych źródeł energii na budynkach użyteczności publicznej w Gminie Lubomia!",
-      "summary": "Zakończono budowę &nbsp;odnawialnych źródeł energii na budynkach użyteczności publicznej w Gminie Lubomia! &nbsp; Wójt Gminy Lubomia informuje, iż zakończono realizację projektu pn. „Montaż OZE w...",
-      "link": "https://lubomia.pl/wiadomosci/152000/zakonczono-budowe--odnawialnych-zrodel-energii-na-budynkach-uzyt",
-      "published": "2026-10-29T12:33",
-      "source": "lubomia.pl",
-      "category": "Aktualności",
       "priority": "NORMAL"
     },
     {

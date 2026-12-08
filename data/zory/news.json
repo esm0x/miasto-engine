@@ -1,8 +1,98 @@
 {
-  "generated_at": "2026-12-08T01:56:34",
+  "generated_at": "2026-12-08T18:14:18",
   "count": 100,
   "failures": [],
   "items": [
+    {
+      "id": "36c41d2d3375b211cd0ec35dcbddbfeab6669e78",
+      "title": "Oszuści znów zaatakowali. Senior stracił 30 tysięcy złotych",
+      "summary": "Nie ma tygodnia by oszuści nie próbowali wyłudzić pieniędzy od seniorów. O kolejnej takiej, niestety udanej próbie informują policjanci z Żor.",
+      "link": "https://www.radio90.pl/oszusci-znow-zaatakowali-senior-stracil-30-tysiecy-zlotych.html",
+      "published": "2026-12-08T15:33",
+      "source": "Radio 90",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "06aa20ac58756a7a11bb272d6743f525e4ae8f82",
+      "title": "Stek na sylwestrową kolację – jak usmażyć go w domu jak w restauracji?",
+      "summary": "Sylwestrowa kolacja w domu to dobra okazja, by przygotować steka, który na co dzień kojarzy się z restauracją. Do uzyskania podobnego efektu potrzeba kilku rzeczy: sezonowanego mięsa, wyjętego z lodówki z odpowiednim wyprzedzeniem i dokładnie osuszonego, mocno rozgrzanej patelni oraz termometru do…",
+      "link": "https://www.radio90.pl/stek-na-sylwestrowa-kolacje-jak-usmazyc-go-w-domu-jak-w-restauracji.html",
+      "published": "2026-12-08T13:54",
+      "source": "Radio 90",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "imgw-Sk20261208114116578",
+      "title": "IMGW: Oblodzenie",
+      "summary": "Stopień 1. Obowiązuje do 2026-12-09 06:00. Prognozuje się zamarzanie mokrej nawierzchni dróg i chodników po opadach deszczu ze śniegiem i mokrego śniegu powodujące ich oblodzenie. Temperatura minimalna od -5°C do -1°C, a przy gruncie od -8°C do -3°C.",
+      "link": "https://danepubliczne.imgw.pl/api/data/warningsmeteo",
+      "published": "2026-12-08T12:41",
+      "source": "IMGW",
+      "category": "Ostrzeżenia",
+      "priority": "ALERT"
+    },
+    {
+      "id": "6ac8f0aa3e39c47891580ba4b0a61ad6485577b8",
+      "title": "Koleje Śląskie inwestują w pogórniczy teren. Podpisano umowę na dofinansowanie Centrum Serwisowego Kolei Śląskich w Gliwicach",
+      "summary": "Koleje Śląskie otrzymają 74,4 mln zł dofinansowania z Funduszu Sprawiedliwej Transformacji na budowę nowoczesnego Centrum Serwisowego w Gliwicach. Dziś w Urzędzie Marszałkowskim Województwa Śląskiego podpisano umowę na wsparcie inwestycji o łącznej wartości 191,2 mln zł. Na terenie dawnego szybu…",
+      "link": "https://www.radio90.pl/koleje-slaskie-inwestuja-w-pogorniczy-teren-podpisano-umowe-na-dofinansowanie-centrum-serwisowego-kolei-slaskich-w-gliwicach.html",
+      "published": "2026-12-08T12:00",
+      "source": "Radio 90",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "57032f09024098cafa3f8055805c37c96f4c25da",
+      "title": "Raport śląskiej drogówki: w poniedziałkowych zdarzeniach nikt nie ucierpiał",
+      "summary": "Bez rannych na drogach. Dobre wiadomości w najnowszym raporcie śląskiej drogówki, minionej doby doszło do 133 zdarzeń.",
+      "link": "https://www.radio90.pl/raport-slaskiej-drogowki-w-poniedzialkowych-zdarzeniach-nikt-nie-ucierpial.html",
+      "published": "2026-12-08T09:20",
+      "source": "Radio 90",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "f6aecae7ac0af2ce2e3aa4e4a9361d2fb90cefe5",
+      "title": "Alert synoptyków: znów może padać marznący deszcz",
+      "summary": "Marznące opady deszczu, mamy ciąg dalszy ostrzeżeń o niebezpiecznej pogodzie.",
+      "link": "https://www.radio90.pl/alert-synoptykow-znow-moze-padac-marznacy-deszcz.html",
+      "published": "2026-12-08T08:15",
+      "source": "Radio 90",
+      "category": "Wiadomości",
+      "priority": "ALERT"
+    },
+    {
+      "id": "425855f0d7e3605424929c8b491eec85c1545278",
+      "title": "Ostrzeżenie przed oblodzeniem - 8-9 grudnia 2026 r.",
+      "summary": "Biuro Prognoz Meteorologicznych Instytutu Meteorologii i Gospodarki Wodnej ostrzega, że dziś i jutro w Żorach mogą wystąpić oblodzenie.",
+      "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/ostrzezenie-przed-oblodzeniem-8-9-grudnia-2026-r",
+      "published": "2026-12-08T00:00",
+      "source": "zory.pl",
+      "category": "Ważne komunikaty",
+      "priority": "ALERT"
+    },
+    {
+      "id": "f9ac0980fb102540898f53fe051f83259210aedd",
+      "title": "Ostrzeżenie przed marznącymi opadami - 8 grudnia 2026 r.",
+      "summary": "Biuro Prognoz Meteorologicznych Instytutu Meteorologii i Gospodarki Wodnej ostrzega, że dziś w Żorach mogą wystąpić marznące opady deszczu.",
+      "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/ostrzezenie-przed-marznacymi-opadami-8-grudnia-2026-r",
+      "published": "2026-12-08T00:00",
+      "source": "zory.pl",
+      "category": "Ważne komunikaty",
+      "priority": "ALERT"
+    },
+    {
+      "id": "b4655022957b30dcb7556112a08a7996ea99f2cf",
+      "title": "KSeF obejmie kolejną grupę przedsiębiorców",
+      "summary": "Przed nami kolejna kluczowa data wdrożenia Krajowego Systemu e-Faktur (KSeF). Od 1 stycznia 2027 roku obowiązek korzystania z KSeF obejmie przedsiębiorców, których wartość sprzedaży dokumentowana fakturami za okresy miesięczne nie przekracza 10 000 zł (brutto), oraz tych, którzy dotychczas…",
+      "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/ksef-obejmie-kolejna-grupe-przedsiebiorcow",
+      "published": "2026-12-08T00:00",
+      "source": "zory.pl",
+      "category": "Dla biznesu",
+      "priority": "NORMAL"
+    },
     {
       "id": "70a4c60865238a54f22afa0e975c833c689fdf88",
       "title": "Oranżeria, weranda, zadaszony taras – stylowe przedłużenie domu i ogrodu. Jak stworzyć wymarzoną przestrzeń? Poradnik ShadowXL",
@@ -22,16 +112,6 @@
       "source": "Radio 90",
       "category": "Wiadomości",
       "priority": "NORMAL"
-    },
-    {
-      "id": "imgw-Sk20261207115245782",
-      "title": "IMGW: Opady marznące",
-      "summary": "Stopień 1. Obowiązuje do 2026-12-08 06:00. Okresami prognozowane są słabe opady marznącej mżawki powodujące gołoledź.",
-      "link": "https://danepubliczne.imgw.pl/api/data/warningsmeteo",
-      "published": "2026-12-07T12:52",
-      "source": "IMGW",
-      "category": "Ostrzeżenia",
-      "priority": "ALERT"
     },
     {
       "id": "5cbe3f072efd121a603c04a8ed4fdece476ffcc1",
@@ -494,56 +574,6 @@
       "priority": "NORMAL"
     },
     {
-      "id": "2cd6576bd569065ca43aede2c8f18dd3ba4a667c",
-      "title": "Utrudnienia w Żorach. Po weekendzie w dwóch miejscach zamkną ulicę Gajową. Na jak długo?",
-      "summary": "Od poniedziałku, 30 listopada, kierowcy muszą liczyć się z utrudnieniami na ulicy Gajowej w Żorach. Droga zostanie zamknięta w dwóch miejscach: między posesjami 47 i 47B oraz na wysokości numeru 34.",
-      "link": "https://www.radio90.pl/utrudnienia-w-zorach-po-weekendzie-w-dwoch-miejscach-zamkna-ulice-gajowa-na-jak-dlugo.html",
-      "published": "2026-11-28T17:40",
-      "source": "Radio 90",
-      "category": "Wiadomości",
-      "priority": "ALERT"
-    },
-    {
-      "id": "03ebb2c66626b31f460737b81c0d7d3eb145c78e",
-      "title": "Nowy sprzęt trafił do Technikum nr 1 w Żorach. Młodzież ma dzięki niemu być lepiej przygotowana do realiów rynku pracy [ZDJĘCIA]",
-      "summary": "Uczniowie Technikum nr 1 w Żorach będą uczyć się na sprzęcie wykorzystywanym w nowoczesnym przemyśle. Szkoła została doposażona w specjalistyczne urządzenia i oprogramowanie do kilkunastu pracowni zawodowych.",
-      "link": "https://www.radio90.pl/nowy-sprzet-trafil-do-technikum-nr-1-w-zorach-mlodziez-ma-dzieki-niemu-byc-lepiej-przygotowana-do-realiow-rynku-pracy-zdjecia.html",
-      "published": "2026-11-28T09:45",
-      "source": "Radio 90",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "cfb933150d24d1840b227eb2975710beb5e8b146",
-      "title": "Kuchnia Radia 90: sery w pieczonych jabłkach, do tego miód i orzechy",
-      "summary": "Sery w pieczonych jabłkach, co Wy na to? Dziś przepis w naszej kuchni, który łączy jesienne smaki: jabłek, miodu i orzechów, jest też skórka z pomarańczy i miks serów.",
-      "link": "https://www.radio90.pl/kuchnia-radia-90-sery-w-pieczonych-jablkach-do-tego-miod-i-orzechy.html",
-      "published": "2026-11-28T07:15",
-      "source": "Radio 90",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "adb65809cb5dd47e076f3d5850e7fe362461aa63",
-      "title": "Złodzieje w Żorach. 23-latka ukradła perfumy, 44-latek usiłował ukraść elektronarzędzia. Obojgu grozi odsiadka",
-      "summary": "Złodzieje w rękach żorskiej policji. Tamtejsi mundurowi zatrzymali 23-letnią kobietę i 44-letniego mężczyznę, którzy dopuścili się kradzieży w sklepach na terenie miasta. 23-latka ukradła perfumy, na czym została przyłapana przez ochroniarza. Gdy próbował on odzyskać łup, został przez nią…",
-      "link": "https://www.radio90.pl/zlodzieje-w-zorach-23-latka-ukradla-perfumy-44-latek-usilowal-ukrasc-elektronarzedzia-obojgu-grozi-odsiadka.html",
-      "published": "2026-11-27T18:30",
-      "source": "Radio 90",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "e75fa646cf668d88fd9dd443d1ad54b1fc7041e3",
-      "title": "Opłaty drogowe w Europie – co warto wiedzieć przed podróżą?",
-      "summary": "W transporcie międzynarodowym opłaty drogowe to obok paliwa jedna z najważniejszych pozycji w budżecie floty. Potrafią wygenerować one niemałą liczbę dokumentów. Systemy poboru opłat działają w każdym kraju według odmiennych reguł. Powinien być na to przygotowany zarówno kierowca, jak i zarządca…",
-      "link": "https://www.radio90.pl/oplaty-drogowe-w-europie-co-warto-wiedziec-przed-podroza.html",
-      "published": "2026-11-27T12:38",
-      "source": "Radio 90",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
       "id": "f500a8460b1d6d860605372678c34b6023754f4d",
       "title": "Twinpigs Arena już działa! Za nami oficjalne otwarcie",
       "summary": "27 listopada br. nastąpiło oficjalne otwarcie TwinPigs Areny - nowego obiektu sportowo-rekreacyjnego, który łączy lodowisko ze ściankami wspinaczkowymi. Nowoczesna przestrzeń przy ul. Katowickiej 24 to miejsce aktywnego wypoczynku, sportowych emocji i dobrej zabawy.",
@@ -961,36 +991,6 @@
       "published": "2026-11-16T00:00",
       "source": "zory.pl",
       "category": "Ważne komunikaty",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "1838d118e9342c236362f52e95cc096820254964",
-      "title": "Wybory do Rad Dzielnic w Żorach – przedstawiamy najważniejsze zasady",
-      "summary": "Prezydent Miasta Żory zwołał zebrania mieszkańców poszczególnych dzielnic, podczas których przeprowadzone zostaną wybory członków Rad Dzielnic. Zachęcamy mieszkańców do udziału w zebraniach oraz zapoznania się z zasadami zgłaszania kandydatów i przeprowadzania wyborów.",
-      "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/wybory-do-rad-dzielnic-w-zorach-przedstawiamy-najwazniejsze-zasady",
-      "published": "2026-11-16T00:00",
-      "source": "zory.pl",
-      "category": "Ważne komunikaty",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "99a4c8bc20984333ecd1bc9b79fd6735fa105117",
-      "title": "Nowoczesne pracownie w Technikum nr 1 w Żorach. Szkoła zyskała specjalistyczne wyposażenie",
-      "summary": "Technikum nr 1 im. Mikołaja Kopernika w Żorach zostało kompleksowo doposażone w nowoczesny sprzęt i pomoce dydaktyczne, które pozwolą uczniom zdobywać praktyczne umiejętności w warunkach zbliżonych do rzeczywistego środowiska pracy. Inwestycja została zrealizowana w ramach projektu „Transformacja…",
-      "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/nowoczesne-pracownie-w-technikum-nr-1-w-zorach-szkola-zyskala-specjalistyczne-wyposazenie",
-      "published": "2026-11-16T00:00",
-      "source": "zory.pl",
-      "category": "Ważne komunikaty",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "1e2e2deac10018d8e360ac7d921b628e53af43cb",
-      "title": "Żory na III miejscu w Rankingu Miast na Prawach Powiatu 2026 według Fundacji Rozwoju Demokracji Lokalnej i GUS",
-      "summary": "Kolejne zaszczytne wyróżnienie dla naszego miasta! Niezależne podmioty – Fundacja Rozwoju Demokracji Lokalnej im. Jerzego Regulskiego oraz Główny Urząd Statystyczny ulokowały Żory w ścisłej czołówce miast nie będących stolicami województw, w tworzonym przez ekspertów, corocznym rankingu.",
-      "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/zory-na-iii-miejscu-w-rankingu-miast-na-prawach-powiatu-2026-wedlug-fundacji-rozwoju-demokracji-lokalnej-i-gus",
-      "published": "2026-11-16T00:00",
-      "source": "zory.pl",
-      "category": "Dla mieszkańca",
       "priority": "NORMAL"
     },
     {
