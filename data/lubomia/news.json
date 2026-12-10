@@ -1,18 +1,8 @@
 {
-  "generated_at": "2026-12-09T20:49:19",
-  "count": 74,
+  "generated_at": "2026-12-10T14:25:23",
+  "count": 73,
   "failures": [],
   "items": [
-    {
-      "id": "imgw-Sk20261209110914001",
-      "title": "IMGW: Opady marznące",
-      "summary": "Stopień 1. Obowiązuje do 2026-12-10 09:00. Miejscami prognozowane są słabe opady marznącego deszczu lub mżawki powodujące gołoledź. Opady będą powoli przemieszczać się z zachodu na wschód i występować przejściowo.",
-      "link": "https://danepubliczne.imgw.pl/api/data/warningsmeteo",
-      "published": "2026-12-09T12:09",
-      "source": "IMGW",
-      "category": "Ostrzeżenia",
-      "priority": "ALERT"
-    },
     {
       "id": "61d0702b64dadf7466259597f558c5feb6e98a57",
       "title": "Zaproszenie na Seminarium oraz spotkania \"Bordynowska Pani. Między legendą, a historią\"",
