@@ -1,8 +1,58 @@
 {
-  "generated_at": "2026-12-10T14:24:47",
+  "generated_at": "2026-12-11T09:12:07",
   "count": 100,
   "failures": [],
   "items": [
+    {
+      "id": "17a1f6917ff0e8b5a47a9dfdfa4c68dd585415dd",
+      "title": "Sesja Rady Miasta Żory – 17 grudnia 2026 r.",
+      "summary": "Informujemy o kolejnym posiedzeniu Rady Miasta Żory, które odbędzie w czwartek, 17 grudnia br. Początek obrad zaplanowano na godz. 13:00 w sali narad Urzędu Miasta Żory przy Rynku 9.",
+      "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/sesja-rady-miasta-zory-17-grudnia-2026-r",
+      "published": "2026-12-11T00:00",
+      "source": "zory.pl",
+      "category": "Ważne komunikaty",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "b8d9b87f98982d1fa8676ad77e5d0775e51e04a8",
+      "title": "Informacja o posiedzeniach Komisji Rady Miasta - grudzień 2026 r.",
+      "summary": "W sali narad Urzędu Miasta przy Rynku 9 w Żorach odbędą się posiedzenia komisji Rady Miasta Żory, które poprzedzą grudniową sesję z udziałem radnych. Szczegóły poniżej.",
+      "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/informacja-o-posiedzeniach-komisji-rady-miasta-grudzien-2026-r",
+      "published": "2026-12-11T00:00",
+      "source": "zory.pl",
+      "category": "Dla mieszkańca",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "00a3e471518ad87c8e83a40cc9ee308c9dc59ac7",
+      "title": "Parkinson w ruchu – bezpłatne filmy i porady ekspertów dla osób z chorobą Parkinsona",
+      "summary": "Miasto Żory wspiera ogólnopolską kampanię „Parkinson w ruchu”, prowadzoną przez Śląskie Stowarzyszenie Parkinsona. Na stronie razemzparkinsonem.pl/sport/ osoby z chorobą Parkinsona i ich bliscy znajdą bezpłatne filmy i artykuły o bezpiecznej aktywności fizycznej.",
+      "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/parkinson-w-ruchu-bezplatne-filmy-i-porady-ekspertow-dla-osob-z-choroba-parkinsona",
+      "published": "2026-12-11T00:00",
+      "source": "zory.pl",
+      "category": "Dla mieszkańca",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "0cd9d28e2b206996b32fc470b6b2313a84467a04",
+      "title": "Kalendarz Żorski na 2027 rok już w sprzedaży!",
+      "summary": "Niezwykle interesująco prezentuje się najnowsze wydanie Kalendarza Żorskiego, zawierające wiele ciekawostek i informacji o tym, co ważnego działo się w naszym mieście w mijającym roku.",
+      "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/kalendarz-zorski-na-2027-rok-juz-w-sprzedazy",
+      "published": "2026-12-11T00:00",
+      "source": "zory.pl",
+      "category": "Dla mieszkańca",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "70a4c60865238a54f22afa0e975c833c689fdf88",
+      "title": "Oranżeria, weranda, zadaszony taras – stylowe przedłużenie domu i ogrodu. Jak stworzyć wymarzoną przestrzeń? Poradnik ShadowXL",
+      "summary": "Poranna kawa w otoczeniu zieleni, rodzinne spotkania z widokiem na ogród czy relaks przy dźwiękach deszczu uderzającego o szklany dach… Współczesna architektura coraz śmielej zaciera granicę między domem a ogrodem, otwierając przed nami nowe możliwości aranżacji przydomowej przestrzeni.",
+      "link": "https://www.radio90.pl/oranzeria-weranda-zadaszony-taras-stylowe-przedluzenie-domu-i-ogrodu-jak-stworzyc-wymarzona-przestrzen-poradnik-shadowxl.html",
+      "published": "2026-12-10T23:01",
+      "source": "Radio 90",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
     {
       "id": "4aee5b42983eb29972a08c0bb7cfe20a2ac86c18",
       "title": "Zmiany w podatkach na przyszły rok. Doradca podatkowy wyjaśnia szczegóły",
@@ -71,16 +121,6 @@
       "published": "2026-12-10T00:00",
       "source": "zory.pl",
       "category": "Dla mieszkańca",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "70a4c60865238a54f22afa0e975c833c689fdf88",
-      "title": "Oranżeria, weranda, zadaszony taras – stylowe przedłużenie domu i ogrodu. Jak stworzyć wymarzoną przestrzeń? Poradnik ShadowXL",
-      "summary": "Poranna kawa w otoczeniu zieleni, rodzinne spotkania z widokiem na ogród czy relaks przy dźwiękach deszczu uderzającego o szklany dach… Współczesna architektura coraz śmielej zaciera granicę między domem a ogrodem, otwierając przed nami nowe możliwości aranżacji przydomowej przestrzeni.",
-      "link": "https://www.radio90.pl/oranzeria-weranda-zadaszony-taras-stylowe-przedluzenie-domu-i-ogrodu-jak-stworzyc-wymarzona-przestrzen-poradnik-shadowxl.html",
-      "published": "2026-12-09T23:01",
-      "source": "Radio 90",
-      "category": "Wiadomości",
       "priority": "NORMAL"
     },
     {
@@ -634,16 +674,6 @@
       "priority": "NORMAL"
     },
     {
-      "id": "b8d9b87f98982d1fa8676ad77e5d0775e51e04a8",
-      "title": "Informacja o posiedzeniach Komisji Rady Miasta - grudzień 2026 r.",
-      "summary": "W sali narad Urzędu Miasta przy Rynku 9 w Żorach odbędą się posiedzenia komisji Rady Miasta Żory, które poprzedzą kolejną sesję z udziałem radnych. Szczegóły poniżej.",
-      "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/informacja-o-posiedzeniach-komisji-rady-miasta-grudzien-2026-r",
-      "published": "2026-11-27T00:00",
-      "source": "zory.pl",
-      "category": "Dla mieszkańca",
-      "priority": "NORMAL"
-    },
-    {
       "id": "28b0e9ca90678a4daace459e4bf19bd7abb3d254",
       "title": "Informacja o unieważnieniu otwartego konkursu ofert nr 1/2027",
       "summary": "Prezydent Miasta Żory informuje, że Zarządzeniem Nr OR.0050.1684.2026 z dnia 26.11.2026 r. unieważniony został otwarty konkurs ofert Nr 1/2027 na zlecenie w formie powierzenia prowadzenia w Żorach, w roku 2027 punktu przeznaczonego na udzielanie nieodpłatnej pomocy prawnej lub świadczenie…",
@@ -954,16 +984,6 @@
       "priority": "NORMAL"
     },
     {
-      "id": "4e3c664550d22a6b319aaebee031a5597c0bca6e",
-      "title": "Młode szczypiornistki z Żor z sukcesem w turnieju w Jabłonce!",
-      "summary": "Cztery zawodniczki Handballmania Akademia MTS Żory – Hanna Trytko, Wiktoria Zakrzewska, Lena Lędzka i Paulina Szweda – otrzymały powołania do kadry Śląska i 8 listopada 2026 roku wzięły udział w turnieju juniorek młodszych w Jabłonce.",
-      "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/mlode-szczypiornistki-z-zor-z-sukcesem-w-turnieju-w-jablonce",
-      "published": "2026-11-18T00:00",
-      "source": "zory.pl",
-      "category": "Sport",
-      "priority": "NORMAL"
-    },
-    {
       "id": "imgw-9e688eea1ca525c9b1da152662b76dbad93398fb",
       "title": "IMGW (region): Susza hydrologiczna",
       "summary": "W górnym biegu Małej Panwi wartości natężenia przepływu układają się nadal poniżej SNQ. W najbliższym okresie spodziewane jest utrzymanie się aktualnych warunków hydrologicznych - przepływów poniżej SNQ - z wahaniami, mogącymi wynikać z prowadzonej lokalnie gospodarki wodnej lub z nieokresowych…",
@@ -972,26 +992,6 @@
       "source": "IMGW",
       "category": "Ostrzeżenia",
       "priority": "ALERT"
-    },
-    {
-      "id": "cea3642cdb8422ab780addf76e2e89449ad496d7",
-      "title": "Dzień Czystego Powietrza w Żorach",
-      "summary": "W dniach 13 i 16 listopada 2026 roku w Żorach odbyły się warsztaty z okazji Dnia Czystego Powietrza, zorganizowane przez Wydział Inżynierii Środowiska Urzędu Miasta Żory. Program połączył interaktywną edukację o ochronie powietrza, klimatu i odnawialnych źródłach energii.",
-      "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/dzien-czystego-powietrza-w-zorach",
-      "published": "2026-11-17T00:00",
-      "source": "zory.pl",
-      "category": "Śląskie.Przywracamy błękit",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "9b4d0e8c5e13daf3ef43174efdf071e49fa41b68",
-      "title": "Segregujmy więcej, wyrzucajmy mniej! Razem poprawmy poziom recyklingu w Żorach",
-      "summary": "Każda gmina w Polsce jest zobowiązana do osiągania określonych przepisami prawa poziomów przygotowania do ponownego użycia i recyklingu odpadów komunalnych. Wymagania te z roku na rok rosną, co oznacza, że coraz większa część wytwarzanych przez nas odpadów powinna trafiać do ponownego wykorzystania…",
-      "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/segregujmy-wiecej-wyrzucajmy-mniej-razem-poprawmy-poziom-recyklingu-w-zorach",
-      "published": "2026-11-09T00:00",
-      "source": "zory.pl",
-      "category": "Gospodarka odpadami",
-      "priority": "NORMAL"
     },
     {
       "id": "284c56ed681b8f2c61abc6f8413565a4b0579418",
