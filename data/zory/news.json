@@ -1,17 +1,47 @@
 {
-  "generated_at": "2026-12-12T05:49:39",
+  "generated_at": "2026-12-12T22:02:53",
   "count": 100,
   "failures": [],
   "items": [
     {
-      "id": "imgw-Sk20261211105329777",
-      "title": "IMGW: Oblodzenie",
-      "summary": "Stopień 1. Obowiązuje do 2026-12-12 08:00. Miejscami po opadach deszczu ze śniegiem i mokrego śniegu, wraz ze spadkiem temperatury poniżej 0°C, mokre nawierzchnie dróg i chodników będą ulegać oblodzeniu. Temperatura minimalna od -4°C do -1°C, przy gruncie od -6°C do -3°C. Miejscami ujemna…",
-      "link": "https://danepubliczne.imgw.pl/api/data/warningsmeteo",
-      "published": "2026-12-11T11:53",
-      "source": "IMGW",
-      "category": "Ostrzeżenia",
-      "priority": "ALERT"
+      "id": "0b54e1ff6a3ae6809d13814490f918fb829822c6",
+      "title": "Osiem jednostek OSP z Żywiecczyzny z unijnym dofinansowaniem",
+      "summary": "Ponad osiem milionów złotych dla strażaków z Żywiecczyzny. Osiem lokalnych projektów zostało wybranych do dofinansowania w ramach Funduszy Europejskich dla Śląskiego.",
+      "link": "https://www.radio90.pl/osiem-jednostek-osp-z-zywiecczyzny-z-unijnym-dofinansowaniem.html",
+      "published": "2026-12-12T19:04",
+      "source": "Radio 90",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "a1c545db6bdb9dd318dd62d2b9f1b5b3ee15e95e",
+      "title": "GOPR Beskidy o czym warto pamiętać, zanim ruszysz na stok narciarski!",
+      "summary": "Kask, znajomość tras i zasad na stoku. Ratownicy GOPR w Beskidach przypominają o czym warto pamiętać, zanim ruszysz na stok narciarski!",
+      "link": "https://www.radio90.pl/gopr-beskidy-o-czym-warto-pamietac-zanim-ruszysz-na-stok-narciarski.html",
+      "published": "2026-12-12T10:00",
+      "source": "Radio 90",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "2ac99d43b3e42c235e9099c7ace41adee49bc85d",
+      "title": "Kuchnia Radia 90: szybki przepis na miękkie pierniczki z nadzieniem",
+      "summary": "Mamy grudzień więc w naszej radiowej kuchni, zaczynają rządzić świąteczne przepisy. Pierniczki nadziewane to prawdziwy klasyk na świątecznym stole. Sprawdźcie nasz przepis. Mikołajowi też będą smakować...",
+      "link": "https://www.radio90.pl/swieta-last-minute-szybki-przepis-na-miekkie-pierniczki-z-nadzieniem.html",
+      "published": "2026-12-12T07:00",
+      "source": "Radio 90",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "70a4c60865238a54f22afa0e975c833c689fdf88",
+      "title": "Oranżeria, weranda, zadaszony taras – stylowe przedłużenie domu i ogrodu. Jak stworzyć wymarzoną przestrzeń? Poradnik ShadowXL",
+      "summary": "Poranna kawa w otoczeniu zieleni, rodzinne spotkania z widokiem na ogród czy relaks przy dźwiękach deszczu uderzającego o szklany dach… Współczesna architektura coraz śmielej zaciera granicę między domem a ogrodem, otwierając przed nami nowe możliwości aranżacji przydomowej przestrzeni.",
+      "link": "https://www.radio90.pl/oranzeria-weranda-zadaszony-taras-stylowe-przedluzenie-domu-i-ogrodu-jak-stworzyc-wymarzona-przestrzen-poradnik-shadowxl.html",
+      "published": "2026-12-11T23:01",
+      "source": "Radio 90",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
     },
     {
       "id": "539ecd71c4126e89adc3f90f6913483ab3bc07c3",
@@ -71,16 +101,6 @@
       "published": "2026-12-11T00:00",
       "source": "zory.pl",
       "category": "Dla mieszkańca",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "70a4c60865238a54f22afa0e975c833c689fdf88",
-      "title": "Oranżeria, weranda, zadaszony taras – stylowe przedłużenie domu i ogrodu. Jak stworzyć wymarzoną przestrzeń? Poradnik ShadowXL",
-      "summary": "Poranna kawa w otoczeniu zieleni, rodzinne spotkania z widokiem na ogród czy relaks przy dźwiękach deszczu uderzającego o szklany dach… Współczesna architektura coraz śmielej zaciera granicę między domem a ogrodem, otwierając przed nami nowe możliwości aranżacji przydomowej przestrzeni.",
-      "link": "https://www.radio90.pl/oranzeria-weranda-zadaszony-taras-stylowe-przedluzenie-domu-i-ogrodu-jak-stworzyc-wymarzona-przestrzen-poradnik-shadowxl.html",
-      "published": "2026-12-10T23:01",
-      "source": "Radio 90",
-      "category": "Wiadomości",
       "priority": "NORMAL"
     },
     {
@@ -564,36 +584,6 @@
       "priority": "NORMAL"
     },
     {
-      "id": "ca3821538444e673f71b62229a995b0427140abd",
-      "title": "Jakie leki i choroby zgłosić dentyście przed rozpoczęciem leczenia",
-      "summary": "Na wizytę stomatologiczną warto zabrać listę przyjmowanych leków, nawet jeśli chodzi tylko o naprawę plomby. Preparat na serce, leczenie osteoporozy czy zmiana dawki insuliny mogą mieć znaczenie przy planowaniu zabiegu. Choroba przewlekła nie oznacza jednak, że trzeba zrezygnować z leczenia zębów.",
-      "link": "https://www.radio90.pl/jakie-leki-i-choroby-zglosic-dentyscie-przed-rozpoczeciem-leczenia.html",
-      "published": "2026-12-02T14:04",
-      "source": "Radio 90",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "5493fdc9fe71c89eea73b1b97891a7c2d0271eed",
-      "title": "Koleje Śląskie: na mikołajki z biletami za złotówkę",
-      "summary": "Mikołajkowy prezent dla dzieci i młodzieży od Kolei Śląskich. W niedzielę 6 grudnia najmłodsi pasażerowie będą mogli podróżować za symboliczną złotówkę dzięki ofercie specjalnej “Koleją do Mikołaja”. To dobra okazja, żeby wybrać się pociągiem na mikołajkową imprezę czy któryś z jarmarków…",
-      "link": "https://www.radio90.pl/koleje-slaskie-na-mikolajki-z-biletami-za-zlotowke.html",
-      "published": "2026-12-02T08:00",
-      "source": "Radio 90",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "8d051b9d9cfaa48888428c6bc2068800d4f4d149",
-      "title": "Barbórka na liście UNESCO. Kopalnia Ignacy zaprasza na obchody [AKTUALIZACJA]",
-      "summary": "Barbórka na liście UNESCO. Tradycje górnicze i obchody Barbórki znalazły się na Reprezentatywnej Liście Niematerialnego Dziedzictwa Kulturowego Ludzkości na wniosek Polski, Austrii i Luksemburga. W piątek 4 grudnia obchody Dnia Świętej Barbary, ważnego święta w naszym regionie.",
-      "link": "https://www.radio90.pl/barborka-na-liscie-unesco-kopalnia-ignacy-zaprasza-na-obchody.html",
-      "published": "2026-12-02T06:15",
-      "source": "Radio 90",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
       "id": "a3d2cd0fe6c1b893dcbcdca0cd6c6bff980425a1",
       "title": "Ostrzeżenie przed opadami marznącego deszczu - 3 grudnia 2026 r.",
       "summary": "Biuro Prognoz Meteorologicznych Instytutu Meteorologii i Gospodarki Wodnej ostrzega, że w dniu jutrzejszym mogą wystąpić słabe opady marznącego deszczu powodujące gołoledź.",
@@ -992,6 +982,16 @@
       "source": "IMGW",
       "category": "Ostrzeżenia",
       "priority": "ALERT"
+    },
+    {
+      "id": "9b4d0e8c5e13daf3ef43174efdf071e49fa41b68",
+      "title": "Segregujmy więcej, wyrzucajmy mniej! Razem poprawmy poziom recyklingu w Żorach",
+      "summary": "Każda gmina w Polsce jest zobowiązana do osiągania określonych przepisami prawa poziomów przygotowania do ponownego użycia i recyklingu odpadów komunalnych. Wymagania te z roku na rok rosną, co oznacza, że coraz większa część wytwarzanych przez nas odpadów powinna trafiać do ponownego wykorzystania…",
+      "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/segregujmy-wiecej-wyrzucajmy-mniej-razem-poprawmy-poziom-recyklingu-w-zorach",
+      "published": "2026-11-09T00:00",
+      "source": "zory.pl",
+      "category": "Gospodarka odpadami",
+      "priority": "NORMAL"
     },
     {
       "id": "284c56ed681b8f2c61abc6f8413565a4b0579418",
