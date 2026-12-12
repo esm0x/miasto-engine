@@ -1,8 +1,28 @@
 {
-  "generated_at": "2026-12-11T09:12:47",
-  "count": 73,
+  "generated_at": "2026-12-12T05:49:51",
+  "count": 56,
   "failures": [],
   "items": [
+    {
+      "id": "a6f8d1c5d115d4606411787c61478e386896c593",
+      "title": "Sesja Rady Gminy Lubomia - na żywo",
+      "summary": "Link do transmisji Sesji Rady Gminy Lubomia - Link",
+      "link": "https://lubomia.pl/wiadomosci/155567/sesja-rady-gminy-lubomia---na-zywo",
+      "published": "2026-12-11T16:03",
+      "source": "lubomia.pl",
+      "category": "Aktualności",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "imgw-Sk20261211105329777",
+      "title": "IMGW: Oblodzenie",
+      "summary": "Stopień 1. Obowiązuje do 2026-12-12 08:00. Miejscami po opadach deszczu ze śniegiem i mokrego śniegu, wraz ze spadkiem temperatury poniżej 0°C, mokre nawierzchnie dróg i chodników będą ulegać oblodzeniu. Temperatura minimalna od -4°C do -1°C, przy gruncie od -6°C do -3°C. Miejscami ujemna…",
+      "link": "https://danepubliczne.imgw.pl/api/data/warningsmeteo",
+      "published": "2026-12-11T11:53",
+      "source": "IMGW",
+      "category": "Ostrzeżenia",
+      "priority": "ALERT"
+    },
     {
       "id": "61d0702b64dadf7466259597f558c5feb6e98a57",
       "title": "Zaproszenie na Seminarium oraz spotkania \"Bordynowska Pani. Między legendą, a historią\"",
@@ -24,16 +44,6 @@
       "priority": "ALERT"
     },
     {
-      "id": "06d1b7992ea4ebbf1b12b9c642fe7d4a2f90436a",
-      "title": "MĘSKIE GRZANIE",
-      "summary": "Zapraszamy na grudniowe MĘSKIE GRZANIE w Nieboczowskim SPA – dwie godziny relaksu w wyłącznie męskim gronie, w atmosferze swobody, dobrego humoru i pozytywnej energii. 5 i 19 grudnia Sobota | 15:00–17:00",
-      "link": "https://goksirlubomia.pl/aktualnosci-szczegoly/2028,meskie-grzanie.html",
-      "published": "2026-12-08T00:00",
-      "source": "GOKSiR Lubomia",
-      "category": "Kultura",
-      "priority": "NORMAL"
-    },
-    {
       "id": "1a74565e966fb9da5fa3e954b100d22d14d3b763",
       "title": "Spotkanie dla mieszkańców w ramach programu Mikroretencja",
       "summary": "",
@@ -41,56 +51,6 @@
       "published": "2026-12-07T13:36",
       "source": "lubomia.pl",
       "category": "Aktualności",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "3db7faa834cd86702a20f9c3cbe477cd060659eb",
-      "title": "Mikołaj w WDK Grabówka, Buków, Nieboczowy i Syrynia",
-      "summary": "",
-      "link": "https://goksirlubomia.pl/aktualnosci-szczegoly/2029,mikolaj-w-wdk-grabowka-bukow-nieboczowy-i-syrynia.html",
-      "published": "2026-12-07T00:00",
-      "source": "GOKSiR Lubomia",
-      "category": "Kultura",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "27edb0c4b9251d35c12195a8b6ef7f3d805e51cf",
-      "title": "Spotkanie z Mikołajem",
-      "summary": "",
-      "link": "https://goksirlubomia.pl/aktualnosci-szczegoly/1870,spotkanie-z-mikolajem.html",
-      "published": "2026-12-07T00:00",
-      "source": "GOKSiR Lubomia",
-      "category": "Kultura",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "da1b16a9629775adc95df8e35852af4bb43e3b6c",
-      "title": "Kiermasz Świąteczny i spotkanie z Mikołajem w Lubomi",
-      "summary": "Świąteczna magia zawitała do Lubomi! Dzisiejszy dzień w Lubomi upłynął pod znakiem świątecznej atmosfery, radości i wyjątkowych emocji! Pod ogromną halą namiotową przy GOKSiR Lubomia odbył się Świąteczny Kiermasz, który zgromadzi�",
-      "link": "https://goksirlubomia.pl/aktualnosci-szczegoly/2026,kiermasz-swiateczny-i-spotkanie-z-mikolajem-w-lubomi.html",
-      "published": "2026-12-06T00:00",
-      "source": "GOKSiR Lubomia",
-      "category": "Kultura",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "3ea95add05317913d9ecec4d850dc4d68a00e850",
-      "title": "Kiermasz Świąteczny i spotkanie z Mikołajem",
-      "summary": "",
-      "link": "https://goksirlubomia.pl/aktualnosci-szczegoly/1968,kiermasz-swiateczny-i-spotkanie-z-mikolajem.html",
-      "published": "2026-12-06T00:00",
-      "source": "GOKSiR Lubomia",
-      "category": "Kultura",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "56b595d0442fc806faa1ecc8ddc1140462a9ba6d",
-      "title": "BIESIADA BARBÓRKOWA W LUBOMI – TRADYCJA, MUZYKA I WSPÓLNE ŚWIĘTOWANIE!",
-      "summary": "5 grudnia 2026 roku w hali namiotowej przy GOKSiR w Lubomi odbyła się Biesiada Barbórkowa, która była okazją do wspólnego spotkania, pielęgnowania pięknych tradycji górniczych oraz integracji mieszkańców polsko-cz",
-      "link": "https://goksirlubomia.pl/aktualnosci-szczegoly/2027,biesiada-barborkowa-w-lubomi-tradycja-muzyka-i-wspolne-swietowanie.html",
-      "published": "2026-12-05T00:00",
-      "source": "GOKSiR Lubomia",
-      "category": "Kultura",
       "priority": "NORMAL"
     },
     {
@@ -104,53 +64,13 @@
       "priority": "NORMAL"
     },
     {
-      "id": "b01fedbc0db37e88c3dcb72e5cc64add5cf5444e",
+      "id": "e66d701ef7f00b8889bdb639f1a24165c92cc786",
       "title": "Biesiada Barbórkowa",
-      "summary": "",
-      "link": "https://goksirlubomia.pl/aktualnosci-szczegoly/2024,biesiada-barborkowa.html",
-      "published": "2026-12-04T00:00",
-      "source": "GOKSiR Lubomia",
-      "category": "Kultura",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "7c063a4ab7d7c7f259e885b24bfdd8ef62e77b4e",
-      "title": "Mikołajkowa ceremonia",
-      "summary": "",
-      "link": "https://goksirlubomia.pl/aktualnosci-szczegoly/2021,mikolajkowa-ceremonia.html",
-      "published": "2026-12-03T00:00",
-      "source": "GOKSiR Lubomia",
-      "category": "Kultura",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "9fbadced082a2514f432218a5fceb05e25c9e3af",
-      "title": "ROZWIĄZANIE KONKURSU „TAJEMNICA BORDYNOWSKIEJ PANI”",
-      "summary": "ROZWIĄZANIE KONKURSU „TAJEMNICA BORDYNOWSKIEJ PANI” Z radością ogłaszamy rozwiązanie konkursu „Tajemnica Bordynowskiej Pani”! Serdecznie zapraszamy wszystkich uczestników konkursu na uroczyste spotkanie, które od",
-      "link": "https://goksirlubomia.pl/aktualnosci-szczegoly/2020,rozwiazanie-konkursu-tajemnica-bordynowskiej-pani.html",
-      "published": "2026-12-03T00:00",
-      "source": "GOKSiR Lubomia",
-      "category": "Kultura",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "10ea00db3eca2300eefe5cfeac3792fb9b6ca5c5",
-      "title": "Święto Świętej Cecylii z Chórem LUTNIA",
-      "summary": "Święta Cecylia, patronka muzyki kościelnej i śpiewu, to szczególny dzień dla wszystkich miłośników muzyki, a zwłaszcza dla chórzystów. Z tej wyjątkowej okazji Chór LUTNIA uroczyście obchodził swoje święto. W",
-      "link": "https://goksirlubomia.pl/aktualnosci-szczegoly/2019,swieto-swietej-cecylii-z-chorem-lutnia.html",
-      "published": "2026-12-03T00:00",
-      "source": "GOKSiR Lubomia",
-      "category": "Kultura",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "fc1dfe708650fdb69e1c2a7314f6a1ffcc1d9603",
-      "title": "Mikołajkowa ZUMBA",
-      "summary": "",
-      "link": "https://goksirlubomia.pl/aktualnosci-szczegoly/1965,mikolajkowa-zumba.html",
-      "published": "2026-12-02T00:00",
-      "source": "GOKSiR Lubomia",
-      "category": "Kultura",
+      "summary": "Zapraszamy wszystkich mieszkańców na Biesiadę Barbórkową. Szczegóły na plakacie",
+      "link": "https://lubomia.pl/wiadomosci/154848/biesiada-barborkowa",
+      "published": "2026-12-03T10:00",
+      "source": "lubomia.pl",
+      "category": "Aktualności",
       "priority": "NORMAL"
     },
     {
@@ -174,26 +94,6 @@
       "priority": "NORMAL"
     },
     {
-      "id": "90b926fda2c5f77159507d6a70a272c0662be07d",
-      "title": "Barbórkowa ceremonia saunowa",
-      "summary": "",
-      "link": "https://goksirlubomia.pl/aktualnosci-szczegoly/1966,barborkowa-ceremonia-saunowa.html",
-      "published": "2026-12-01T00:00",
-      "source": "GOKSiR Lubomia",
-      "category": "Kultura",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "81ba39b639d9db16f96f8a5f6142f40a5676aae8",
-      "title": "Sesja Rady Gminy Lubomia - na żywo",
-      "summary": "Link do transmisji Sesji Rady Gminy Lubomia - Link",
-      "link": "https://lubomia.pl/wiadomosci/154283/sesja-rady-gminy-lubomia---na-zywo",
-      "published": "2026-11-26T16:03",
-      "source": "lubomia.pl",
-      "category": "Aktualności",
-      "priority": "NORMAL"
-    },
-    {
       "id": "1c0fa938e59f4907660afd36d3425de13e18cc5e",
       "title": "Koncert świąteczny „Spotkanie z Kolędą” - 13 stycznia 2027 r. w Wodzisławiu Śląskim",
       "summary": "Powiatowy Ośrodek Doskonlenia Nauczycieli zaprasza mieszkańców na koncert świąteczny „Spotkanie z Kolędą”, który odbędzie się 13 stycznia 2027 r. w Wodzisławiu Śląskim.",
@@ -211,36 +111,6 @@
       "published": "2026-11-24T14:08",
       "source": "lubomia.pl",
       "category": "Aktualności",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "4a5f8881fb6771b2ec3bd7d1f772f2e7e54f5845",
-      "title": "WARSZTATY TANECZNE – JAZZ",
-      "summary": "Za nami kolejne wyjątkowe spotkania pełne tańca, energii i inspiracji! W dniach 27.10, 06.11 oraz 17.11.2026 r. nasze tancerki miały okazję uczestniczyć w warsztatach tanecznych w stylu JAZZ, które poprowadziła wspaniała pati_krawczak. Był",
-      "link": "https://goksirlubomia.pl/aktualnosci-szczegoly/1963,warsztaty-taneczne-jazz.html",
-      "published": "2026-11-24T00:00",
-      "source": "GOKSiR Lubomia",
-      "category": "Kultura",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "bbee7f0a7b02e1fa6405740be472c9727ba06c86",
-      "title": "WIECZORYNKA",
-      "summary": "",
-      "link": "https://goksirlubomia.pl/aktualnosci-szczegoly/1961,wieczorynka.html",
-      "published": "2026-11-24T00:00",
-      "source": "GOKSiR Lubomia",
-      "category": "Kultura",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "b1d930bd0eec326b2e754aaf86adddbbab44e5a2",
-      "title": "FERIE ZIMOWE",
-      "summary": "",
-      "link": "https://goksirlubomia.pl/aktualnosci-szczegoly/1962,ferie-zimowe.html",
-      "published": "2026-11-23T00:00",
-      "source": "GOKSiR Lubomia",
-      "category": "Kultura",
       "priority": "NORMAL"
     },
     {
@@ -284,16 +154,6 @@
       "priority": "NORMAL"
     },
     {
-      "id": "ef40982dd31103b5821443a84bd318f1bc7e5877",
-      "title": "BARBÓRKA- SYRYNIA, LUBOMIA",
-      "summary": "",
-      "link": "https://goksirlubomia.pl/aktualnosci-szczegoly/1960,barborka-syrynia-lubomia.html",
-      "published": "2026-11-20T00:00",
-      "source": "GOKSiR Lubomia",
-      "category": "Kultura",
-      "priority": "NORMAL"
-    },
-    {
       "id": "06e12623d8bd1f5879364e82aa9cadba0da7e038",
       "title": "Prace utrzymaniowe koryta cieku Lubomka",
       "summary": "Wójt Gminy Lubomia informuje, że w ramach działań podjętych przez gminę w zakresie ochrony przeciwpowodziowej, na ukończeniu są prace utrzymaniowe koryta cieku Lubomka (Pleśnica). Prace polegają na...",
@@ -314,16 +174,6 @@
       "priority": "NORMAL"
     },
     {
-      "id": "bc814d8fc007593f25bec65ac8ed3147f86bfe8b",
-      "title": "Święto patronki muzyki kościelnej",
-      "summary": "Z okazji święta patronki muzyki kościelnej -- Świętej Cecylii -- już 11 listopada w sali Domu Kultury w Syryni chór.\" Echo\" świętował swoje święto. W uroczystości wzięli udział goście zaproszeni - V-ce wójt Gminy Lub",
-      "link": "https://goksirlubomia.pl/aktualnosci-szczegoly/1958,swieto-patronki-muzyki-koscielnej.html",
-      "published": "2026-11-18T00:00",
-      "source": "GOKSiR Lubomia",
-      "category": "Kultura",
-      "priority": "NORMAL"
-    },
-    {
       "id": "imgw-9e688eea1ca525c9b1da152662b76dbad93398fb",
       "title": "IMGW (region): Susza hydrologiczna",
       "summary": "W górnym biegu Małej Panwi wartości natężenia przepływu układają się nadal poniżej SNQ. W najbliższym okresie spodziewane jest utrzymanie się aktualnych warunków hydrologicznych - przepływów poniżej SNQ - z wahaniami, mogącymi wynikać z prowadzonej lokalnie gospodarki wodnej lub z nieokresowych…",
@@ -332,26 +182,6 @@
       "source": "IMGW",
       "category": "Ostrzeżenia",
       "priority": "ALERT"
-    },
-    {
-      "id": "b7565cb48479f96f9195a7042d1f4fce75d96c19",
-      "title": "Wyjątkowy wieczór",
-      "summary": "Nasze 3 gwiazdy wieczoru saunowego! Maciek Piczura, Natalia Kolbusz, Rafał Mirańczyk",
-      "link": "https://goksirlubomia.pl/aktualnosci-szczegoly/1959,wyjatkowy-wieczor.html",
-      "published": "2026-11-17T00:00",
-      "source": "GOKSiR Lubomia",
-      "category": "Kultura",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "585989d71d8778f524eab4d6e0d709e414b38c67",
-      "title": "Wieczór w Nieboczowskim SPA",
-      "summary": "Zapraszamy Was na saunowy wieczór w Nieboczowskim SPA. Tym razem o solidne wygrzanie i wyjątkową atmosferę zadbają Kasia i Adam, którzy doskonale wiedzą, jak rozgrzać nasze saunowe ławy! Przed nami 4 seanse saunowe – od przyjemn",
-      "link": "https://goksirlubomia.pl/aktualnosci-szczegoly/1957,wieczor-w-nieboczowskim-spa.html",
-      "published": "2026-11-17T00:00",
-      "source": "GOKSiR Lubomia",
-      "category": "Kultura",
-      "priority": "NORMAL"
     },
     {
       "id": "d20da4e54656064272583b46962ec4ba47310dec",

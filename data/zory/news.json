@@ -1,8 +1,38 @@
 {
-  "generated_at": "2026-12-11T09:12:07",
+  "generated_at": "2026-12-12T05:49:39",
   "count": 100,
   "failures": [],
   "items": [
+    {
+      "id": "imgw-Sk20261211105329777",
+      "title": "IMGW: Oblodzenie",
+      "summary": "Stopień 1. Obowiązuje do 2026-12-12 08:00. Miejscami po opadach deszczu ze śniegiem i mokrego śniegu, wraz ze spadkiem temperatury poniżej 0°C, mokre nawierzchnie dróg i chodników będą ulegać oblodzeniu. Temperatura minimalna od -4°C do -1°C, przy gruncie od -6°C do -3°C. Miejscami ujemna…",
+      "link": "https://danepubliczne.imgw.pl/api/data/warningsmeteo",
+      "published": "2026-12-11T11:53",
+      "source": "IMGW",
+      "category": "Ostrzeżenia",
+      "priority": "ALERT"
+    },
+    {
+      "id": "539ecd71c4126e89adc3f90f6913483ab3bc07c3",
+      "title": "Rynek w Żorach: podczas jego rewitalizacji natknięto się na ślady sprzed setek lat! Co odkryli archeolodzy? [ZDJĘCIA]",
+      "summary": "W którym miejscu żorskiego rynku znajdowała się figura św. Jana Nepomucena, gdy pojawiła się tam pierwszy raz? Bardzo możliwe, że na to pytanie uda się poznać odpowiedź. Wszystko za sprawą prowadzonych tam prac rewitalizacyjnych. W ich trakcie, biorący w nich udział archeolodzy natknęli się na…",
+      "link": "https://www.radio90.pl/rynek-w-zorach-podczas-jego-rewitalizacji-natknieto-sie-na-slady-sprzed-setek-lat-co-odkryli-archeolodzy-zdjecia.html",
+      "published": "2026-12-11T10:25",
+      "source": "Radio 90",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "7f37f29b7780015fc99bacd74c1aa7eaae7de9ba",
+      "title": "Ostrzeżenie przed oblodzeniem - 11-12 grudnia 2026 r.",
+      "summary": "Biuro Prognoz Meteorologicznych Instytutu Meteorologii i Gospodarki Wodnej ostrzega, że dziś i jutro może wystąpić na terenie miasta oblodzenie.",
+      "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/ostrzezenie-przed-oblodzeniem-11-12-grudnia-2026-r",
+      "published": "2026-12-11T00:00",
+      "source": "zory.pl",
+      "category": "Ważne komunikaty",
+      "priority": "ALERT"
+    },
     {
       "id": "17a1f6917ff0e8b5a47a9dfdfa4c68dd585415dd",
       "title": "Sesja Rady Miasta Żory – 17 grudnia 2026 r.",
@@ -574,16 +604,6 @@
       "priority": "ALERT"
     },
     {
-      "id": "ca879a8d2552cdf373f5a06dff17202580d106ee",
-      "title": "Raport z dróg: blisko 200 zdarzeń na start tygodnia",
-      "summary": "Blisko 200 zdarzeń na start tygodnia. Wczoraj (30.11) na śląskich drogach doszło do 198 zdarzeń, w wyniku których trzy osoby zostały ranne.",
-      "link": "https://www.radio90.pl/raport-z-drog-blisko-200-zdarzen-na-start-tygodnia.html",
-      "published": "2026-12-01T09:30",
-      "source": "Radio 90",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
       "id": "eb23b0afe858cb21c5192f6e617115c400214f5b",
       "title": "Bezpłatne wsparcie psychiczne dla kobiet z doświadczeniem choroby nowotworowej",
       "summary": "Choroba nowotworowa to wyzwanie nie tylko dla zdrowia fizycznego, ale także psychicznego. Z myślą o kobietach, które są w trakcie leczenia onkologicznego lub mają już chorobę za sobą, powstał bezpłatny program wsparcia psychicznego, pomagający zadbać o dobre samopoczucie i odnaleźć wewnętrzną…",
@@ -959,26 +979,6 @@
       "summary": "W przyszłym tygodniu, na swoich posiedzeniach spotkają się radni, tworzący komisje branżowe Rady Miasta. Prezentujemy harmonogram prac komisji.",
       "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/posiedzenia-komisji-rady-miasta-listopad-2026",
       "published": "2026-11-19T00:00",
-      "source": "zory.pl",
-      "category": "Dla mieszkańca",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "e8f22c1e6f8a14205a75350ef0a79b0ce33ef990",
-      "title": "Żory zajęły II miejsce w Rankingu Gmin Województwa Śląskiego 2026!",
-      "summary": "Miasto Żory zostało wyróżnione w Rankingu Gmin Województwa Śląskiego 2026, przygotowanym przez Fundację Rozwoju Demokracji Lokalnej im. Jerzego Regulskiego oraz Urząd Statystyczny w Katowicach. To jeden z najważniejszych i najbardziej wiarygodnych rankingów oceniających rozwój i jakość zarządzania…",
-      "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/zory-zajely-ii-miejsce-w-rankingu-gmin-wojewodztwa-slaskiego-2026",
-      "published": "2026-11-19T00:00",
-      "source": "zory.pl",
-      "category": "Dla mieszkańca",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "36d80afd22565f8462b8b363c852c92e2bc08a0c",
-      "title": "Nowe oświetlenie boiska treningowego na Stadionie Miejskim",
-      "summary": "Na Stadionie Miejskim zrealizowano zgłoszony w ramach Budżetu Obywatelskiego projekt pn. „Rozświetlamy młodym adeptom piłki nożnej drogę do kariery”, którego celem była modernizacja oświetlenia boiska treningowego. Inicjatywa zgłoszona przez Aleksandrę Piwowarczyk zdobyła poparcie 718 mieszkańców.",
-      "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/nowe-oswietlenie-boiska-treningowego-na-stadionie-miejskim",
-      "published": "2026-11-18T00:00",
       "source": "zory.pl",
       "category": "Dla mieszkańca",
       "priority": "NORMAL"
