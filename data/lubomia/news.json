@@ -1,8 +1,18 @@
 {
-  "generated_at": "2026-12-12T22:03:20",
-  "count": 73,
+  "generated_at": "2026-12-13T13:21:09",
+  "count": 74,
   "failures": [],
   "items": [
+    {
+      "id": "imgw-Sk20261213112412585",
+      "title": "IMGW: Oblodzenie",
+      "summary": "Stopień 1. Obowiązuje do 2026-12-14 10:00. Prognozuje się zamarzanie mokrej nawierzchni dróg i chodników po opadach deszczu i deszczu ze śniegiem powodujące ich oblodzenie. Temperatura minimalna około -3°C, temperatura minimalna przy gruncie około -4°C.",
+      "link": "https://danepubliczne.imgw.pl/api/data/warningsmeteo",
+      "published": "2026-12-13T12:24",
+      "source": "IMGW",
+      "category": "Ostrzeżenia",
+      "priority": "ALERT"
+    },
     {
       "id": "a6f8d1c5d115d4606411787c61478e386896c593",
       "title": "Sesja Rady Gminy Lubomia - na żywo",
