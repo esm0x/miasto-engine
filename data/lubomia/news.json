@@ -1,17 +1,47 @@
 {
-  "generated_at": "2026-12-14T07:49:58",
-  "count": 74,
+  "generated_at": "2026-12-15T10:03:18",
+  "count": 72,
   "failures": [],
   "items": [
     {
-      "id": "imgw-Sk20261213112412585",
-      "title": "IMGW: Oblodzenie",
-      "summary": "Stopień 1. Obowiązuje do 2026-12-14 10:00. Prognozuje się zamarzanie mokrej nawierzchni dróg i chodników po opadach deszczu i deszczu ze śniegiem powodujące ich oblodzenie. Temperatura minimalna około -3°C, temperatura minimalna przy gruncie około -4°C.",
+      "id": "ee1d7df19c22dd7c6a7039b12d5172a589cb7d7a",
+      "title": "Nasza nowa beczka do morsowania już jest!",
+      "summary": "Z gorącej sauny prosto do lodowatej wody! Nasza nowa beczka do morsowania już jest! Z ogromną radością możemy zdradzić, że ogród Nieboczowskiego SPA wzbogacił się o profesjonalną beczkę ETERN PRIME COLD TUB 72, która pozwoli Wam",
+      "link": "https://goksirlubomia.pl/aktualnosci-szczegoly/2046,nasza-nowa-beczka-do-morsowania-juz-jest.html",
+      "published": "2026-12-15T00:00",
+      "source": "GOKSiR Lubomia",
+      "category": "Kultura",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "6320fa3c8decc5cbdf286f89a3347bb7a156cabe",
+      "title": "Świąteczne przygotowania",
+      "summary": "",
+      "link": "https://goksirlubomia.pl/aktualnosci-szczegoly/2042,swiateczne-przygotowania.html",
+      "published": "2026-12-15T00:00",
+      "source": "GOKSiR Lubomia",
+      "category": "Kultura",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "imgw-Sk20261214110620282",
+      "title": "IMGW: Opady marznące",
+      "summary": "Stopień 1. Obowiązuje do 2026-12-15 16:00. Prognozowane są opady śniegu i śniegu z deszczem szybko przechodzące w słabe opady marznącego deszczu lub mżawki marznącej powodujące gołoledź.",
       "link": "https://danepubliczne.imgw.pl/api/data/warningsmeteo",
-      "published": "2026-12-13T12:24",
+      "published": "2026-12-14T12:06",
       "source": "IMGW",
       "category": "Ostrzeżenia",
       "priority": "ALERT"
+    },
+    {
+      "id": "529119c18c99969bb508324cad06104378359288",
+      "title": "Spotkanie wigilijne Stowarzyszenia Emerytów i Rencistów GRODZISKO w Lubomi",
+      "summary": "Dzisiejszy dzień upłynął nam w wyjątkowej, świątecznej atmosferze. Członkowie Stowarzyszenia Emerytów i Rencistów GRODZISKO w Lubomi spotkali się przy wspólnym wigilijnym stole, aby razem przeżywać ten piękny, przedświąt",
+      "link": "https://goksirlubomia.pl/aktualnosci-szczegoly/2045,spotkanie-wigilijne-stowarzyszenia-emerytow-i-rencistow-grodzisko-w-lubomi.html",
+      "published": "2026-12-13T00:00",
+      "source": "GOKSiR Lubomia",
+      "category": "Kultura",
+      "priority": "NORMAL"
     },
     {
       "id": "a6f8d1c5d115d4606411787c61478e386896c593",
@@ -21,6 +51,16 @@
       "published": "2026-12-11T16:03",
       "source": "lubomia.pl",
       "category": "Aktualności",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "87ccf7822bfec8a4bcf7f333924049d9fb787ef5",
+      "title": "PODSUMOWANIE KONKURSU",
+      "summary": "Konkurs plastyczny „Tajemnica Bordynowskiej Pani” został rozstrzygnięty! Serdecznie gratulujemy wszystkim laureatom! Dziękujemy każdemu uczestnikowi za udział, kreatywność i trud włożony w przygotowanie prac. Wyrazy wdzięczności kie",
+      "link": "https://goksirlubomia.pl/aktualnosci-szczegoly/2043,podsumowanie-konkursu.html",
+      "published": "2026-12-09T00:00",
+      "source": "GOKSiR Lubomia",
+      "category": "Kultura",
       "priority": "NORMAL"
     },
     {
@@ -234,26 +274,6 @@
       "priority": "NORMAL"
     },
     {
-      "id": "bbee7f0a7b02e1fa6405740be472c9727ba06c86",
-      "title": "WIECZORYNKA",
-      "summary": "",
-      "link": "https://goksirlubomia.pl/aktualnosci-szczegoly/1961,wieczorynka.html",
-      "published": "2026-11-24T00:00",
-      "source": "GOKSiR Lubomia",
-      "category": "Kultura",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "b1d930bd0eec326b2e754aaf86adddbbab44e5a2",
-      "title": "FERIE ZIMOWE",
-      "summary": "",
-      "link": "https://goksirlubomia.pl/aktualnosci-szczegoly/1962,ferie-zimowe.html",
-      "published": "2026-11-23T00:00",
-      "source": "GOKSiR Lubomia",
-      "category": "Kultura",
-      "priority": "NORMAL"
-    },
-    {
       "id": "32e3b37961383180d8aabcbaa874c2a38da6518a",
       "title": "Ulica Krzyżowa w Syryni zamknięta dla ruchu. Są zmiany w komunikacji",
       "summary": "Ulica Krzyżowa w Syryni zamknięta dla ruchu. Z tego powodu zmienia się rozkład jazdy autobusów.",
@@ -294,16 +314,6 @@
       "priority": "NORMAL"
     },
     {
-      "id": "ef40982dd31103b5821443a84bd318f1bc7e5877",
-      "title": "BARBÓRKA- SYRYNIA, LUBOMIA",
-      "summary": "",
-      "link": "https://goksirlubomia.pl/aktualnosci-szczegoly/1960,barborka-syrynia-lubomia.html",
-      "published": "2026-11-20T00:00",
-      "source": "GOKSiR Lubomia",
-      "category": "Kultura",
-      "priority": "NORMAL"
-    },
-    {
       "id": "06e12623d8bd1f5879364e82aa9cadba0da7e038",
       "title": "Prace utrzymaniowe koryta cieku Lubomka",
       "summary": "Wójt Gminy Lubomia informuje, że w ramach działań podjętych przez gminę w zakresie ochrony przeciwpowodziowej, na ukończeniu są prace utrzymaniowe koryta cieku Lubomka (Pleśnica). Prace polegają na...",
@@ -324,16 +334,6 @@
       "priority": "NORMAL"
     },
     {
-      "id": "bc814d8fc007593f25bec65ac8ed3147f86bfe8b",
-      "title": "Święto patronki muzyki kościelnej",
-      "summary": "Z okazji święta patronki muzyki kościelnej -- Świętej Cecylii -- już 11 listopada w sali Domu Kultury w Syryni chór.\" Echo\" świętował swoje święto. W uroczystości wzięli udział goście zaproszeni - V-ce wójt Gminy Lub",
-      "link": "https://goksirlubomia.pl/aktualnosci-szczegoly/1958,swieto-patronki-muzyki-koscielnej.html",
-      "published": "2026-11-18T00:00",
-      "source": "GOKSiR Lubomia",
-      "category": "Kultura",
-      "priority": "NORMAL"
-    },
-    {
       "id": "imgw-9e688eea1ca525c9b1da152662b76dbad93398fb",
       "title": "IMGW (region): Susza hydrologiczna",
       "summary": "W górnym biegu Małej Panwi wartości natężenia przepływu układają się nadal poniżej SNQ. W najbliższym okresie spodziewane jest utrzymanie się aktualnych warunków hydrologicznych - przepływów poniżej SNQ - z wahaniami, mogącymi wynikać z prowadzonej lokalnie gospodarki wodnej lub z nieokresowych…",
@@ -342,26 +342,6 @@
       "source": "IMGW",
       "category": "Ostrzeżenia",
       "priority": "ALERT"
-    },
-    {
-      "id": "b7565cb48479f96f9195a7042d1f4fce75d96c19",
-      "title": "Wyjątkowy wieczór",
-      "summary": "Nasze 3 gwiazdy wieczoru saunowego! Maciek Piczura, Natalia Kolbusz, Rafał Mirańczyk",
-      "link": "https://goksirlubomia.pl/aktualnosci-szczegoly/1959,wyjatkowy-wieczor.html",
-      "published": "2026-11-17T00:00",
-      "source": "GOKSiR Lubomia",
-      "category": "Kultura",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "585989d71d8778f524eab4d6e0d709e414b38c67",
-      "title": "Wieczór w Nieboczowskim SPA",
-      "summary": "Zapraszamy Was na saunowy wieczór w Nieboczowskim SPA. Tym razem o solidne wygrzanie i wyjątkową atmosferę zadbają Kasia i Adam, którzy doskonale wiedzą, jak rozgrzać nasze saunowe ławy! Przed nami 4 seanse saunowe – od przyjemn",
-      "link": "https://goksirlubomia.pl/aktualnosci-szczegoly/1957,wieczor-w-nieboczowskim-spa.html",
-      "published": "2026-11-17T00:00",
-      "source": "GOKSiR Lubomia",
-      "category": "Kultura",
-      "priority": "NORMAL"
     },
     {
       "id": "d20da4e54656064272583b46962ec4ba47310dec",

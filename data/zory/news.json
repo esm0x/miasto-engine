@@ -1,8 +1,98 @@
 {
-  "generated_at": "2026-12-14T07:49:19",
+  "generated_at": "2026-12-15T10:02:29",
   "count": 100,
   "failures": [],
   "items": [
+    {
+      "id": "ec0544f888a1e12cf23d8e34cfe7aa340b7235fb",
+      "title": "Parada świątecznych samochodów w Żorach. Będzie co podziwiać [PATRONAT]",
+      "summary": "Parad świątecznych samochodów w Żorach, w ten weekend 7. edycja wydarzenia. W piątek (18.12) o 17.00 start ekipy dziecięcej, mali uczestnicy przejadą wokół rynku, będą samochodziki akumulatorowe, rowerki czy maluchy w wózkach.",
+      "link": "https://www.radio90.pl/parada-swiatecznych-samochodow-w-zorach-bedzie-co-podziwiac-patronat.html",
+      "published": "2026-12-15T07:05",
+      "source": "Radio 90",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "3a5f2749f4474449a2cf94d975f9607252e2d717",
+      "title": "Więcej połączeń kolejowych z Żor! PKP Intercity rozszerza ofertę dla mieszkańców",
+      "summary": "Wraz z wejściem w życie nowego rozkładu jazdy pociągów 2026/2027, od 13 grudnia PKP Intercity rozszerzyło ofertę połączeń dalekobieżnych dostępnych z naszego miasta. Zwiększyła się liczba bezpośrednich połączeń m.in. z Wrocławiem, Poznaniem, Zakopanem oraz Trójmiastem.",
+      "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/wiecej-polaczen-kolejowych-z-zor-pkp-intercity-rozszerza-oferte-dla-mieszkancow",
+      "published": "2026-12-15T00:00",
+      "source": "zory.pl",
+      "category": "Dla mieszkańca",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "00334872d0ae3efe6c9abe46a230c5726688fde8",
+      "title": "Fundacja Donamed z nowatorskim wsparciem dla walczących z chorobą Parkinsona",
+      "summary": "Indywidualne podejście do każdego pacjenta, holistyczne podejście i najnowocześniejsze metody rehabilitacji neurologicznej - to między innymi na tym opiera się pilotażowy program rehabilitacji dla osób z chorobą Parkinsona realizowany przez Fundację Donamed z Rybnika.",
+      "link": "https://www.radio90.pl/fundacja-donamed-z-nowatorskim-wsparciem-dla-walczacych-z-choroba-parkinsona.html",
+      "published": "2026-12-14T23:20",
+      "source": "Radio 90",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "766c955daabbf06f05c8cf23f8781214cc72d825",
+      "title": "Śląskie przyśpiewki i zabawy weselne – tradycja, która ożywia każde przyjęcie",
+      "summary": "Wesele na Śląsku ma swój niepowtarzalny charakter, w którym tradycja często przeplata się z nowoczesną formą zabawy. Wspólne śpiewanie przy stołach, regionalne zwyczaje oraz dobrze dobrane zabawy potrafią zintegrować gości w różnym wieku i stworzyć ciepłą, rodzinną atmosferę. Kluczem jest jednak…",
+      "link": "https://www.radio90.pl/slaskie-przyspiewki-i-zabawy-weselne-tradycja-ktora-ozywia-kazde-przyjecie.html",
+      "published": "2026-12-14T23:03",
+      "source": "Radio 90",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "44d7bc453c1463bb5e908045c4fb19eb5f5810c3",
+      "title": "Masaż relaksacyjny – sposób na odpoczynek od codziennego stresu. Czy każdy może się go nauczyć?",
+      "summary": "Wielogodzinna praca, obowiązki domowe, pośpiech i nadmiar bodźców sprawiają, że czasem trudno odpocząć nawet po zakończeniu dnia. Napięte barki, uczucie ciężkości nóg czy trudności z wyciszeniem mogą towarzyszyć nam również w wolnych chwilach. Jednym ze sposobów na odprężenie jest masaż…",
+      "link": "https://www.radio90.pl/masaz-relaksacyjny-sposob-na-odpoczynek-od-codziennego-stresu-czy-kazdy-moze-sie-go-nauczyc.html",
+      "published": "2026-12-14T23:01",
+      "source": "Radio 90",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "51b639f146aa23fac1ad78584fa78e723c39e4a6",
+      "title": "Znęcał się nad rodzicami. Teraz grozi mu odsiadka",
+      "summary": "Przez pół roku miał znęcać się psychicznie nad rodzicami, wyzywać ich i grozić im śmiercią. 44-latek z Żor trafił do tymczasowego aresztu na trzy miesiące.",
+      "link": "https://www.radio90.pl/znecal-sie-nad-rodzicami-teraz-grozi-mu-odsiadka.html",
+      "published": "2026-12-14T14:15",
+      "source": "Radio 90",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "e19cde68108ea6a008d88be5875d108eba4e8748",
+      "title": "Jarmark świąteczny w Żorach. Będzie wigilia dla mieszkańców, przez miasto przejadą świąteczne samochody [PATRONAT]",
+      "summary": "Pokazy, animacje, warsztaty i alpaki, będzie też koło widokowe. Na rynku w Żorach w ten weekend (18-20.12) jarmark świąteczny. Będzie miasteczko służb mundurowych, czy parada świątecznych samochodów, które przejadą ulicami żorskich dzielnic.",
+      "link": "https://www.radio90.pl/jarmark-swiateczny-w-zorach-bedzie-wigilia-dla-mieszkancow-przez-miasto-przejada-swiateczne-samochody-patronat.html",
+      "published": "2026-12-14T13:50",
+      "source": "Radio 90",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "imgw-Sk20261214110620282",
+      "title": "IMGW: Opady marznące",
+      "summary": "Stopień 1. Obowiązuje do 2026-12-15 16:00. Prognozowane są opady śniegu i śniegu z deszczem szybko przechodzące w słabe opady marznącego deszczu lub mżawki marznącej powodujące gołoledź.",
+      "link": "https://danepubliczne.imgw.pl/api/data/warningsmeteo",
+      "published": "2026-12-14T12:06",
+      "source": "IMGW",
+      "category": "Ostrzeżenia",
+      "priority": "ALERT"
+    },
+    {
+      "id": "2aab6aad0665504748ecc867de6469165590c874",
+      "title": "Chcesz pracować jako psycholog w placówce oświatowej? Sprawdź, czego poza wiedzą wymaga ta rola",
+      "summary": "Dyplom magistra psychologii wydaje się najważniejszym warunkiem pracy na stanowisku psychologa w szkole czy przedszkolu. Dyrektor, który zatrudnia psychologa, sprawdza jednak także inne kwalifikacje. Codzienność placówki szybko pokazuje też, że rozmowa w gabinecie to tylko część zadań. Sprawdź…",
+      "link": "https://www.radio90.pl/chcesz-pracowac-jako-psycholog-w-placowce-oswiatowej-sprawdz-czego-poza-wiedza-wymaga-ta-rola.html",
+      "published": "2026-12-14T08:18",
+      "source": "Radio 90",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
     {
       "id": "a7603a720c89f93616e6926815700ce8ebbb3735",
       "title": "Świętomat w Radiu 90! Baw się z nami i Zakładami Mięsnymi Berger [KONKURS w Radiu 90]",
@@ -12,6 +102,16 @@
       "source": "Radio 90",
       "category": "Wiadomości",
       "priority": "NORMAL"
+    },
+    {
+      "id": "6a295a8bdbbdced6ada802751a3da52da86ebca3",
+      "title": "Ostrzeżenie przed marznącymi opadami - 15 grudnia 2026 r.",
+      "summary": "Biuro Prognoz Meteorologicznych Instytutu Meteorologii i Gospodarki Wodnej ostrzega, że jutro w Żorach mogą wystąpić opady marznącego deszczu.",
+      "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/ostrzezenie-przed-marznacymi-opadami-10-grudnia-2026-r-1",
+      "published": "2026-12-14T00:00",
+      "source": "zory.pl",
+      "category": "Ważne komunikaty",
+      "priority": "ALERT"
     },
     {
       "id": "2a487e949bc42702f11f5596587c0487e30690be",
@@ -24,13 +124,63 @@
       "priority": "ALERT"
     },
     {
-      "id": "f94b22679ed65e29cc6f3d733424ebc02d993e93",
-      "title": "Fundacja Donamed z nowatorskim wsparciem dla walczących z chorobą Parknsona",
-      "summary": "Indywidualne podejście do każdego pacjenta, holistyczne podejście i najnowocześniejsze metody rehabilitacji neurologicznej - to między innymi na tym opiera się pilotażowy program rehabilitacji dla osób z chorobą Parkinsona realizowany przez Fundację Donamed z Rybnika.",
-      "link": "https://www.radio90.pl/fundacja-donamed-z-nowatorskim-wsparciem-dla-walczacych-z-choroba-parknsona.html",
-      "published": "2026-12-13T23:20",
-      "source": "Radio 90",
-      "category": "Wiadomości",
+      "id": "a6a4031579ec4e958e4fe574f724bfaa1cae7772",
+      "title": "Ogłoszenie o drugim przetargu na sprzedaż nieruchomości przy ulicy Lotniskowej",
+      "summary": "Prezydent Miasta Żory ogłasza drugi nieograniczony przetarg ustny (licytację) na sprzedaż prawa własności nieruchomości stanowiącej własność Gminy Miejskiej Żory i położonej w Żorach przy ul. Lotniskowej.",
+      "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/ogloszenie-o-drugim-przetargu-na-sprzedaz-nieruchomosci-przy-ulicy-lotniskowej",
+      "published": "2026-12-14T00:00",
+      "source": "zory.pl",
+      "category": "Dla biznesu",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "f21acf1512abf49280b59b954fceca306c7a31f0",
+      "title": "Zwiększenie wykorzystania lokalnych zasobów energetycznych opartych o odnawialne źródła energii",
+      "summary": "W 2024 r. Gmina Miejska Żory pozyskała środki na dofinansowanie opracowania „Koncepcji Rozwoju dla Żorskiego Klastra Energii”. Dokument został sporządzony w ramach I Etapu naboru. Aktualnie został podpisany aneks nr 1 do obowiązującej Umowy o objęcie wsparciem bezzwrotnym w ramach Inwestycji…",
+      "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/zwiekszenie-wykorzystania-lokalnych-zasobow-energetycznych-opartych-o-odnawialne-zrodla-energii",
+      "published": "2026-12-14T00:00",
+      "source": "zory.pl",
+      "category": "Dla mieszkańca",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "a467c6bfe5fdcbd461eb8c341ebb0ed52c6130b8",
+      "title": "1,5 miliona dofinansowania dla Miasta Żory",
+      "summary": "Projekt Miasta Żory dotyczący zakupu nowego samochodu ratowniczo-gaśniczego oraz specjalistycznego sprzętu dla Ochotniczej Straży Pożarnej w Żorach został wybrany do dofinansowania w wysokości 1,5 miliona złotych w ramach programu Fundusze Europejskie dla Śląskiego 2021–2027.",
+      "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/15-miliona-dofinansowania-dla-miasta-zory",
+      "published": "2026-12-14T00:00",
+      "source": "zory.pl",
+      "category": "Dla mieszkańca",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "ee877eda597ab08cf370b24c712121227eaa2b10",
+      "title": "Zmiany rozkładu jazdy linii BKM od 21 grudnia 2026 r.",
+      "summary": "Informujemy, że w związku z wnioskami pasażerów, zaobserwowanym zwiększeniem liczby podróży na wybranych liniach oraz analizą czasów przejazdów pomiędzy poszczególnymi przystankami, w celu poprawy jakości oferty przewozowej, od dnia 21 grudnia 2026 r. (poniedziałek) nastąpi zmiana rozkładu jazdy…",
+      "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/zmiany-rozkladu-jazdy-linii-bkm-od-21-grudnia-2026-r",
+      "published": "2026-12-14T00:00",
+      "source": "zory.pl",
+      "category": "Dla mieszkańca",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "67bbba7d8e6b721b44517ef98c1c78c1e24aa617",
+      "title": "Nabór do Wydziału Inwestycji - poszukujemy osoby na stanowisko inspektora nadzoru inwestorskiego w branży elektrycznej",
+      "summary": "Prezydent Miasta Żory ogłasza nabór na wolne stanowisko urzędnicze w Wydziale Inwestycji – Zespole Inspektorów Nadzoru. Poszukujemy osoby na stanowisko inspektora nadzoru inwestorskiego w branży elektrycznej. Dokumenty aplikacyjne można składać do 23 grudnia 2026 r.",
+      "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/nabor-do-wydzialu-inwestycji-poszukujemy-osoby-na-stanowisko-inspektora-nadzoru-inwestorskiego-w-branzy-elektrycznej",
+      "published": "2026-12-14T00:00",
+      "source": "zory.pl",
+      "category": "Dla biznesu",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "67159c449fab466c29302d41bf1c86b5c039312c",
+      "title": "Miasto otrzyma środki na rozbudowę zaplecza sportowego przy ul. Minimalnej",
+      "summary": "Decyzją Ministra Sportu i Turystyki nasze miasto otrzyma finansową pomoc z Funduszu Rozwoju Kultury Fizycznej na zrealizowanie inwestycji polegającej na budowie zaplecza szatniowo-sanitarnego przy boisku do gry w baseballa i softballa.",
+      "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/miasto-otrzyma-srodki-na-rozbudowe-zaplecza-sportowego-przy-ul-minimalnej",
+      "published": "2026-12-14T00:00",
+      "source": "zory.pl",
+      "category": "Dla mieszkańca",
       "priority": "NORMAL"
     },
     {
@@ -61,16 +211,6 @@
       "published": "2026-12-13T17:00",
       "source": "Radio 90",
       "category": "Wiadomości",
-      "priority": "ALERT"
-    },
-    {
-      "id": "imgw-Sk20261213112412585",
-      "title": "IMGW: Oblodzenie",
-      "summary": "Stopień 1. Obowiązuje do 2026-12-14 10:00. Prognozuje się zamarzanie mokrej nawierzchni dróg i chodników po opadach deszczu i deszczu ze śniegiem powodujące ich oblodzenie. Temperatura minimalna około -3°C, temperatura minimalna przy gruncie około -4°C.",
-      "link": "https://danepubliczne.imgw.pl/api/data/warningsmeteo",
-      "published": "2026-12-13T12:24",
-      "source": "IMGW",
-      "category": "Ostrzeżenia",
       "priority": "ALERT"
     },
     {
@@ -229,16 +369,6 @@
       "summary": "Nowa organizacji ruchu na skrzyżowaniu al. Armii Krajowej z ul. Okrężną w Żorach.",
       "link": "https://www.radio90.pl/uwaga-kierowcy-zmiany-na-drogach-w-zorach.html",
       "published": "2026-12-10T08:30",
-      "source": "Radio 90",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "2c16dabea8cadca190c70ad651993b9cda3c3467",
-      "title": "Wigilijny Turniej Dzieci i Młodzieży w Tenisie Stołowym w Żorach. Wkrótce kolejna odsłona tej sportowej imprezy [PATRONAT]",
-      "summary": "Ruszyły zapisy do XXVII Wigilijnego Turnieju Dzieci i Młodzieży w Tenisie Stołowym w Żorach. Zawody odbędą się 20 grudnia i będą rozgrywane w dziesięciu kategoriach wiekowych.",
-      "link": "https://www.radio90.pl/wigilijny-turniej-dzieci-i-mlodziezy-w-tenisie-stolowym-w-zorach-wkrotce-kolejna-odslona-tej-sportowej-imprezy-patronat.html",
-      "published": "2026-12-10T07:45",
       "source": "Radio 90",
       "category": "Wiadomości",
       "priority": "NORMAL"
@@ -414,26 +544,6 @@
       "priority": "NORMAL"
     },
     {
-      "id": "5cbe3f072efd121a603c04a8ed4fdece476ffcc1",
-      "title": "MTS Trendy Top Żory pokonał Koszalin. Żorzanki nadal niepokonane",
-      "summary": "11 spotkań i 11 zwycięstw – to bilans tego sezonu piłkarek ręcznych MTS-u Top Trendy Żory. W minioną niedzielę (06.12) żorzanki we własnej hali wygrały 34:22 z drużyną Piłka Ręczna Koszalin.",
-      "link": "https://www.radio90.pl/mts-trendy-top-zory-pokonal-koszalin-zorzanki-nadal-niepokonane.html",
-      "published": "2026-12-07T12:00",
-      "source": "Radio 90",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "86d048eed2c4a2c4fda853ddca182e0041b1f208",
-      "title": "Gołoledź na Śląsku. Synoptycy ponownie ostrzegają przed marznącymi opadami",
-      "summary": "Przed marznącymi opadami ostrzegają kolejny raz synoptycy. Wydali ostrzeżenie pierwszego stopnia dotyczące całego województwa śląskiego. Obowiązuje ono już od wczoraj, a niebezpieczne zjawisko może utrzymywać się do godziny 15:00 dzisiaj.",
-      "link": "https://www.radio90.pl/gololedz-na-slasku-synoptycy-ponownie-ostrzegaja-przed-marznacymi-opadami.html",
-      "published": "2026-12-07T06:12",
-      "source": "Radio 90",
-      "category": "Wiadomości",
-      "priority": "ALERT"
-    },
-    {
       "id": "c05ca5a5df5ff264e17a6f389fb8235107d9ea49",
       "title": "Ostrzeżenie przed marznącymi opadami - 7-8 grudnia 2026 r.",
       "summary": "Biuro Prognoz Meteorologicznych Instytutu Meteorologii i Gospodarki Wodnej ostrzega, że dziś i jutro w Żorach mogą wystąpić marznące opady deszczu lub mżawki.",
@@ -514,16 +624,6 @@
       "priority": "ALERT"
     },
     {
-      "id": "f336c1a85934d336a9ef69a0586eb0b8290a5e8a",
-      "title": "Kuchnia Radia 90: korzenne ciasto marchewkowe z rodzynkami i orzechami",
-      "summary": "Wilgotne, puszyste i pachnące korzennymi przyprawami – takie jest ciasto marchewkowe z dodatkiem bakalii. To świetna propozycja na świąteczny stół, ale sprawdzi się również jako słodki dodatek do popołudniowej kawy. Przygotowanie nie jest skomplikowane, a efekt z pewnością przypadnie do gustu…",
-      "link": "https://www.radio90.pl/kuchnia-radia-90-korzenne-ciasto-marchewkowe-z-rodzynkami-i-orzechami.html",
-      "published": "2026-12-05T07:06",
-      "source": "Radio 90",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
       "id": "2647752742b354a541f6e522d6d94eb214633163",
       "title": "Ostrzeżenie przed marznącymi opadami - 5-6 grudnia 2026 r.",
       "summary": "Biuro Prognoz Meteorologicznych Instytutu Meteorologii i Gospodarki Wodnej ostrzega, że dziś i jutro w Żorach mogą wystąpić marznące opady deszczu.",
@@ -532,26 +632,6 @@
       "source": "zory.pl",
       "category": "Ważne komunikaty",
       "priority": "ALERT"
-    },
-    {
-      "id": "62bf825b85c98d11566b8f14848a05dbcd4018cf",
-      "title": "Przymierzasz śniegowce damskie? Sprawdź, jak ocenić jakość skóry i ocieplenia",
-      "summary": "Dwie pary śniegowców w przymierzalni potrafią wyglądać niemal tak samo: podobna wysokość cholewki, zbliżony kolor, futerko wystające znad cholewki. Różnice widać po kilku tygodniach w śniegu, soli i błocie pośniegowym. Jedna para trzyma kształt, a druga marszczy się, wpuszcza wilgoć i szybko traci…",
-      "link": "https://www.radio90.pl/przymierzasz-sniegowce-damskie-sprawdz-jak-ocenic-jakosc-skory-i-ocieplenia.html",
-      "published": "2026-12-04T23:01",
-      "source": "Radio 90",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "82a32219a8a66c2677e254c17725f4ad7c040a1b",
-      "title": "Żory: zaatakował dziadka kluczem nasadowym",
-      "summary": "Pijany 18-latek rzucił się na swojego dziadka z kluczem nasadowym w dłoni. Wczoraj po 1.30 w nocy policjanci interweniowali w jednym z mieszkań w dzielnicy Żor, Zachód.",
-      "link": "https://www.radio90.pl/zory-zaatakowal-dziadka-kluczem-nasadowym.html",
-      "published": "2026-12-04T17:45",
-      "source": "Radio 90",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
     },
     {
       "id": "b4389160a239839765e67e03d821575300717df5",
@@ -899,86 +979,6 @@
       "summary": "Informujemy, że na dzień 27 listopada br., na godz. 12.00 w Urzędzie Miasta przy ul. Rynek 9 zwołana została sesja Młodzieżowej Rady Miasta Żory.",
       "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/sesja-mlodziezowej-rady-miasta-zory-27112026-r",
       "published": "2026-11-20T00:00",
-      "source": "zory.pl",
-      "category": "Dla mieszkańca",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "a56d76a1367d63a68bdc262b9ca97144fb9ef06f",
-      "title": "Tydzień bezpłatnych przejazdów autobusami MZK! Od 24 do 30 listopada bez biletów",
-      "summary": "Od 24 do 30 listopada 2026 roku pasażerowie będą mogli bezpłatnie podróżować autobusami na liniach organizowanych przez Międzygminny Związek Komunikacyjny (MZK). Promocja obejmie wszystkich podróżnych, niezależnie od wieku i miejsca zamieszkania. Wyjątkiem będą linie obsługujące Gminę Pawłowice.",
-      "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/tydzien-bezplatnych-przejazdow-autobusami-mzk-od-24-do-30-listopada-bez-biletow",
-      "published": "2026-11-20T00:00",
-      "source": "zory.pl",
-      "category": "Dla mieszkańca",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "330a66131403a14955098466513cedc678504e71",
-      "title": "Żorscy specjaliści z zakresu pomocy społecznej dzielą się wiedzą",
-      "summary": "Pracownicy Miejskiego Ośrodka Pomocy Społecznej w Żorach nie ustają w staraniach, aby rozwijać swój warsztat zawodowy i podnosić kompetencje, a także dzielić się wiedzą z innymi. W ostatnim czasie wzięli udział w ogólnopolskiej konferencji, podczas której przedstawicielka żorskiej instytucji miała…",
-      "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/zorscy-specjalisci-z-zakresu-pomocy-spolecznej-dziela-sie-wiedza",
-      "published": "2026-11-20T00:00",
-      "source": "zory.pl",
-      "category": "Dla mieszkańca",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "bf2b7c0baf78df9a118e15cb7a2498b75d2accf2",
-      "title": "Ogłoszenie o rokowaniach dotyczących nieruchomości położonej w Żorach w rejonie ul. Wyzwolenia",
-      "summary": "Prezydent Miasta Żory ogłasza rokowania na sprzedaż prawa własności nieruchomości stanowiącej własność Gminy Miejskiej Żory i położonej w Żorach w rejonie ul. Wyzwolenia. Szczegóły poniżej.",
-      "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/ogloszenie-o-rokowaniach-dotyczacych-nieruchomosci-polozonej-w-zorach-w-rejonie-ul-wyzwolenia",
-      "published": "2026-11-20T00:00",
-      "source": "zory.pl",
-      "category": "Dla biznesu",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "09fa9d8ff5065331105bfcc700cdc36ecd651468",
-      "title": "Do końca listopada przyjmujemy wnioski o stypendia dla najlepszych sportowców!",
-      "summary": "Wielu doskonałych sportowców, odnoszących sukcesy na szczeblu krajowym i międzynarodowym, na co dzień mieszka i trenuje w Żorach. Chcąc wspierać ich w dążeniu na sportowe szczyty, miasto co roku przyznaje najlepszym z nich stypendia sportowe. Wnioski o stypendium na 2027 rok można składać do 30…",
-      "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/do-konca-listopada-przyjmujemy-wnioski-o-stypendia-dla-najlepszych-sportowcow",
-      "published": "2026-11-19T00:00",
-      "source": "zory.pl",
-      "category": "Dla mieszkańca",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "118d3eddf48077cd1aa367663416f76509ea2226",
-      "title": "Sesja Rady Miasta Żory – 26 listopada 2026 r.",
-      "summary": "Informujemy o kolejnym posiedzeniu Rady Miasta Żory, które odbędzie w czwartek, 26 listopada. Początek obrad zaplanowano na godz. 14:00 w sali narad Urzędu Miasta Żory przy Rynku 9.",
-      "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/sesja-rady-miasta-zory-26-listopada-2026-r",
-      "published": "2026-11-19T00:00",
-      "source": "zory.pl",
-      "category": "Ważne komunikaty",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "39ff5439bca315f5111522feacc34d12c8c0209d",
-      "title": "Nabór na wolne stanowisko urzędnicze - poszukujemy podinspektora do Wydziału Urzędu Stanu Cywilnego i Spraw Obywatelskich",
-      "summary": "Prezydent Miasta Żory ogłasza nabór na wolne stanowisko urzędnicze w Wydziale Urzędu Stanu Cywilnego i Spraw Obywatelskich – Referacie Spraw Obywatelskich. Poszukujemy osoby na stanowisko podinspektora. Dokumenty aplikacyjne można składać do 30 listopada br.",
-      "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/nabor-na-wolne-stanowisko-urzednicze-poszukujemy-podinspektora-do-wydzialu-urzedu-stanu-cywilnego-i-spraw-obywatelskich",
-      "published": "2026-11-19T00:00",
-      "source": "zory.pl",
-      "category": "Dla mieszkańca",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "a78583bc1459050ed2957b05d86e3bfc4b17cd97",
-      "title": "Międzynarodowy Dzień Przeciwdziałania Przemocy wobec Dzieci",
-      "summary": "Miasto Żory włączyło się w ogólnopolską kampanię „Dzieciństwo bez Przemocy 2026″ organizowaną przez Fundację Dajemy Dzieciom Siłę, która stanowi coroczne wyzwanie mobilizujące całe społeczeństwo do zapobiegania krzywdzeniu dzieci.",
-      "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/miedzynarodowy-dzien-przeciwdzialania-przemocy-wobec-dzieci-1",
-      "published": "2026-11-19T00:00",
-      "source": "zory.pl",
-      "category": "Dla mieszkańca",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "40798576a85335b7726169660a07ee9323aba4d4",
-      "title": "Nabór wniosków o dofinansowanie ze środków PFRON na 2027 rok",
-      "summary": "Miejski Ośrodek Pomocy Społecznej w Żorach informuje, że w roku 2027 r. wnioski o dofinansowanie zadań finansowanych ze środków Państwowego Funduszu Rehabilitacji Osób Niepełnosprawnych (PFRON) będą przyjmowane od 4 stycznia 2027 roku.",
-      "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/nabor-wnioskow-o-dofinansowanie-ze-srodkow-pfron-na-2027-rok",
-      "published": "2026-11-19T00:00",
       "source": "zory.pl",
       "category": "Dla mieszkańca",
       "priority": "NORMAL"

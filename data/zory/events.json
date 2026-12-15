@@ -1,12 +1,23 @@
 {
-  "generated_at": "2026-12-14T07:48:15",
+  "generated_at": "2026-12-15T10:01:31",
   "sources": [
     "biletyna.pl",
     "zory.pl"
   ],
-  "count": 6,
+  "count": 9,
   "failures": [],
   "events": [
+    {
+      "id": "zory-grudzien-pelen-atrakcji-w-zorskiej-bibliotece-wars",
+      "title": "Grudzień pełen atrakcji w żorskiej bibliotece – warsztaty, wystawa i spotkanie literackie",
+      "category": "Wystawa",
+      "start": "2026-12-01T09:00",
+      "end": "2026-12-31T18:00",
+      "venue": "Żory",
+      "description": "Miejska Biblioteka Publiczna w Żorach zaprasza mieszkańców do wspólnego spędzania czasu w przedświątecznej atmosferze. Wśród grudniowych propozycji znalazły się kreatywne warsztaty dla dzieci i dorosłych, wystawa malarstwa, spotkanie literackie, rodzinny seans filmowy oraz gra terenowa.",
+      "sourceName": "zory.pl",
+      "sourceUrl": "https://www.zory.pl/czas-wolny/kalendarz-wydarzen/wydarzenie/grudzien-pelen-atrakcji-w-zorskiej-bibliotece-warsztaty-wystawa-i-spotkanie-literackie-1"
+    },
     {
       "id": "zory-grudzien-pelen-kulturalnych-i-swiatecznych-atrakcj",
       "title": "Grudzień pełen kulturalnych i świątecznych atrakcji w Żorach",
@@ -17,6 +28,28 @@
       "description": "Koncerty, spektakle, warsztaty rodzinne, wystawy, spotkania oraz seanse filmowe – tak zapowiada się grudzień w Miejskim Ośrodku Kultury w Żorach. W bogatym programie wydarzeń nie zabraknie propozycji dla najmłodszych, miłośników muzyki, kina i teatru, a także okazji do wspólnego spędzania czasu w świątecznej atmosferze.",
       "sourceName": "zory.pl",
       "sourceUrl": "https://www.zory.pl/czas-wolny/kalendarz-wydarzen/wydarzenie/grudzien-pelen-kulturalnych-i-swiatecznych-atrakcji-w-zorach-1"
+    },
+    {
+      "id": "zory-grudzien-na-sportowo-z-mosir-zory-1",
+      "title": "Grudzień na sportowo z MOSiR Żory!",
+      "category": "Sport",
+      "start": "2026-12-08T10:00",
+      "end": "2026-12-20T20:00",
+      "venue": "MOSiR Żory",
+      "description": "Mikołajkowa rywalizacja przedszkolaków oraz turnieje tenisa stołowego – to wydarzenia, które na grudzień przygotował Miejski Ośrodek Sportu i Rekreacji w Żorach. Nie zabraknie sportowych emocji, dobrej zabawy i świątecznej atmosfery.",
+      "sourceName": "zory.pl",
+      "sourceUrl": "https://www.zory.pl/czas-wolny/kalendarz-wydarzen/wydarzenie/grudzien-na-sportowo-z-mosir-zory-1"
+    },
+    {
+      "id": "zory-przed-nami-jarmark-swiateczny-bedzie-sie-dzialo-1",
+      "title": "Jarmark Świąteczny na żorskim Rynku!",
+      "category": "Festiwal",
+      "start": "2026-12-18T16:00",
+      "end": "2026-12-20T20:00",
+      "venue": "Rynek w Żorach",
+      "description": "Mnóstwo atrakcji czeka na nas w weekend poprzedzający Boże Narodzenie. Jak co roku zaprosimy mieszkańców do wspólnego kolędowania na żorskim Rynku, gdzie odbywać się będą występy artystyczne i zorganizowany zostanie świąteczny poczęstunek.",
+      "sourceName": "zory.pl",
+      "sourceUrl": "https://www.zory.pl/czas-wolny/kalendarz-wydarzen/wydarzenie/przed-nami-jarmark-swiateczny-bedzie-sie-dzialo-1"
     },
     {
       "id": "bilnya-sylwester-2026-pojebajka-202612311800",
