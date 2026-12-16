@@ -1,15 +1,23 @@
 {
-  "generated_at": "2026-12-15T10:02:54",
+  "generated_at": "2026-12-16T05:55:35",
   "title": "Kurier Żorski",
   "failures": [],
   "issues": [
     {
+      "id": "2026-08",
+      "number": 8,
+      "year": 2026,
+      "label": "Nr 8, grudzień 2026",
+      "pdfUrl": "https://www.zory.pl/fileadmin/user-files/czas-wolny/kurier-zorski/2026/8-2026/kz082026m.pdf",
+      "coverUrl": "https://www.zory.pl/fileadmin/_processed_/5/c/csm_kz082026m_466ae6b7a0.png"
+    },
+    {
       "id": "2026-07",
       "number": 7,
       "year": 2026,
-      "label": "Nr 7, październik 2026",
+      "label": "Nr 7, listopad 2026",
       "pdfUrl": "https://www.zory.pl/fileadmin/user-files/czas-wolny/kurier-zorski/2026/7-2026/kz072026.pdf",
-      "coverUrl": "https://www.zory.pl/fileadmin/_processed_/e/b/csm_kz072026_07b3aa420d.png"
+      "coverUrl": "https://www.zory.pl/fileadmin/_processed_/e/b/csm_kz072026_ed28c208c5.png"
     },
     {
       "id": "2026-06",
