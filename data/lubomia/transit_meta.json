@@ -1,18 +1,26 @@
 {
-  "generated_at": "2026-12-16T05:55:51",
+  "generated_at": "2026-12-16T17:18:03",
   "gtfs_url": "https://raw.githubusercontent.com/esm0x/miasto-engine/main/data/lubomia/gtfs.zip",
   "attachment_id": null,
   "valid_from": "2026-12-01",
   "valid_to": "2027-04-30",
-  "stop_count": 93,
-  "route_count": 5,
-  "sha256": "074f977c749195ee754085e45e18127240f5d96fc2886c38eed44ace0fbb64a9",
+  "stop_count": 97,
+  "route_count": 8,
+  "sha256": "83b5a4c25b9350af431659496e544f64b590c03756b8a42bad9e0e165a1a73a2",
   "editions": [
+    "030_20270101",
     "031_20260301",
     "040_20260412",
     "041_20260412",
+    "041_20270101",
     "042_20260301",
+    "042_20270101",
     "044_20260301"
   ],
-  "failures": []
+  "failures": [
+    {
+      "source": "linia 44",
+      "error": "przekroczył 480 s"
+    }
+  ]
 }
