@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T00:00:38",
+  "generated_at": "2026-12-17T05:46:32",
   "count": 100,
   "failures": [],
   "items": [
@@ -664,16 +664,6 @@
       "priority": "NORMAL"
     },
     {
-      "id": "9b078a8e4e8c71b91170771ac8ba459c0b82798e",
-      "title": "Ostrzeżenie przed opadami marznącego deszczu - 3-4 grudnia 2026 r.",
-      "summary": "Biuro Prognoz Meteorologicznych Instytutu Meteorologii i Gospodarki Wodnej ostrzega, że w dniu dzisiejszym i jutrzejszym mogą wystąpić słabe opady marznącego deszczu powodujące gołoledź.",
-      "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/ostrzezenie-przed-opadami-marznacego-deszczu-3-4-grudnia-2026-r",
-      "published": "2026-12-03T00:00",
-      "source": "zory.pl",
-      "category": "Ważne komunikaty",
-      "priority": "ALERT"
-    },
-    {
       "id": "2ef4e1dc4a182a2433f769100783a6f149e5d640",
       "title": "Zebranie mieszkańców Dzielnicy Śródmieście",
       "summary": "W dniu 10.12.2026 r. na godzinę 17.00 w Szkole Podstawowej Nr 3 (budynek nr 2) odbędzie się odroczone zebranie mieszkańców Dzielnicy Śródmieście.",
@@ -989,6 +979,16 @@
       "summary": "Każda gmina w Polsce jest zobowiązana do osiągania określonych przepisami prawa poziomów przygotowania do ponownego użycia i recyklingu odpadów komunalnych. Wymagania te z roku na rok rosną, co oznacza, że coraz większa część wytwarzanych przez nas odpadów powinna trafiać do ponownego wykorzystania…",
       "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/segregujmy-wiecej-wyrzucajmy-mniej-razem-poprawmy-poziom-recyklingu-w-zorach",
       "published": "2026-11-09T00:00",
+      "source": "zory.pl",
+      "category": "Gospodarka odpadami",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "b603a7fa4741861aa43d00edb68e5610d8d55060",
+      "title": "Jesienna zbiórka liści w Żorach. Sprawdź zasady odbioru!",
+      "summary": "W listopadzie i grudniu mieszkańcy Żor będą mogli skorzystać z dodatkowej zbiórki liści z terenu nieruchomości zamieszkałych. Odbiór odbędzie się dwukrotnie, zgodnie z harmonogramem obowiązującym w danym rejonie miasta. Przypominamy, jak prawidłowo przygotować liście do odbioru.",
+      "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/jesienna-zbiorka-lisci-w-zorach-sprawdz-zasady-odbioru",
+      "published": "2026-11-05T00:00",
       "source": "zory.pl",
       "category": "Gospodarka odpadami",
       "priority": "NORMAL"
