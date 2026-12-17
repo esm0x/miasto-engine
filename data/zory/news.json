@@ -1,8 +1,38 @@
 {
-  "generated_at": "2026-12-17T12:57:06",
+  "generated_at": "2026-12-17T22:01:15",
   "count": 100,
   "failures": [],
   "items": [
+    {
+      "id": "655d30448eb9a061dd2a8dc4a51cb4b4b6db218f",
+      "title": "Kara UOKiK dla lokalnego przedsiębiorcy. 18 mln złotych kary za podział rynku i zmowę przetargową",
+      "summary": "18 mln złotych kary dla Przedsiębiorstwa Transportowego Kłosok z Żor za podział rynku i zmowę przetargową.",
+      "link": "https://www.radio90.pl/kara-uokik-dla-lokalnego-przedsiebiorcy-18-mln-zlotych-kary-za-podzial-rynku-i-zmowe-przetargowa.html",
+      "published": "2026-12-17T15:20",
+      "source": "Radio 90",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "b4f58dd0534af1b83fa6627616f3b19351174ba8",
+      "title": "Ruszyły próbne matury. Dziś na polskim nie było źle, jutro czas na matematykę",
+      "summary": "Cztery godziny dzisiaj, trzy jutro. Rozpoczęły się próbne matury. Tradycyjnie rozpoczął je pisemny egzamin z języka polskiego.",
+      "link": "https://www.radio90.pl/ruszyly-probne-matury-dzis-na-polskim-nie-bylo-zle-jutro-czas-na-matematyke.html",
+      "published": "2026-12-17T13:35",
+      "source": "Radio 90",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "63784d6a65268ca0c7494112cca70caa076dc06c",
+      "title": "Zmiany w podatkach na przyszły rok: PIT, ryczałt, wybór formy opodatkowania. Doradca podatkowy wyjaśnia szczegóły",
+      "summary": "Nie samymi świętami żyje człowiek, kontynuujemy temat zmian w podatkach, jakie szykują się nam po nowym roku. Co właściwie wchodzi w życie? Posłuchajcie doradcy podatkowego Dariusza Graczyka.",
+      "link": "https://www.radio90.pl/zmiany-w-podatkach-na-przyszly-rok-pit-ryczalt-wybor-formy-opodatkowania-doradca-podatkowy-wyjasnia-szczegoly.html",
+      "published": "2026-12-17T13:00",
+      "source": "Radio 90",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
     {
       "id": "2c89b3a17ca03f37dd07ab4f621b994dc4f9854c",
       "title": "Dziś referendum strajkowe w kopalniach PGG [AKTUALIZACJA]",
@@ -11,6 +41,16 @@
       "published": "2026-12-17T09:30",
       "source": "Radio 90",
       "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "1ce1bf423721f17254f7c1427a1b1a4a08111c53",
+      "title": "Rada Miasta Żory uchwaliła budżet miasta na 2027 rok",
+      "summary": "17 grudnia 2026 roku Rada Miasta Żory uchwaliła budżet, jaki realizowany będzie w mieście w 2027 roku. Podjęta została również uchwała o Wieloletniej Prognozie Finansowej Miasta Żory na lata 2027–2047.",
+      "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/rada-miasta-zory-uchwalila-budzet-miasta-na-2027-rok",
+      "published": "2026-12-17T00:00",
+      "source": "zory.pl",
+      "category": "Ważne komunikaty",
       "priority": "NORMAL"
     },
     {
@@ -404,16 +444,6 @@
       "priority": "NORMAL"
     },
     {
-      "id": "539ecd71c4126e89adc3f90f6913483ab3bc07c3",
-      "title": "Rynek w Żorach: podczas jego rewitalizacji natknięto się na ślady sprzed setek lat! Co odkryli archeolodzy? [ZDJĘCIA]",
-      "summary": "W którym miejscu żorskiego rynku znajdowała się figura św. Jana Nepomucena, gdy pojawiła się tam pierwszy raz? Bardzo możliwe, że na to pytanie uda się poznać odpowiedź. Wszystko za sprawą prowadzonych tam prac rewitalizacyjnych. W ich trakcie, biorący w nich udział archeolodzy natknęli się na…",
-      "link": "https://www.radio90.pl/rynek-w-zorach-podczas-jego-rewitalizacji-natknieto-sie-na-slady-sprzed-setek-lat-co-odkryli-archeolodzy-zdjecia.html",
-      "published": "2026-12-11T10:25",
-      "source": "Radio 90",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
       "id": "7f37f29b7780015fc99bacd74c1aa7eaae7de9ba",
       "title": "Ostrzeżenie przed oblodzeniem - 11-12 grudnia 2026 r.",
       "summary": "Biuro Prognoz Meteorologicznych Instytutu Meteorologii i Gospodarki Wodnej ostrzega, że dziś i jutro może wystąpić na terenie miasta oblodzenie.",
@@ -461,26 +491,6 @@
       "published": "2026-12-11T00:00",
       "source": "zory.pl",
       "category": "Dla mieszkańca",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "4aee5b42983eb29972a08c0bb7cfe20a2ac86c18",
-      "title": "Zmiany w podatkach na przyszły rok. Doradca podatkowy wyjaśnia szczegóły",
-      "summary": "Nie samymi świętami żyje człowiek, schodzimy na ziemię i rozmawiamy o zmianach w podatkach, jakie przed nami w Nowym Roku. Co właściwie wchodzi w życie? Posłuchajcie doradcy podatkowego Dariusza Graczyka.",
-      "link": "https://www.radio90.pl/zmiany-w-podatkach-na-przyszly-rok-doradca-podatkowy-wyjasnia-szczegoly.html",
-      "published": "2026-12-10T13:00",
-      "source": "Radio 90",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "2751dbf0b40c44f0c291001d6b4aaaaa3b4c5c40",
-      "title": "Fontanna w Żorach została zniszczona podczas odśnieżania. Na razie nie wiadomo, jaka jest skala zniszczeń",
-      "summary": "Dopiero na wiosnę poznamy skalę zniszczeń i koszty naprawy fontanny na rynku w Żorach. Ta została uszkodzona podczas odśnieżania przez pług. Dlaczego trzeba czekać kilka miesięcy, aby stało się jasne, jakie są uszkodzenia fontanny i ile będzie kosztować jej zreperowanie?",
-      "link": "https://www.radio90.pl/fontanna-w-zorach-zostala-zniszczona-podczas-odsniezania-na-razie-nie-wiadomo-jaka-jest-skala-zniszczen.html",
-      "published": "2026-12-10T12:10",
-      "source": "Radio 90",
-      "category": "Wiadomości",
       "priority": "NORMAL"
     },
     {
@@ -968,16 +978,6 @@
       "title": "Stowarzyszenie Przyjaciół Rogoźnej zaprasza na wyjątkowy spektakl teatralny",
       "summary": "Przed nami niezwykłe wydarzenie - spektakl teatralny pt. \"Wilijo\" w wykonaniu młodszych i starszych aktorów z Rogoźnej.",
       "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/stowarzyszenie-przyjaciol-rogoznej-zaprasza-na-wyjatkowy-spektakl-teatralny",
-      "published": "2026-11-20T00:00",
-      "source": "zory.pl",
-      "category": "Dla mieszkańca",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "b24ec1656375d67c9ff95e782aa491c3b273ff23",
-      "title": "Sesja Młodzieżowej Rady Miasta Żory - 27.11.2026 r.",
-      "summary": "Informujemy, że na dzień 27 listopada br., na godz. 12.00 w Urzędzie Miasta przy ul. Rynek 9 zwołana została sesja Młodzieżowej Rady Miasta Żory.",
-      "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/sesja-mlodziezowej-rady-miasta-zory-27112026-r",
       "published": "2026-11-20T00:00",
       "source": "zory.pl",
       "category": "Dla mieszkańca",
