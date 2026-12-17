@@ -1,8 +1,28 @@
 {
-  "generated_at": "2026-12-16T17:08:46",
+  "generated_at": "2026-12-17T00:00:38",
   "count": 100,
   "failures": [],
   "items": [
+    {
+      "id": "a32e5a8d4a0bee89ffefa260e4e33d7e5e9e4107",
+      "title": "Ubezpieczenie OC i AC na Śląsku – na co zwrócić uwagę?",
+      "summary": "Codzienne dojazdy do pracy między Rybnikiem, Żorami a Jastrzębiem-Zdrojem wystawiają Twój samochód na ciągłe próby. Gęsty ruch na trasach łączących Wodzisław Śląski i Racibórz zwiększa ryzyko drobnej stłuczki lub parkingowej obcierki. Jednocześnie rosnące koszty utrzymania auta oraz drożejące…",
+      "link": "https://www.radio90.pl/ubezpieczenie-oc-i-ac-na-slasku-na-co-zwrocic-uwage.html",
+      "published": "2026-12-16T23:06",
+      "source": "Radio 90",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "c39f3a30d70209ad365dff6c04dba133f32b9b0e",
+      "title": "Odgrażał się bliskim, że ich zabije. Babci ukradł biżuterię. Policjanci z Żor zatrzymali 36-letniego mężczyznę",
+      "summary": "Groził bliskim śmiercią, mówił, że podpali dom, okradł własną babcie. 36-letni mieszkaniec Żor najbliższe trzy miesiące spędzi w areszcie.",
+      "link": "https://www.radio90.pl/odgrazal-sie-bliskim-ze-ich-zabije-babci-ukradl-bizuterie-policjanci-z-zor-zatrzymali-36-letniego-mezczyzne.html",
+      "published": "2026-12-16T19:15",
+      "source": "Radio 90",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
     {
       "id": "137c2f5ea02c3d0edd68ae32fab20ad2a991ee4a",
       "title": "Bezrobocie? Największe w powiecie żywieckim i rybnickim, najmniejsze w Rybniku",
@@ -444,16 +464,6 @@
       "priority": "NORMAL"
     },
     {
-      "id": "88b037d180891f0c3ad22d2f9a664bb429065f21",
-      "title": "Uwaga kierowcy! Zmiany na drogach w Żorach",
-      "summary": "Nowa organizacji ruchu na skrzyżowaniu al. Armii Krajowej z ul. Okrężną w Żorach.",
-      "link": "https://www.radio90.pl/uwaga-kierowcy-zmiany-na-drogach-w-zorach.html",
-      "published": "2026-12-10T08:30",
-      "source": "Radio 90",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
       "id": "b17d35ddca7ca60e2033f7934da5abfd2c8109cc",
       "title": "Wyjątkowe odkrycia archeologiczne na żorskim Rynku!",
       "summary": "Trwająca rewitalizacja żorskiego Rynku stała się okazją do niezwykłej podróży w przeszłość. Pod jego nawierzchnią archeolodzy odkryli ślady sięgające najprawdopodobniej początków istnienia naszego miasta – pierwszej połowy XIV, a być może nawet schyłku XIII wieku. Średniowieczne artefakty…",
@@ -461,16 +471,6 @@
       "published": "2026-12-10T00:00",
       "source": "zory.pl",
       "category": "Dla mieszkańca",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "f0338b72105c8bb900b408f3f728cbf7c5f79305",
-      "title": "Kradzież w Żorach. 27-latek w galerii handlowej połasił się na ubrania z… manekinami. Teraz grozi mu więzienie",
-      "summary": "Niecodzienny łup z galerii handlowej w Żorach. 27-latek postanowił najwyraźniej odświeżyć garderobę, zabierając ze sklepu nie tylko ubrania, ale i manekiny, na których były prezentowane.",
-      "link": "https://www.radio90.pl/kradziez-w-zorach-27-latek-w-galerii-handlowej-polasil-sie-na-ubrania-z-manekinami-teraz-grozi-mu-wiezienie.html",
-      "published": "2026-12-09T19:00",
-      "source": "Radio 90",
-      "category": "Wiadomości",
       "priority": "NORMAL"
     },
     {
