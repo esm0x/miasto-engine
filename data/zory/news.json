@@ -1,14 +1,64 @@
 {
-  "generated_at": "2026-12-17T05:46:32",
+  "generated_at": "2026-12-17T12:57:06",
   "count": 100,
   "failures": [],
   "items": [
+    {
+      "id": "2c89b3a17ca03f37dd07ab4f621b994dc4f9854c",
+      "title": "Dziś referendum strajkowe w kopalniach PGG [AKTUALIZACJA]",
+      "summary": "Podwyżka albo strajk. W kopalniach Polskiej Grupy Górniczej dziś (17.12.) referendum strajkowe, po tym jak dotychczasowe rozmowy nie przyniosły skutku.",
+      "link": "https://www.radio90.pl/dzis-referendum-strajkowe-w-kopalniach-pgg.html",
+      "published": "2026-12-17T09:30",
+      "source": "Radio 90",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "025f06c5f8c759242fbd783d94992fcc642bcc19",
+      "title": "Magia Świąt, dziecięce marzenia i wielkie serca - za nami wyjątkowe, pełne wzruszeń spotkanie!",
+      "summary": "Świąteczna atmosfera, piękne jasełka, wizyta Mikołaja i prezenty, które spełniły dziecięce marzenia – tak wyglądało bożonarodzeniowe spotkanie z wychowankami pieczy zastępczej, zorganizowane przez Miejski Ośrodek Pomocy Społecznej w Żorach.",
+      "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/magia-swiat-dzieciece-marzenia-i-wielkie-serca-za-nami-wyjatkowe-pelne-wzruszen-spotkanie",
+      "published": "2026-12-17T00:00",
+      "source": "zory.pl",
+      "category": "Dla mieszkańca",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "00334872d0ae3efe6c9abe46a230c5726688fde8",
+      "title": "Fundacja Donamed z nowatorskim wsparciem dla walczących z chorobą Parkinsona",
+      "summary": "Indywidualne podejście do każdego pacjenta, holistyczne podejście i najnowocześniejsze metody rehabilitacji neurologicznej - to między innymi na tym opiera się pilotażowy program rehabilitacji dla osób z chorobą Parkinsona realizowany przez Fundację Donamed z Rybnika.",
+      "link": "https://www.radio90.pl/fundacja-donamed-z-nowatorskim-wsparciem-dla-walczacych-z-choroba-parkinsona.html",
+      "published": "2026-12-16T23:20",
+      "source": "Radio 90",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
     {
       "id": "a32e5a8d4a0bee89ffefa260e4e33d7e5e9e4107",
       "title": "Ubezpieczenie OC i AC na Śląsku – na co zwrócić uwagę?",
       "summary": "Codzienne dojazdy do pracy między Rybnikiem, Żorami a Jastrzębiem-Zdrojem wystawiają Twój samochód na ciągłe próby. Gęsty ruch na trasach łączących Wodzisław Śląski i Racibórz zwiększa ryzyko drobnej stłuczki lub parkingowej obcierki. Jednocześnie rosnące koszty utrzymania auta oraz drożejące…",
       "link": "https://www.radio90.pl/ubezpieczenie-oc-i-ac-na-slasku-na-co-zwrocic-uwage.html",
       "published": "2026-12-16T23:06",
+      "source": "Radio 90",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "aa3f27cc665ac248a8954d28b3e61b7900abc36d",
+      "title": "Bowling, zajęcia w ogrodzie, aktywizacja zawodowa, czyli program “Rehabilitacja 25 plus”",
+      "summary": "Ponownie po prawie dwóch miesiącach zaglądamy do Zespołu Placówek Szkolno - Wychowawczo - Rewalidacyjnego, gdzie jest realizowany na wniosek Powiatu Wodzisławskiego program “Rehabilitacja 25 plus”.",
+      "link": "https://www.radio90.pl/bowling-zajecia-w-ogrodzie-aktywizacja-zawodowa-czyli-program-rehabilitacja-25-plus.html",
+      "published": "2026-12-16T23:01",
+      "source": "Radio 90",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "7b5469c99d088e18482d0172e9b201c6b2895211",
+      "title": "Jakie kolory do sypialni według feng shui pasują do małego pokoju?",
+      "summary": "Do małej sypialni urządzanej według feng shui wybierz jasne, neutralne kolory: biel, beże, kremy i szarości, które wyciszają i optycznie powiększają wnętrze. Spokojną bazę tworzą barwy żywiołów ziemi i metalu, a mocne kolory warto zostawić na drobne dodatki. Ten wybór przyda się każdemu, kto…",
+      "link": "https://www.radio90.pl/jakie-kolory-do-sypialni-wedlug-feng-shui-pasuja-do-malego-pokoju.html",
+      "published": "2026-12-16T23:01",
       "source": "Radio 90",
       "category": "Wiadomości",
       "priority": "NORMAL"
@@ -64,13 +114,13 @@
       "priority": "NORMAL"
     },
     {
-      "id": "00334872d0ae3efe6c9abe46a230c5726688fde8",
-      "title": "Fundacja Donamed z nowatorskim wsparciem dla walczących z chorobą Parkinsona",
-      "summary": "Indywidualne podejście do każdego pacjenta, holistyczne podejście i najnowocześniejsze metody rehabilitacji neurologicznej - to między innymi na tym opiera się pilotażowy program rehabilitacji dla osób z chorobą Parkinsona realizowany przez Fundację Donamed z Rybnika.",
-      "link": "https://www.radio90.pl/fundacja-donamed-z-nowatorskim-wsparciem-dla-walczacych-z-choroba-parkinsona.html",
-      "published": "2026-12-15T23:20",
-      "source": "Radio 90",
-      "category": "Wiadomości",
+      "id": "753cb20af30e16e91f0975208c6bb2e65605dcf7",
+      "title": "Wspólnie na rzecz mieszkańców Żor – o koordynacji opieki długoterminowej",
+      "summary": "W Miejskiej Bibliotece Publicznej w Żorach im. Ottona Sterna odbyło się 16 grudnia spotkanie przedstawicieli podmiotów ochrony zdrowia oraz systemu zabezpieczenia społecznego, jakie działają na terenie naszego miasta.",
+      "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/wspolnie-na-rzecz-mieszkancow-zor-o-koordynacji-opieki-dlugoterminowej",
+      "published": "2026-12-16T00:00",
+      "source": "zory.pl",
+      "category": "Dla mieszkańca",
       "priority": "NORMAL"
     },
     {
@@ -89,16 +139,6 @@
       "summary": "Rodzinny wyjazd na narty do Austrii to doskonały pomysł na zimowy wypoczynek, aktywność na świeżym powietrzu i wspólne przeżywanie nowych przygód. Alpejskie kurorty przyciągają rozbudowaną infrastrukturą, różnorodnymi trasami oraz atrakcjami przygotowanymi z myślą o osobach w każdym wieku. Wybór…",
       "link": "https://www.radio90.pl/jak-wybrac-wyjazd-na-narty-w-austrii-odpowiadajacy-potrzebom-calej-rodziny.html",
       "published": "2026-12-15T23:03",
-      "source": "Radio 90",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "aa3f27cc665ac248a8954d28b3e61b7900abc36d",
-      "title": "Bowling, zajęcia w ogrodzie, aktywizacja zawodowa, czyli program “Rehabilitacja 25 plus”",
-      "summary": "Ponownie po prawie dwóch miesiącach zaglądamy do Zespołu Placówek Szkolno - Wychowawczo - Rewalidacyjnego, gdzie jest realizowany na wniosek Powiatu Wodzisławskiego program “Rehabilitacja 25 plus”.",
-      "link": "https://www.radio90.pl/bowling-zajecia-w-ogrodzie-aktywizacja-zawodowa-czyli-program-rehabilitacja-25-plus.html",
-      "published": "2026-12-15T23:01",
       "source": "Radio 90",
       "category": "Wiadomości",
       "priority": "NORMAL"
@@ -439,26 +479,6 @@
       "summary": "Dopiero na wiosnę poznamy skalę zniszczeń i koszty naprawy fontanny na rynku w Żorach. Ta została uszkodzona podczas odśnieżania przez pług. Dlaczego trzeba czekać kilka miesięcy, aby stało się jasne, jakie są uszkodzenia fontanny i ile będzie kosztować jej zreperowanie?",
       "link": "https://www.radio90.pl/fontanna-w-zorach-zostala-zniszczona-podczas-odsniezania-na-razie-nie-wiadomo-jaka-jest-skala-zniszczen.html",
       "published": "2026-12-10T12:10",
-      "source": "Radio 90",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "5f222f3def95e07585a57de488c9b4b0ef4e32ba",
-      "title": "Dzianinowy szyk w męskim wydaniu – jak zestawiać rozpinany kardigan męski z koszulą?",
-      "summary": "Męska moda od kilku sezonów wyraźnie zwraca się ku swobodnej elegancji, w której komfort noszenia idzie w parze z nienagannym wyglądem. Rozpinany sweter przestał kojarzyć się wyłącznie z domowym zaciszem czy akademickim stylem retro, zyskując status pełnoprawnego elementu miejskiej garderoby…",
-      "link": "https://www.radio90.pl/dzianinowy-szyk-w-meskim-wydaniu-jak-zestawiac-rozpinany-kardigan-meski-z-koszula.html",
-      "published": "2026-12-10T09:05",
-      "source": "Radio 90",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "4a754b634b3078f8c7e029df486cd88c0046d522",
-      "title": "Mamy najnowszy raport z dróg śląskiej drogówki",
-      "summary": "163 zdarzenia na trasach województwa śląskiego, trzy osoby zostały ranne. To jest codzienny raport z minionej doby na śląskich trasach.",
-      "link": "https://www.radio90.pl/mamy-najnowszy-raport-z-drog-slaskiej-drogowki.html",
-      "published": "2026-12-10T09:01",
       "source": "Radio 90",
       "category": "Wiadomości",
       "priority": "NORMAL"
@@ -972,26 +992,6 @@
       "source": "IMGW",
       "category": "Ostrzeżenia",
       "priority": "ALERT"
-    },
-    {
-      "id": "9b4d0e8c5e13daf3ef43174efdf071e49fa41b68",
-      "title": "Segregujmy więcej, wyrzucajmy mniej! Razem poprawmy poziom recyklingu w Żorach",
-      "summary": "Każda gmina w Polsce jest zobowiązana do osiągania określonych przepisami prawa poziomów przygotowania do ponownego użycia i recyklingu odpadów komunalnych. Wymagania te z roku na rok rosną, co oznacza, że coraz większa część wytwarzanych przez nas odpadów powinna trafiać do ponownego wykorzystania…",
-      "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/segregujmy-wiecej-wyrzucajmy-mniej-razem-poprawmy-poziom-recyklingu-w-zorach",
-      "published": "2026-11-09T00:00",
-      "source": "zory.pl",
-      "category": "Gospodarka odpadami",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "b603a7fa4741861aa43d00edb68e5610d8d55060",
-      "title": "Jesienna zbiórka liści w Żorach. Sprawdź zasady odbioru!",
-      "summary": "W listopadzie i grudniu mieszkańcy Żor będą mogli skorzystać z dodatkowej zbiórki liści z terenu nieruchomości zamieszkałych. Odbiór odbędzie się dwukrotnie, zgodnie z harmonogramem obowiązującym w danym rejonie miasta. Przypominamy, jak prawidłowo przygotować liście do odbioru.",
-      "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/jesienna-zbiorka-lisci-w-zorach-sprawdz-zasady-odbioru",
-      "published": "2026-11-05T00:00",
-      "source": "zory.pl",
-      "category": "Gospodarka odpadami",
-      "priority": "NORMAL"
     },
     {
       "id": "284c56ed681b8f2c61abc6f8413565a4b0579418",
