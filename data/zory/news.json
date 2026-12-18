@@ -1,8 +1,28 @@
 {
-  "generated_at": "2026-12-18T12:37:33",
+  "generated_at": "2026-12-18T21:55:55",
   "count": 100,
   "failures": [],
   "items": [
+    {
+      "id": "702ff8498a2b7ef717c395cbee445c967ee3be22",
+      "title": "Policjanci apelują: zadbajmy o spokój i bezpieczeństwo w czasie jarmarków i zakupów",
+      "summary": "Przed nami weekend pełen świątecznych jarmarków między innymi w Żorach, Jastrzębiu Zdroju czy w Pszczynie. Policjanci przypominają jednak, by w świątecznym zamieszaniu nie zapominać o bezpieczeństwie.",
+      "link": "https://www.radio90.pl/policjanci-apeluja-zadbajmy-o-spokoj-i-bezpieczenstwo-w-czasie-jarmarkow-i-zakupow.html",
+      "published": "2026-12-18T18:30",
+      "source": "Radio 90",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "a02f5762a41ce906efe097f0d128527bfbc6009c",
+      "title": "Najlepsza choinka? Z Zagrody Leśnika na Paruszowcu",
+      "summary": "Święta tuż tuż, czas na choinkę. Sztuczna, czy żywa - to pytanie zawsze pojawia się przed Bożym Narodzeniem. Jeżeli macie tą pierwszą kłopot z głowy, jeżeli jednak chcecie żywą, pachnącą, z lasu, trzeba udać się na zakupy.",
+      "link": "https://www.radio90.pl/najlepsza-choinka-z-zagrody-lesnika-na-paruszowcu.html",
+      "published": "2026-12-18T13:10",
+      "source": "Radio 90",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
     {
       "id": "72ee6678507ebf55c76b06a749efd9c06ed0b78c",
       "title": "Raport śląskiej drogówki: coraz więcej potrąceń pieszych, jedno z nich miało miejsce w Knurowie",
@@ -434,16 +454,6 @@
       "priority": "NORMAL"
     },
     {
-      "id": "874fa0569b10ddaf68b9e066700d5bfb958fc611",
-      "title": "Ostrzeżenie IMGW przed oblodzeniem. Ślisko na drogach i chodnikach",
-      "summary": "IMGW wydał ostrzeżenie meteorologiczne pierwszego stopnia przed oblodzeniem. W nocy z niedzieli na poniedziałek (14.12) oraz w poniedziałkowy poranek mokre nawierzchnie dróg i chodników mogą zamarzać. Kierowcy i piesi powinni zachować ostrożność.",
-      "link": "https://www.radio90.pl/ostrzezenie-imgw-przed-oblodzeniem-slisko-na-drogach-i-chodnikach.html",
-      "published": "2026-12-13T17:00",
-      "source": "Radio 90",
-      "category": "Wiadomości",
-      "priority": "ALERT"
-    },
-    {
       "id": "92a8f25ceda183dd1df614c85c54b21d99beab03",
       "title": "Ostrzeżenie przed oblodzeniem - 14 grudnia 2026 r.",
       "summary": "Biuro Prognoz Meteorologicznych Instytutu Meteorologii i Gospodarki Wodnej ostrzega, że jutro może wystąpić na terenie miasta oblodzenie.",
@@ -452,16 +462,6 @@
       "source": "zory.pl",
       "category": "Ważne komunikaty",
       "priority": "ALERT"
-    },
-    {
-      "id": "0b54e1ff6a3ae6809d13814490f918fb829822c6",
-      "title": "Osiem jednostek OSP z Żywiecczyzny z unijnym dofinansowaniem",
-      "summary": "Ponad osiem milionów złotych dla strażaków z Żywiecczyzny. Osiem lokalnych projektów zostało wybranych do dofinansowania w ramach Funduszy Europejskich dla Śląskiego.",
-      "link": "https://www.radio90.pl/osiem-jednostek-osp-z-zywiecczyzny-z-unijnym-dofinansowaniem.html",
-      "published": "2026-12-12T19:04",
-      "source": "Radio 90",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
     },
     {
       "id": "7f37f29b7780015fc99bacd74c1aa7eaae7de9ba",
