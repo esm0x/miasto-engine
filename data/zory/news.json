@@ -1,13 +1,73 @@
 {
-  "generated_at": "2026-12-18T05:14:03",
+  "generated_at": "2026-12-18T12:37:33",
   "count": 100,
   "failures": [],
   "items": [
+    {
+      "id": "72ee6678507ebf55c76b06a749efd9c06ed0b78c",
+      "title": "Raport śląskiej drogówki: coraz więcej potrąceń pieszych, jedno z nich miało miejsce w Knurowie",
+      "summary": "Wczoraj na śląskich drogach doszło do 236 zdarzeń drogowych, w których ranne zostały 3 osoby. Policjanci podkreślają niepokojącą tendencję wzrostową, jeśli chodzi o potrącenia pieszych na przejściach.",
+      "link": "https://www.radio90.pl/raport-slaskiej-drogowki-coraz-wiecej-potracen-pieszych.html",
+      "published": "2026-12-18T09:50",
+      "source": "Radio 90",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "23f44c6c98041ea3c355d435bf61ab76345e2733",
+      "title": "Pociąg Świątecznych Marzeń. Koleje Śląskie dla dzieci i młodzieży z niepełnosprawnościami",
+      "summary": "Wyjątkowy przejazd i wyjątkowi pasażerowie Kolei Śląskich. W piątek, 18 grudnia, na tory wyjedzie Pociąg Świątecznych Marzeń i zabierze na pokład dzieci ze szkół i placówek opiekuńczych. To kolejne przedsięwzięcie przewoźnika promujące dostępność transportu kolejowego.",
+      "link": "https://www.radio90.pl/pociag-swiatecznych-marzen-koleje-slaskie-dla-dzieci-i-mlodziezy-z-niepelnosprawnosciami.html",
+      "published": "2026-12-18T07:30",
+      "source": "Radio 90",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "7375cf80ff2553d158c154edb7db790b5758d65c",
+      "title": "Ogłoszenia o II przetargach na sprzedaż nieruchomości przy ulicach: Garbocza, Wodociągowej, Okrężnej i Kleszczowskiej",
+      "summary": "Prezydent Miasta Żory ogłasza II nieograniczone przetargi ustne (licytacje) na sprzedaż prawa własności nieruchomości położonych w Żorach przy ul. Garbocza, ul. Wodociągowej, ul. Okrężnej oraz przy ul. Kleszczowskiej.",
+      "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/ogloszenia-o-przetargach-na-sprzedaz-nieruchomosci-przy-ulicach-garbocza-okreznej-wodociagowej-kleszczowskiej-i-rybnickiej-na-sprzedaz",
+      "published": "2026-12-18T00:00",
+      "source": "zory.pl",
+      "category": "Dla biznesu",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "5d7b283386ea87b0853ba6ef222d2451f271ca8e",
+      "title": "Kompleks sportowy przy SP 3 zostanie zmodernizowany i rozbudowany - kolejne dofinansowanie dla Żor!",
+      "summary": "Gmina Miejska Żory pozyskała dofinansowanie w ramach Programu Modernizacji Kompleksów Sportowych „Moje Boisko – Orlik 2012” – edycja 2026, ze środków Funduszu Rozwoju Kultury Fizycznej Ministerstwa Sportu i Turystyki.",
+      "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/kompleks-sportowy-przy-sp-3-zostanie-zmodernizowany-i-rozbudowany-kolejne-dofinansowanie-dla-zor",
+      "published": "2026-12-18T00:00",
+      "source": "zory.pl",
+      "category": "Dla mieszkańca",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "00334872d0ae3efe6c9abe46a230c5726688fde8",
+      "title": "Fundacja Donamed z nowatorskim wsparciem dla walczących z chorobą Parkinsona",
+      "summary": "Indywidualne podejście do każdego pacjenta, holistyczne podejście i najnowocześniejsze metody rehabilitacji neurologicznej - to między innymi na tym opiera się pilotażowy program rehabilitacji dla osób z chorobą Parkinsona realizowany przez Fundację Donamed z Rybnika.",
+      "link": "https://www.radio90.pl/fundacja-donamed-z-nowatorskim-wsparciem-dla-walczacych-z-choroba-parkinsona.html",
+      "published": "2026-12-17T23:20",
+      "source": "Radio 90",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
     {
       "id": "4c900fba03bc39e1665563774f8dd7bee91b990c",
       "title": "Wniosek pożyczkowy można już wypełnić głosowo. Jak to działa?",
       "summary": "Za pomocą głosu wyszukujemy informacje w internecie, ustawiamy nawigację i wysyłamy wiadomości. Teraz w podobny sposób można również wypełnić wniosek pożyczkowy. Zamiast wpisywać dane w kolejnych rubrykach, użytkownik odpowiada na pytania asystenta sztucznej inteligencji. Co zmienia taka forma…",
       "link": "https://www.radio90.pl/wniosek-pozyczkowy-mozna-juz-wypelnic-glosowo-jak-to-dziala.html",
+      "published": "2026-12-17T23:01",
+      "source": "Radio 90",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "aa3f27cc665ac248a8954d28b3e61b7900abc36d",
+      "title": "Bowling, zajęcia w ogrodzie, aktywizacja zawodowa, czyli program “Rehabilitacja 25 plus”",
+      "summary": "Ponownie po prawie dwóch miesiącach zaglądamy do Zespołu Placówek Szkolno - Wychowawczo - Rewalidacyjnego, gdzie jest realizowany na wniosek Powiatu Wodzisławskiego program “Rehabilitacja 25 plus”.",
+      "link": "https://www.radio90.pl/bowling-zajecia-w-ogrodzie-aktywizacja-zawodowa-czyli-program-rehabilitacja-25-plus.html",
       "published": "2026-12-17T23:01",
       "source": "Radio 90",
       "category": "Wiadomości",
@@ -74,31 +134,11 @@
       "priority": "NORMAL"
     },
     {
-      "id": "00334872d0ae3efe6c9abe46a230c5726688fde8",
-      "title": "Fundacja Donamed z nowatorskim wsparciem dla walczących z chorobą Parkinsona",
-      "summary": "Indywidualne podejście do każdego pacjenta, holistyczne podejście i najnowocześniejsze metody rehabilitacji neurologicznej - to między innymi na tym opiera się pilotażowy program rehabilitacji dla osób z chorobą Parkinsona realizowany przez Fundację Donamed z Rybnika.",
-      "link": "https://www.radio90.pl/fundacja-donamed-z-nowatorskim-wsparciem-dla-walczacych-z-choroba-parkinsona.html",
-      "published": "2026-12-16T23:20",
-      "source": "Radio 90",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
       "id": "a32e5a8d4a0bee89ffefa260e4e33d7e5e9e4107",
       "title": "Ubezpieczenie OC i AC na Śląsku – na co zwrócić uwagę?",
       "summary": "Codzienne dojazdy do pracy między Rybnikiem, Żorami a Jastrzębiem-Zdrojem wystawiają Twój samochód na ciągłe próby. Gęsty ruch na trasach łączących Wodzisław Śląski i Racibórz zwiększa ryzyko drobnej stłuczki lub parkingowej obcierki. Jednocześnie rosnące koszty utrzymania auta oraz drożejące…",
       "link": "https://www.radio90.pl/ubezpieczenie-oc-i-ac-na-slasku-na-co-zwrocic-uwage.html",
       "published": "2026-12-16T23:06",
-      "source": "Radio 90",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "aa3f27cc665ac248a8954d28b3e61b7900abc36d",
-      "title": "Bowling, zajęcia w ogrodzie, aktywizacja zawodowa, czyli program “Rehabilitacja 25 plus”",
-      "summary": "Ponownie po prawie dwóch miesiącach zaglądamy do Zespołu Placówek Szkolno - Wychowawczo - Rewalidacyjnego, gdzie jest realizowany na wniosek Powiatu Wodzisławskiego program “Rehabilitacja 25 plus”.",
-      "link": "https://www.radio90.pl/bowling-zajecia-w-ogrodzie-aktywizacja-zawodowa-czyli-program-rehabilitacja-25-plus.html",
-      "published": "2026-12-16T23:01",
       "source": "Radio 90",
       "category": "Wiadomości",
       "priority": "NORMAL"
@@ -404,16 +444,6 @@
       "priority": "ALERT"
     },
     {
-      "id": "c4e878202b617e7bf5f5c84d04f9283b88b7b997",
-      "title": "Smaczki w Radiu 90: moczka i makówki. To musi być na śląskim stole [PODCAST]",
-      "summary": "Smaczki w Radiu 90 to niedzielne spotkania z kucharzem Łukaszem Gamoniem. Wracamy do starych przepisów i robimy je na nowo, a Łukasz zdradza nam patenty i sposoby na mistrzowskie dania. Co dziś?",
-      "link": "https://www.radio90.pl/smaczki-w-radiu-90-kompot-z-bani-podcast.html",
-      "published": "2026-12-13T11:50",
-      "source": "Radio 90",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
       "id": "92a8f25ceda183dd1df614c85c54b21d99beab03",
       "title": "Ostrzeżenie przed oblodzeniem - 14 grudnia 2026 r.",
       "summary": "Biuro Prognoz Meteorologicznych Instytutu Meteorologii i Gospodarki Wodnej ostrzega, że jutro może wystąpić na terenie miasta oblodzenie.",
@@ -429,16 +459,6 @@
       "summary": "Ponad osiem milionów złotych dla strażaków z Żywiecczyzny. Osiem lokalnych projektów zostało wybranych do dofinansowania w ramach Funduszy Europejskich dla Śląskiego.",
       "link": "https://www.radio90.pl/osiem-jednostek-osp-z-zywiecczyzny-z-unijnym-dofinansowaniem.html",
       "published": "2026-12-12T19:04",
-      "source": "Radio 90",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
-      "id": "a1c545db6bdb9dd318dd62d2b9f1b5b3ee15e95e",
-      "title": "GOPR Beskidy o czym warto pamiętać, zanim ruszysz na stok narciarski!",
-      "summary": "Kask, znajomość tras i zasad na stoku. Ratownicy GOPR w Beskidach przypominają o czym warto pamiętać, zanim ruszysz na stok narciarski!",
-      "link": "https://www.radio90.pl/gopr-beskidy-o-czym-warto-pamietac-zanim-ruszysz-na-stok-narciarski.html",
-      "published": "2026-12-12T10:00",
       "source": "Radio 90",
       "category": "Wiadomości",
       "priority": "NORMAL"
@@ -964,16 +984,6 @@
       "priority": "NORMAL"
     },
     {
-      "id": "e8e93897771abaa6db7675365468637c8973ffb0",
-      "title": "Stowarzyszenie Przyjaciół Rogoźnej zaprasza na wyjątkowy spektakl teatralny",
-      "summary": "Przed nami niezwykłe wydarzenie - spektakl teatralny pt. \"Wilijo\" w wykonaniu młodszych i starszych aktorów z Rogoźnej.",
-      "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/stowarzyszenie-przyjaciol-rogoznej-zaprasza-na-wyjatkowy-spektakl-teatralny",
-      "published": "2026-11-20T00:00",
-      "source": "zory.pl",
-      "category": "Dla mieszkańca",
-      "priority": "NORMAL"
-    },
-    {
       "id": "imgw-9e688eea1ca525c9b1da152662b76dbad93398fb",
       "title": "IMGW (region): Susza hydrologiczna",
       "summary": "W górnym biegu Małej Panwi wartości natężenia przepływu układają się nadal poniżej SNQ. W najbliższym okresie spodziewane jest utrzymanie się aktualnych warunków hydrologicznych - przepływów poniżej SNQ - z wahaniami, mogącymi wynikać z prowadzonej lokalnie gospodarki wodnej lub z nieokresowych…",
@@ -982,16 +992,6 @@
       "source": "IMGW",
       "category": "Ostrzeżenia",
       "priority": "ALERT"
-    },
-    {
-      "id": "9b4d0e8c5e13daf3ef43174efdf071e49fa41b68",
-      "title": "Segregujmy więcej, wyrzucajmy mniej! Razem poprawmy poziom recyklingu w Żorach",
-      "summary": "Każda gmina w Polsce jest zobowiązana do osiągania określonych przepisami prawa poziomów przygotowania do ponownego użycia i recyklingu odpadów komunalnych. Wymagania te z roku na rok rosną, co oznacza, że coraz większa część wytwarzanych przez nas odpadów powinna trafiać do ponownego wykorzystania…",
-      "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/segregujmy-wiecej-wyrzucajmy-mniej-razem-poprawmy-poziom-recyklingu-w-zorach",
-      "published": "2026-11-09T00:00",
-      "source": "zory.pl",
-      "category": "Gospodarka odpadami",
-      "priority": "NORMAL"
     },
     {
       "id": "284c56ed681b8f2c61abc6f8413565a4b0579418",
