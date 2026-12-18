@@ -1,8 +1,18 @@
 {
-  "generated_at": "2026-12-17T22:01:15",
+  "generated_at": "2026-12-18T05:14:03",
   "count": 100,
   "failures": [],
   "items": [
+    {
+      "id": "4c900fba03bc39e1665563774f8dd7bee91b990c",
+      "title": "Wniosek pożyczkowy można już wypełnić głosowo. Jak to działa?",
+      "summary": "Za pomocą głosu wyszukujemy informacje w internecie, ustawiamy nawigację i wysyłamy wiadomości. Teraz w podobny sposób można również wypełnić wniosek pożyczkowy. Zamiast wpisywać dane w kolejnych rubrykach, użytkownik odpowiada na pytania asystenta sztucznej inteligencji. Co zmienia taka forma…",
+      "link": "https://www.radio90.pl/wniosek-pozyczkowy-mozna-juz-wypelnic-glosowo-jak-to-dziala.html",
+      "published": "2026-12-17T23:01",
+      "source": "Radio 90",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
     {
       "id": "655d30448eb9a061dd2a8dc4a51cb4b4b6db218f",
       "title": "Kara UOKiK dla lokalnego przedsiębiorcy. 18 mln złotych kary za podział rynku i zmowę przetargową",
@@ -434,16 +444,6 @@
       "priority": "NORMAL"
     },
     {
-      "id": "2ac99d43b3e42c235e9099c7ace41adee49bc85d",
-      "title": "Kuchnia Radia 90: szybki przepis na miękkie pierniczki z nadzieniem",
-      "summary": "Mamy grudzień więc w naszej radiowej kuchni, zaczynają rządzić świąteczne przepisy. Pierniczki nadziewane to prawdziwy klasyk na świątecznym stole. Sprawdźcie nasz przepis. Mikołajowi też będą smakować...",
-      "link": "https://www.radio90.pl/swieta-last-minute-szybki-przepis-na-miekkie-pierniczki-z-nadzieniem.html",
-      "published": "2026-12-12T07:00",
-      "source": "Radio 90",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
       "id": "7f37f29b7780015fc99bacd74c1aa7eaae7de9ba",
       "title": "Ostrzeżenie przed oblodzeniem - 11-12 grudnia 2026 r.",
       "summary": "Biuro Prognoz Meteorologicznych Instytutu Meteorologii i Gospodarki Wodnej ostrzega, że dziś i jutro może wystąpić na terenie miasta oblodzenie.",
@@ -659,16 +659,6 @@
       "summary": "Biuro Prognoz Meteorologicznych Instytutu Meteorologii i Gospodarki Wodnej ostrzega, że dziś i jutro w Żorach mogą wystąpić marznące opady deszczu.",
       "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/ostrzezenie-przed-marznacymi-opadami-5-6-grudnia-2026-r",
       "published": "2026-12-05T00:00",
-      "source": "zory.pl",
-      "category": "Ważne komunikaty",
-      "priority": "ALERT"
-    },
-    {
-      "id": "b4389160a239839765e67e03d821575300717df5",
-      "title": "Ostrzeżenie przed marznącymi opadami - 4-5 grudnia 2026 r.",
-      "summary": "Biuro Prognoz Meteorologicznych Instytutu Meteorologii i Gospodarki Wodnej ostrzega, że dziś i jutro w Żorach mogą wystąpić marznące opady deszczu.",
-      "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/ostrzezenie-przed-marznacymi-opadami-4-5-grudnia-2026-r",
-      "published": "2026-12-04T00:00",
       "source": "zory.pl",
       "category": "Ważne komunikaty",
       "priority": "ALERT"
@@ -992,6 +982,16 @@
       "source": "IMGW",
       "category": "Ostrzeżenia",
       "priority": "ALERT"
+    },
+    {
+      "id": "9b4d0e8c5e13daf3ef43174efdf071e49fa41b68",
+      "title": "Segregujmy więcej, wyrzucajmy mniej! Razem poprawmy poziom recyklingu w Żorach",
+      "summary": "Każda gmina w Polsce jest zobowiązana do osiągania określonych przepisami prawa poziomów przygotowania do ponownego użycia i recyklingu odpadów komunalnych. Wymagania te z roku na rok rosną, co oznacza, że coraz większa część wytwarzanych przez nas odpadów powinna trafiać do ponownego wykorzystania…",
+      "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/segregujmy-wiecej-wyrzucajmy-mniej-razem-poprawmy-poziom-recyklingu-w-zorach",
+      "published": "2026-11-09T00:00",
+      "source": "zory.pl",
+      "category": "Gospodarka odpadami",
+      "priority": "NORMAL"
     },
     {
       "id": "284c56ed681b8f2c61abc6f8413565a4b0579418",
