@@ -1,8 +1,18 @@
 {
-  "generated_at": "2026-12-18T21:55:55",
+  "generated_at": "2026-12-19T05:03:48",
   "count": 100,
   "failures": [],
   "items": [
+    {
+      "id": "044a14c08b53248233616ff53d23f40064b51eb5",
+      "title": "Odmiany hokeja – od hokeja na lodzie i na trawie po hokej dla osób z niepełnosprawnościami",
+      "summary": "Słowo „hokej” kojarzy się zwykle z lodowiskiem, krążkiem i ochraniaczami. Tymczasem to cała rodzina dyscyplin, które łączy podobna idea – zdobycie bramki za pomocą kija – ale różni nawierzchnia, sprzęt i zasady. Oto przegląd odmian hokeja, w tym tych, w których rywalizują osoby z…",
+      "link": "https://www.radio90.pl/odmiany-hokeja-od-hokeja-na-lodzie-i-na-trawie-po-hokej-dla-osob-z-niepelnosprawnosciami.html",
+      "published": "2026-12-18T23:01",
+      "source": "Radio 90",
+      "category": "Wiadomości",
+      "priority": "NORMAL"
+    },
     {
       "id": "702ff8498a2b7ef717c395cbee445c967ee3be22",
       "title": "Policjanci apelują: zadbajmy o spokój i bezpieczeństwo w czasie jarmarków i zakupów",
@@ -444,16 +454,6 @@
       "priority": "NORMAL"
     },
     {
-      "id": "48a6ed9ebc4fb5da283017dfee19a120471d226c",
-      "title": "62 nowe hybrydowe radiowozy dla śląskiej policji",
-      "summary": "Śląska policja ma 62 nowe radiowozy z napędem hybrydowym. Do garnizonu trafiło 30 Toyot Corolla i 32 Kie Niro.",
-      "link": "https://www.radio90.pl/62-nowe-hybrydowe-radiowozy-dla-slaskiej-policji.html",
-      "published": "2026-12-13T19:55",
-      "source": "Radio 90",
-      "category": "Wiadomości",
-      "priority": "NORMAL"
-    },
-    {
       "id": "92a8f25ceda183dd1df614c85c54b21d99beab03",
       "title": "Ostrzeżenie przed oblodzeniem - 14 grudnia 2026 r.",
       "summary": "Biuro Prognoz Meteorologicznych Instytutu Meteorologii i Gospodarki Wodnej ostrzega, że jutro może wystąpić na terenie miasta oblodzenie.",
@@ -669,16 +669,6 @@
       "summary": "Biuro Prognoz Meteorologicznych Instytutu Meteorologii i Gospodarki Wodnej ostrzega, że dziś i jutro w Żorach mogą wystąpić marznące opady deszczu.",
       "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/ostrzezenie-przed-marznacymi-opadami-6-7-grudnia-2026-r",
       "published": "2026-12-06T00:00",
-      "source": "zory.pl",
-      "category": "Ważne komunikaty",
-      "priority": "ALERT"
-    },
-    {
-      "id": "2647752742b354a541f6e522d6d94eb214633163",
-      "title": "Ostrzeżenie przed marznącymi opadami - 5-6 grudnia 2026 r.",
-      "summary": "Biuro Prognoz Meteorologicznych Instytutu Meteorologii i Gospodarki Wodnej ostrzega, że dziś i jutro w Żorach mogą wystąpić marznące opady deszczu.",
-      "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/ostrzezenie-przed-marznacymi-opadami-5-6-grudnia-2026-r",
-      "published": "2026-12-05T00:00",
       "source": "zory.pl",
       "category": "Ważne komunikaty",
       "priority": "ALERT"
@@ -992,6 +982,16 @@
       "source": "IMGW",
       "category": "Ostrzeżenia",
       "priority": "ALERT"
+    },
+    {
+      "id": "9b4d0e8c5e13daf3ef43174efdf071e49fa41b68",
+      "title": "Segregujmy więcej, wyrzucajmy mniej! Razem poprawmy poziom recyklingu w Żorach",
+      "summary": "Każda gmina w Polsce jest zobowiązana do osiągania określonych przepisami prawa poziomów przygotowania do ponownego użycia i recyklingu odpadów komunalnych. Wymagania te z roku na rok rosną, co oznacza, że coraz większa część wytwarzanych przez nas odpadów powinna trafiać do ponownego wykorzystania…",
+      "link": "https://www.zory.pl/dla-mieszkancow/aktualnosci/aktualnosc/segregujmy-wiecej-wyrzucajmy-mniej-razem-poprawmy-poziom-recyklingu-w-zorach",
+      "published": "2026-11-09T00:00",
+      "source": "zory.pl",
+      "category": "Gospodarka odpadami",
+      "priority": "NORMAL"
     },
     {
       "id": "284c56ed681b8f2c61abc6f8413565a4b0579418",

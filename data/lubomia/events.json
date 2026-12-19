@@ -1,22 +1,16 @@
 {
-  "generated_at": "2026-12-18T21:55:21",
+  "generated_at": "2026-12-19T05:03:21",
   "sources": [
     "lubomia.pl"
   ],
-  "count": 2,
-  "failures": [],
-  "events": [
+  "count": 1,
+  "failures": [
     {
-      "id": "lub-8640-wigilijka-kgw-bukow",
-      "title": "Wigilijka KGW Buków",
-      "category": "Inne",
-      "start": "2026-12-18T18:00",
-      "end": "2026-12-18T20:00",
-      "venue": "Wiejski Dom Kultury w Bukowie ul. Główna 4, Buków",
-      "description": null,
-      "sourceName": "lubomia.pl",
-      "sourceUrl": "https://lubomia.pl/wydarzenia/8640/wigilijka-kgw-bukow"
-    },
+      "source": "biletyna.pl",
+      "error": "HTTPError: 403 Client Error: Forbidden for url: https://biletyna.pl/Lubomia"
+    }
+  ],
+  "events": [
     {
       "id": "lub-8641-kiermasz-swiateczny-w-bukowie",
       "title": "Kiermasz Świąteczny w Bukowie",
